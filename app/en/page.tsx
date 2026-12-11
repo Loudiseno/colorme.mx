@@ -32,7 +32,7 @@ const socialLinks = [
 
 export const metadata: Metadata = {
   title: 'Grief Counseling & Art as Therapy | Emotional Support | ColorMe',
-  description: 'Emotional support through grief counseling and art as therapy to heal grief, move through change and work with your emotions. First session free.',
+  description: 'Grief counseling and art as therapy to help you heal from loss, navigate life changes and work through your emotions. Your first session is free.',
   alternates: {
     canonical: '/en',
   },
@@ -64,7 +64,7 @@ export default function EnHomePage() {
               </p>
               <div className="space-y-4 text-black/70 leading-relaxed mb-8">
                 <p>
-                  ColorMe is a space for professional support through grief, loss, reconnection and personal transformation using grief counseling and art as therapy with a somatic approach.
+                  ColorMe offers professional support through grief, loss and personal transformation, helping you reconnect with yourself through grief counseling and art as therapy, with a somatic, body-based approach.
                 </p>
               </div>
               <div>
@@ -104,7 +104,7 @@ export default function EnHomePage() {
                       Grief counselor and art-as-therapy facilitator, designer, artist and cancer survivor.
                     </p>
                     <p className="text-black/70 leading-relaxed">
-                      Creativity has always been my way of connecting with the world. My own losses led me to accompany others through change and transformation — through listening, through art, or a blend of both. My training integrates techniques from Mexico, Bali, Thailand, Malaysia, India and United Kingdom.
+                      Creativity has always been my way of connecting with the world. My own losses led me to support others through change and transformation, whether by listening, through art, or a mix of both. My training draws on techniques from Mexico, Bali, Thailand, Malaysia, India and the United Kingdom.
                     </p>
                   </div>
                 </div>
@@ -118,7 +118,7 @@ export default function EnHomePage() {
       <section className="pt-2 pb-1 md:pt-3 md:pb-2 bg-white">
         <div className="max-w-3xl mx-auto px-6 text-center">
           <blockquote className="text-2xl md:text-3xl text-black leading-relaxed">
-            &quot;Healing is not following the lines. It&apos;s drawing your own.&quot;
+            &ldquo;Healing isn&apos;t about staying inside the lines. It&apos;s about drawing your own.&rdquo;
           </blockquote>
         </div>
       </section>
@@ -142,7 +142,7 @@ export default function EnHomePage() {
                 Art as Therapy
               </h2>
               <p className="text-black/70 leading-relaxed mb-6">
-                Emotional support through art to express, understand and transform emotions — with no aesthetic goal and no artistic experience required.
+                Use art to express, understand and transform your emotions. No artistic experience needed, and the goal isn&apos;t to make something beautiful.
               </p>
               <Link
                 href="/en/art-as-therapy"
@@ -167,7 +167,7 @@ export default function EnHomePage() {
                 Grief Counseling
               </h2>
               <p className="text-black/70 leading-relaxed mb-6">
-                Support through grief and loss in a safe space to express emotions, move through the pain and give new meaning to what you&apos;ve lived.
+                Support through grief and loss: a safe space to express your emotions, work through the pain and make sense of what you&apos;ve been through.
               </p>
               <Link
                 href="/en/grief-counseling"
@@ -197,7 +197,7 @@ export default function EnHomePage() {
               </div>
               <h3 className="text-xl md:text-2xl text-black mb-3 font-semibold">Individual sessions</h3>
               <p className="text-black/70 leading-relaxed">
-                Personalized sessions at your own pace and needs, with close emotional support.
+                One-on-one sessions shaped around your pace and your needs, with close, attentive support.
               </p>
             </div>
             <div className="text-center">
@@ -212,7 +212,7 @@ export default function EnHomePage() {
               </div>
               <h3 className="text-xl md:text-2xl text-black mb-3 font-semibold">Group sessions</h3>
               <p className="text-black/70 leading-relaxed">
-                Safe gatherings to create, share and heal collectively, working on themes of common interest.
+                Safe spaces to create, share and heal together, around themes the group has in common.
               </p>
             </div>
             <div className="text-center">
@@ -227,7 +227,7 @@ export default function EnHomePage() {
               </div>
               <h3 className="text-xl md:text-2xl text-black mb-3 font-semibold">Workshops for organizations</h3>
               <p className="text-black/70 leading-relaxed">
-                Emotional wellbeing programs tailored to each group&apos;s objectives.
+                Emotional well-being programs tailored to your team&apos;s goals.
               </p>
             </div>
           </div>
@@ -262,12 +262,12 @@ export default function EnHomePage() {
               </div>
               <h3 className="text-3xl md:text-4xl text-black mb-2 text-center"><strong>Indeleble</strong></h3>
               <p className="text-base text-black font-bold mb-4 text-center leading-snug">
-                A true story of resilience and survival through cancer, with watercolor illustrations
+                A true story of resilience and surviving cancer, illustrated in watercolor
               </p>
               <ul className="space-y-2 mb-6 flex-1">
                 <li className="flex items-start gap-2 text-black/70 text-sm leading-snug">
                   <span className="text-[#B2F7EF] mt-0.5 font-bold">✓</span>
-                  A testimony about life and personal transformation after a diagnosis
+                  A personal account of life and transformation after a diagnosis
                 </li>
                 <li className="flex items-start gap-2 text-black/70 text-sm leading-snug">
                   <span className="text-[#B2F7EF] mt-0.5 font-bold">✓</span>
@@ -289,31 +289,31 @@ export default function EnHomePage() {
               <div className="max-w-[220px] mx-auto mb-6 rounded-2xl overflow-hidden shadow-lg">
                 <Image
                   src="/el-arte-de-habitar-tu-duelo-portada.webp"
-                  alt="The Art of Dwelling in Your Grief — guided grief journal by Lou Pérez"
+                  alt="The Art of Living With Your Grief — guided grief journal by Lou Pérez"
                   width={900}
                   height={1165}
                   className="w-full h-auto"
                 />
               </div>
-              <h3 className="text-3xl md:text-4xl text-black mb-2 text-center"><strong>The Art of Dwelling in Your Grief</strong></h3>
+              <h3 className="text-3xl md:text-4xl text-black mb-2 text-center"><strong>The Art of Living With Your Grief</strong></h3>
               <p className="text-base text-black font-bold mb-1 text-center leading-snug">
-                Grief isn&apos;t overcome. It&apos;s inhabited.
+                You don&apos;t get over grief. You learn to live with it.
               </p>
               <p className="text-sm text-black/60 mb-4 text-center leading-snug">
-                A guided journal for grief and transformation (grief counseling and art as therapy)
+                A guided journal for grief and transformation, blending grief counseling and art as therapy (Spanish edition)
               </p>
               <ul className="space-y-2 mb-6 flex-1">
                 <li className="flex items-start gap-2 text-black/70 text-sm leading-snug">
                   <span className="text-[#B2F7EF] mt-0.5 font-bold">✓</span>
-                  A guide in four movements: recognizing what you lost, making room for your emotions, reorganizing your life, and integrating what you&apos;ve lived as part of your story.
+                  Four stages: acknowledging what you lost, making room for your emotions, rebuilding your daily life, and weaving what you&apos;ve been through into your story.
                 </li>
                 <li className="flex items-start gap-2 text-black/70 text-sm leading-snug">
                   <span className="text-[#B2F7EF] mt-0.5 font-bold">✓</span>
-                  More than 50 art, writing and reflection exercises across 189 pages
+                  50+ art, writing and reflection exercises across 189 pages
                 </li>
                 <li className="flex items-start gap-2 text-black/70 text-sm leading-snug">
                   <span className="text-[#B2F7EF] mt-0.5 font-bold">✓</span>
-                  Instant PDF download, to print or use on a tablet
+                  Instant PDF download to print or use on a tablet
                 </li>
               </ul>
               <div className="flex justify-center">
@@ -357,7 +357,7 @@ export default function EnHomePage() {
       </section>
 
       {/* Testimonials */}
-      <Testimonials />
+      <Testimonials lang="en" />
 
       {/* Blog Section */}
       <EnBlogSection />
@@ -368,10 +368,10 @@ export default function EnHomePage() {
           <div className="text-center mb-12">
             <h2 className="text-4xl md:text-5xl text-black mb-4">Get in touch</h2>
             <p className="text-black/70">
-              The first session is free! Tell me a little about yourself and what you&apos;re looking for.
+              Your first session is free! Tell me a little about yourself and what you&apos;re looking for.
             </p>
           </div>
-          <ContactForm />
+          <ContactForm lang="en" />
         </div>
       </section>
 
@@ -380,7 +380,7 @@ export default function EnHomePage() {
         <div className="max-w-3xl mx-auto px-6 text-center">
           <h2 className="text-2xl md:text-3xl text-black mb-2">Follow me on social media</h2>
           <p className="text-black/60 mb-6">
-            Support, art and reflections for your everyday.
+            Support, art and reflections for everyday life.
           </p>
           <div className="flex items-center justify-center gap-4">
             {socialLinks.map((social) => (
@@ -406,7 +406,7 @@ export default function EnHomePage() {
             Questions?
           </h2>
           <p className="text-black/70 mb-8">
-            Find answers to the most common questions about sessions.
+            Find answers to the questions I get asked most about sessions.
           </p>
           <Link
             href="/en/faq"

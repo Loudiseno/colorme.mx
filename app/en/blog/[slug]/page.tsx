@@ -112,7 +112,7 @@ function buildSchemas(article: EnArticle) {
     '@type': 'BreadcrumbList',
     itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Home', item: siteConfig.url },
-      { '@type': 'ListItem', position: 2, name: 'English Blog', item: `${siteConfig.url}/en/blog` },
+      { '@type': 'ListItem', position: 2, name: 'Blog', item: `${siteConfig.url}/en/blog` },
       { '@type': 'ListItem', position: 3, name: article.title, item: url },
     ],
   }
@@ -224,8 +224,8 @@ export default async function EnArticlePage({ params }: Props) {
             You don’t have to walk this alone
           </h2>
           <p className="text-black/70 mb-6 max-w-xl mx-auto">
-            Gentle accompaniment through grief and difficult emotions with grief counseling and
-            art as therapy. Book a free first orientation session.
+            Gentle support through grief and difficult emotions, with grief counseling and
+            art as therapy. Book a free introductory session.
           </p>
           <div className="flex flex-wrap justify-center gap-3">
             <a

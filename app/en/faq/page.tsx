@@ -10,37 +10,37 @@ const faqs = [
   {
     question: 'What kind of sessions do you offer?',
     answer:
-      'I offer individual sessions, group sessions and workshops in both grief counseling and art as therapy, adapted to what you need. All sessions are available online.',
+      'I offer individual sessions, group sessions and workshops in both grief counseling and art as therapy, tailored to what you need. All sessions are available online.',
   },
   {
     question: 'How long are the sessions?',
     answer:
-      'The first orientation session is free and lasts 30 minutes. Regular individual sessions last 50 minutes. For group sessions or workshops, the length is set according to the specific goals of the group.',
+      'The first session is a free 30-minute introductory call. Regular individual sessions are 50 minutes. For group sessions and workshops, the length depends on the group’s goals.',
   },
   {
     question: 'Do I have to choose between grief counseling and art as therapy?',
     answer:
-      'Not necessarily. Some people work only through art, others through words. In many cases we bring both together. We decide it between us, based on what you are going through and what best fits your process.',
+      'Not necessarily. Some people prefer to work only with art, others prefer to talk, and often we combine both. We’ll decide together based on what you’re going through and what feels right for you.',
   },
   {
     question: 'Do I need to know how to draw?',
     answer:
-      'No, you need no previous artistic experience at all. In art as therapy the aesthetic result and the technique do not matter. It is about expressing and exploring emotions, not about making "pretty" art. The focus is on what emerges during the process, not on how the result looks.',
+      'No, you don’t need any artistic experience at all. In art as therapy, technique and how the finished piece looks don’t matter. It’s about expressing and exploring your emotions, not making "pretty" art. The focus is on what comes up during the process, not on the end result.',
   },
   {
     question: 'Can I combine these sessions with other therapies or medical treatment?',
     answer:
-      'Yes, absolutely. This space is complementary, not exclusive. Grief counseling and art as therapy can be a great support alongside any medical, psychological or spiritual process you are already following.',
+      'Yes, absolutely. These sessions are meant to complement other care, not replace it. Grief counseling and art as therapy can be a great support alongside any medical, psychological or spiritual path you’re already on.',
   },
   {
     question: 'How can I book a session?',
     answer:
-      'You can book your free first session directly from this page using the booking button, which takes you to a calendar where you can choose the time that suits you best. You can also write to me by email or WhatsApp.',
+      'You can book your free first session right from this page: the booking button takes you to a calendar where you can pick the time that works best for you. You can also reach me by email or WhatsApp.',
   },
   {
-    question: 'Is this a clinical or diagnostic treatment?',
+    question: 'Is this a clinical treatment? Will I get a diagnosis?',
     answer:
-      'No. This support is not a medical treatment or a clinical intervention, does not provide diagnoses and does not replace psychological or psychiatric care. I do not carry out mental health disorder assessments, standardised psychological testing or prescribe medication.',
+      'No. This is not medical treatment or a clinical intervention. It does not provide diagnoses and is not a substitute for psychological or psychiatric care. I don’t assess mental health disorders, run standardized psychological tests or prescribe medication.',
   },
 ]
 
@@ -61,7 +61,7 @@ export default function EnFaqPage() {
         <div className="text-center mb-10">
           <h1 className="text-4xl md:text-5xl text-black mb-4">Frequently asked questions</h1>
           <p className="text-black/70">
-            Answers to the most common questions about sessions.
+            Answers to the questions I get asked most about sessions.
           </p>
         </div>
 

@@ -203,49 +203,49 @@ export const intervenida: ObraPiece[] = [
   ...Array.from({ length: 11 }, (_, i) => ({
     src: `/fotografia-intervenida-lourdes-perez-${i + 1}.jpg`,
     alt: `Fotografía intervenida ${i + 1}, obra de Lourdes Pérez`,
-    altEn: `Intervened photography ${i + 1}, artwork by Lourdes Pérez`,
+    altEn: `Altered photography ${i + 1}, artwork by Lourdes Pérez`,
   })),
   {
     src: '/fotografia-intervenida-la-habana-cuba-reinterpretando.jpeg',
     alt: 'La Habana, Cuba, fotografía intervenida con acuarela, por Lourdes Pérez',
-    altEn: 'Havana, Cuba, photograph intervened with watercolour, by Lourdes Pérez',
+    altEn: 'Havana, Cuba, photograph hand-painted with watercolor, by Lourdes Pérez',
     caption: 'La Habana, Cuba\nFotografía intervenida con acuarela\n90 × 60 cm',
-    captionEn: 'Havana, Cuba\nPhotograph intervened with watercolour\n90 × 60 cm',
+    captionEn: 'Havana, Cuba\nPhotograph hand-painted with watercolor\n90 × 60 cm',
   },
   {
     src: '/fotografia-intervenida-florencia-italia-reinterpretando.jpeg',
     alt: 'Florencia, Italia, fotografía intervenida con acuarela, por Lourdes Pérez',
-    altEn: 'Florence, Italy, photograph intervened with watercolour, by Lourdes Pérez',
+    altEn: 'Florence, Italy, photograph hand-painted with watercolor, by Lourdes Pérez',
     caption: 'Florencia, Italia\nFotografía intervenida con acuarela\n90 × 60 cm',
-    captionEn: 'Florence, Italy\nPhotograph intervened with watercolour\n90 × 60 cm',
+    captionEn: 'Florence, Italy\nPhotograph hand-painted with watercolor\n90 × 60 cm',
   },
   {
     src: '/fotografia-intervenida-lucca-italia-reinterpretando.jpeg',
     alt: 'Lucca, Italia, fotografía intervenida con acuarela, por Lourdes Pérez',
-    altEn: 'Lucca, Italy, photograph intervened with watercolour, by Lourdes Pérez',
+    altEn: 'Lucca, Italy, photograph hand-painted with watercolor, by Lourdes Pérez',
     caption: 'Lucca, Italia\nFotografía intervenida con acuarela\n90 × 60 cm',
-    captionEn: 'Lucca, Italy\nPhotograph intervened with watercolour\n90 × 60 cm',
+    captionEn: 'Lucca, Italy\nPhotograph hand-painted with watercolor\n90 × 60 cm',
   },
   {
     src: '/fotografia-intervenida-gozo-malta-reinterpretando.jpeg',
     alt: 'Gozo, Malta, fotografía intervenida con acuarela, por Lourdes Pérez',
-    altEn: 'Gozo, Malta, photograph intervened with watercolour, by Lourdes Pérez',
+    altEn: 'Gozo, Malta, photograph hand-painted with watercolor, by Lourdes Pérez',
     caption: 'Gozo, Malta\nFotografía intervenida con acuarela\n90 × 60 cm',
-    captionEn: 'Gozo, Malta\nPhotograph intervened with watercolour\n90 × 60 cm',
+    captionEn: 'Gozo, Malta\nPhotograph hand-painted with watercolor\n90 × 60 cm',
   },
   {
     src: '/fotografia-intervenida-progreso-mexico-reinterpretando.jpeg',
     alt: 'Progreso, México, fotografía intervenida con acuarela, por Lourdes Pérez',
-    altEn: 'Progreso, Mexico, photograph intervened with watercolour, by Lourdes Pérez',
+    altEn: 'Progreso, Mexico, photograph hand-painted with watercolor, by Lourdes Pérez',
     caption: 'Progreso, México\nFotografía intervenida con acuarela\n90 × 60 cm',
-    captionEn: 'Progreso, Mexico\nPhotograph intervened with watercolour\n90 × 60 cm',
+    captionEn: 'Progreso, Mexico\nPhotograph hand-painted with watercolor\n90 × 60 cm',
   },
   {
     src: '/fotografia-intervenida-valle-de-bravo-mexico-reinterpretando.jpeg',
     alt: 'Valle de Bravo, México, fotografía intervenida con acuarela, por Lourdes Pérez',
-    altEn: 'Valle de Bravo, Mexico, photograph intervened with watercolour, by Lourdes Pérez',
+    altEn: 'Valle de Bravo, Mexico, photograph hand-painted with watercolor, by Lourdes Pérez',
     caption: 'Valle de Bravo, México\nFotografía intervenida con acuarela\n90 × 60 cm',
-    captionEn: 'Valle de Bravo, Mexico\nPhotograph intervened with watercolour\n90 × 60 cm',
+    captionEn: 'Valle de Bravo, Mexico\nPhotograph hand-painted with watercolor\n90 × 60 cm',
   },
 ]
 
@@ -329,7 +329,7 @@ export const mixtas: ObraPiece[] = [
     caption:
       'La niña que dejó de creer en los cuentos de hadas\nTécnica mixta: acuarela, acrílicos metálicos y detalles de hoja de oro sobre libro\n40 × 50 cm',
     captionEn:
-      'The Girl Who Stopped Believing in Fairy Tales\nMixed media: watercolour, metallic acrylics and gold leaf details on a book\n40 × 50 cm',
+      'The Girl Who Stopped Believing in Fairy Tales\nMixed media: watercolor, metallic acrylics and gold leaf on a book\n40 × 50 cm',
   },
   {
     src: '/tecnica-mixta-obra-cup-of-tea.jpeg',
@@ -345,7 +345,7 @@ export const mixtas: ObraPiece[] = [
     caption:
       'Old Brandy\nTécnica mixta\n90 × 60 cm\nPeriódico «La Nazione», número especial de Centenario, Italia, 1959',
     captionEn:
-      'Old Brandy\nMixed media\n90 × 60 cm\nNewspaper «La Nazione», Centenary special edition, Italy, 1959',
+      'Old Brandy\nMixed media\n90 × 60 cm\n«La Nazione» newspaper, special centennial edition, Italy, 1959',
   },
   {
     src: '/tecnica-mixta-obra-vuela.jpeg',
@@ -354,7 +354,7 @@ export const mixtas: ObraPiece[] = [
     caption:
       'Vuela\nTécnica mixta\n60 × 90 cm\nPeriódico «La Nazione», número especial de Centenario, Italia, 1959',
     captionEn:
-      'Vuela\nMixed media\n60 × 90 cm\nNewspaper «La Nazione», Centenary special edition, Italy, 1959',
+      'Vuela\nMixed media\n60 × 90 cm\n«La Nazione» newspaper, special centennial edition, Italy, 1959',
     focus: 'right',
   },
   {

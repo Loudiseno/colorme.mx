@@ -27,7 +27,7 @@ const featuredArticles = [
     image: '/ofrendas-india.jpeg',
     alt: 'India, where the soul walks barefoot',
     title: 'India: Where the Soul Walks Barefoot — Rituals of Farewell',
-    description: 'India is the spiritual heart of the planet. Discover its Hindu rituals and sacred colors.',
+    description: 'Often called the spiritual heart of the world, India has much to teach us about farewells. Discover its Hindu rituals and sacred colors.',
     category: 'Rituals and Colors of the World',
   },
 ]

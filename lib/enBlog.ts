@@ -49,7 +49,7 @@ export const enArticles: EnArticle[] = [
     title: 'How Long Does Grief Last? An Honest Answer',
     metaTitle: 'How Long Does Grief Last? An Honest Answer | ColorMe',
     description:
-      'Grief has no expiration date, but the pain does not stay at the same intensity forever. An honest look at how long grief lasts and how it changes over time.',
+      'Grief has no expiration date, but the pain doesn’t stay at the same intensity forever. An honest look at how long grief lasts and how it changes over time.',
     keywords: [
       'how long does grief last',
       'how long does grief last after losing a loved one',
@@ -66,21 +66,21 @@ export const enArticles: EnArticle[] = [
       { type: 'p', text: '“When will this pain stop?”' },
       {
         type: 'p',
-        text: 'It is the question almost everyone asks while grieving. We need to believe it will not last forever. We need a light at the end of the tunnel. So let me give you an honest answer.',
+        text: 'It’s the question almost everyone asks while grieving. We need to believe it won’t last forever. We need a light at the end of the tunnel. So let me give you an honest answer.',
       },
       { type: 'h2', text: 'The short answer' },
       {
         type: 'p',
-        text: 'There is no expiration date for grief. There is no morning when you wake up and say, “Alright, it is over.” There is no formula that says a loss takes exactly six months or a year to process.',
+        text: 'There’s no expiration date for grief. There’s no morning when you wake up and say, “Alright, it is over.” There’s no formula that says a loss takes exactly six months or a year to process.',
       },
       {
         type: 'p',
-        text: 'But here is the part that matters just as much: the pain does not stay at the same intensity forever. What changes is not that you forget — it is that you learn to carry the loss differently.',
+        text: 'But here is the part that matters just as much: the pain doesn’t stay at the same intensity forever. What changes isn’t that you forget — it’s that you learn to carry the loss differently.',
       },
       { type: 'h2', text: 'Why grief has no fixed timeline' },
       {
         type: 'p',
-        text: 'Grief is not a problem to be solved; it is a relationship that continues in a new form. Its length depends on many things: who you lost, how you lost them, the role that person played in your life, your support network, and your own history with loss.',
+        text: 'Grief isn’t a problem to be solved; it’s a relationship that continues in a new form. Its length depends on many things: who you lost, how you lost them, the role that person played in your life, your support network, and your own history with loss.',
       },
       {
         type: 'p',
@@ -93,16 +93,16 @@ export const enArticles: EnArticle[] = [
       },
       {
         type: 'p',
-        text: 'Those waves are not a sign you are going backward. They are how grief moves. Over time, the waves usually come less often and feel less overwhelming, even if they never disappear entirely.',
+        text: 'Those waves aren’t a sign you’re going backward. They’re how grief moves. Over time, the waves usually come less often and feel less overwhelming, even if they never disappear entirely.',
       },
-      { type: 'h2', text: 'Grief changes — it does not simply “end”' },
+      { type: 'h2', text: 'Grief changes — it doesn’t simply “end”' },
       {
         type: 'quote',
-        text: 'You do not get over grief. You grow around it. Your life gets bigger, and the loss becomes one part of a fuller story.',
+        text: 'You don’t get over grief. You grow around it. Your life gets bigger, and the loss becomes one part of a fuller story.',
       },
       {
         type: 'p',
-        text: 'A helpful way to picture it: imagine the grief as a ball inside a box, with a pain button on one wall. At first the ball is huge and hits the button constantly. As months pass the ball shrinks — so it hits the button less often. But when it does, it still hurts just as much. That is why grief can surprise you years later, and why that is completely normal.',
+        text: 'A helpful way to picture it: imagine the grief as a ball inside a box, with a pain button on one wall. At first the ball is huge and hits the button constantly. As months pass the ball shrinks — so it hits the button less often. But when it does, it still hurts just as much. That’s why grief can surprise you years later, and why that is completely normal.',
       },
       { type: 'h2', text: 'When it may be more than “normal” grief' },
       {
@@ -113,37 +113,37 @@ export const enArticles: EnArticle[] = [
         type: 'ul',
         items: [
           'You feel unable to function in daily life with no easing over time.',
-          'You are avoiding all reminders of the person, or clinging so tightly you cannot move at all.',
-          'You feel persistent guilt, worthlessness, or thoughts that life is not worth living.',
-          'You are using alcohol, substances, or overwork to avoid feeling anything.',
+          'You’re avoiding all reminders of the person, or clinging so tightly you can’t move at all.',
+          'You feel persistent guilt, worthlessness, or thoughts that life isn’t worth living.',
+          'You’re using alcohol, substances, or overwork to avoid feeling anything.',
         ],
       },
       {
         type: 'p',
-        text: 'Asking for help is not a failure to grieve “correctly.” It is one of the wisest, most loving things you can do for yourself.',
+        text: 'Asking for help isn’t a failure to grieve “correctly.” It’s one of the wisest, most loving things you can do for yourself.',
       },
       { type: 'h2', text: 'A gentler way through' },
       {
         type: 'p',
-        text: 'You do not have to talk your way through grief if words feel impossible. Art as therapy offers another door — a way to give shape to what you feel when language falls short. Drawing, color, and simple creative rituals can help you process loss at your own pace, without needing to explain or justify a thing.',
+        text: 'You don’t have to talk your way through grief if words feel impossible. Art as therapy offers another door — a way to give shape to what you feel when language falls short. Drawing, color, and simple creative rituals can help you process loss at your own pace, without needing to explain or justify a thing.',
       },
       {
         type: 'p',
-        text: 'However long your grief lasts, you are not doing it wrong. Be patient with yourself. Healing is not forgetting — it is learning to live with love and loss in the same heart.',
+        text: 'However long your grief lasts, you aren’t doing it wrong. Be patient with yourself. Healing isn’t forgetting — it’s learning to live with love and loss in the same heart.',
       },
     ],
     faq: [
       {
         q: 'Is it normal to grieve for years?',
-        a: 'Yes. Grief can soften over years while still resurfacing on anniversaries, birthdays, or unexpected moments. Ongoing grief is not a sign that something is wrong with you.',
+        a: 'Yes. Grief can soften over years while still resurfacing on anniversaries, birthdays, or unexpected moments. Ongoing grief isn’t a sign that something is wrong with you.',
       },
       {
         q: 'How long is “too long” to grieve?',
-        a: 'There is no fixed limit. What matters is not the calendar but whether the grief is easing over time and whether you can still engage with life. If it stays disabling with no relief, consider professional support.',
+        a: 'There’s no fixed limit. What matters isn’t the calendar but whether the grief is easing over time and whether you can still engage with life. If it stays disabling with no relief, consider professional support.',
       },
       {
         q: 'Does grief ever fully go away?',
-        a: 'Most people do not stop missing the person they lost. Instead, the pain becomes less constant and less overwhelming, and the love remains. You grow around the grief rather than erasing it.',
+        a: 'Most people don’t stop missing the person they lost. Instead, the pain becomes less constant and less overwhelming, and the love remains. You grow around the grief rather than erasing it.',
       },
     ],
     related: ['seven-stages-of-grief', 'grief-after-losing-a-parent'],
@@ -172,27 +172,27 @@ export const enArticles: EnArticle[] = [
     content: [
       {
         type: 'p',
-        text: 'You may have heard that grief comes in stages. It is a comforting idea — if there are steps, maybe there is a finish line. But the truth is gentler and messier than a checklist.',
+        text: 'You may have heard that grief comes in stages. It’s a comforting idea — if there are steps, maybe there is a finish line. But the truth is gentler and messier than a checklist.',
       },
       {
         type: 'p',
-        text: 'The stages are real, but they are not a straight staircase you climb once. They are more like weather: they come, they pass, they return. Understanding them can help you feel less alone and less “broken” when your grief does not behave the way you expected.',
+        text: 'The stages are real, but they aren’t a straight staircase you climb once. They’re more like weather: they come, they pass, they return. Understanding them can help you feel less alone and less “broken” when your grief doesn’t behave the way you expected.',
       },
       { type: 'h2', text: 'The 7 stages of grief' },
       { type: 'h3', text: '1. Shock' },
       {
         type: 'p',
-        text: 'In the first hours and days, the mind protects you with numbness. You may feel strangely calm, detached, or unable to cry. This is not coldness — it is your nervous system buffering a blow too big to absorb all at once.',
+        text: 'In the first hours and days, the mind protects you with numbness. You may feel strangely calm, detached, or unable to cry. This isn’t coldness — it’s your nervous system buffering a blow too big to absorb all at once.',
       },
       { type: 'h3', text: '2. Denial' },
       {
         type: 'p',
-        text: 'Part of you keeps expecting the person to walk through the door or call your phone. Denial is not stupidity; it is the heart taking in an unbearable reality in small, survivable doses.',
+        text: 'Part of you keeps expecting the person to walk through the door or call your phone. Denial isn’t stupidity; it’s the heart taking in an unbearable reality in small, survivable doses.',
       },
       { type: 'h3', text: '3. Anger' },
       {
         type: 'p',
-        text: 'Anger can point in every direction — at doctors, at yourself, at the person who died, at God, at the unfairness of it all. It often masks a deeper pain. Anger is not a moral failing; it is grief with nowhere to go.',
+        text: 'Anger can point in every direction — at doctors, at yourself, at the person who died, at God, at the unfairness of it all. It often masks a deeper pain. Anger isn’t a moral failing; it’s grief with nowhere to go.',
       },
       { type: 'h3', text: '4. Bargaining' },
       {
@@ -202,42 +202,42 @@ export const enArticles: EnArticle[] = [
       { type: 'h3', text: '5. Depression' },
       {
         type: 'p',
-        text: 'When the reality settles in, deep sadness follows. Energy drains away, the world feels grey, and even simple tasks feel enormous. This is not a disorder to rush past — it is the natural weight of love with nowhere to land.',
+        text: 'When the reality settles in, deep sadness follows. Energy drains away, the world feels gray, and even simple tasks feel enormous. This isn’t a disorder to rush past — it’s the natural weight of love with nowhere to land.',
       },
       { type: 'h3', text: '6. Acceptance' },
       {
         type: 'p',
-        text: 'Acceptance does not mean you are “okay” with the loss or that you stop missing the person. It means you begin to accept the reality of it and to find a way to live alongside it.',
+        text: 'Acceptance doesn’t mean you are “okay” with the loss or that you stop missing the person. It means you begin to accept the reality of it and to find a way to live alongside it.',
       },
       { type: 'h3', text: '7. Meaning' },
       {
         type: 'p',
         text: 'Many people describe a final movement: finding meaning. Not a silver lining that erases the pain, but a way to carry the person forward — through memory, ritual, creativity, or how you choose to live.',
       },
-      { type: 'h2', text: 'Why grief is not a straight line' },
+      { type: 'h2', text: 'Why grief isn’t a straight line' },
       {
         type: 'quote',
-        text: 'You might feel acceptance on Monday and be back in anger by Thursday. That is not regression. That is grief.',
+        text: 'You might feel acceptance on Monday and be back in anger by Thursday. That isn’t regression. That’s grief.',
       },
       {
         type: 'p',
-        text: 'You will not necessarily feel all seven stages, and rarely in order. You may skip some, revisit others, or feel two at once. There is no “right” sequence. The stages are a map to help you name your experience — not a schedule you must obey.',
+        text: 'You won’t necessarily feel all seven stages, and rarely in order. You may skip some, revisit others, or feel two at once. There’s no “right” sequence. The stages are a map to help you name your experience — not a schedule you must obey.',
       },
       { type: 'h2', text: 'How creativity helps you move through the stages' },
       {
         type: 'p',
-        text: 'Some feelings are too big or too tangled for words. Art as therapy gives grief a place to go. You do not need to know how to draw — a scribble in the color of your anger, a page for what you wish you had said, a small image of a memory. Externalising the emotion often loosens its grip and helps you move, gently, toward acceptance and meaning.',
+        text: 'Some feelings are too big or too tangled for words. Art as therapy gives grief a place to go. You don’t need to know how to draw — a scribble in the color of your anger, a page for what you wish you had said, a small image of a memory. Externalizing the emotion often loosens its grip and helps you move, gently, toward acceptance and meaning.',
       },
       { type: 'h2', text: 'When to reach out for support' },
       {
         type: 'p',
-        text: 'If you feel stuck in one stage for a long time, if the pain is not easing at all, or if you cannot function day to day, professional accompaniment can help. You do not have to navigate the stages alone.',
+        text: 'If you feel stuck in one stage for a long time, if the pain isn’t easing at all, or if you can’t function day to day, professional support can help. You don’t have to navigate the stages alone.',
       },
     ],
     faq: [
       {
         q: 'What are the 7 stages of grief in order?',
-        a: 'They are commonly listed as shock, denial, anger, bargaining, depression, acceptance, and meaning. In real life they rarely happen in a neat order — you may skip, repeat, or feel several at once.',
+        a: 'They’re commonly listed as shock, denial, anger, bargaining, depression, acceptance, and meaning. In real life they rarely happen in a neat order — you may skip, repeat, or feel several at once.',
       },
       {
         q: 'Do you have to go through all seven stages?',
@@ -245,7 +245,7 @@ export const enArticles: EnArticle[] = [
       },
       {
         q: 'What is the hardest stage of grief?',
-        a: 'It varies from person to person. For many, the depression stage feels heaviest, while others struggle most with anger or bargaining. There is no universal “worst” stage.',
+        a: 'It varies from person to person. For many, the depression stage feels heaviest, while others struggle most with anger or bargaining. There’s no universal “worst” stage.',
       },
     ],
     related: ['how-long-does-grief-last', 'grief-after-losing-a-parent'],
@@ -274,14 +274,14 @@ export const enArticles: EnArticle[] = [
     content: [
       {
         type: 'p',
-        text: 'Art as therapy is a form of psychotherapy that uses the creative process — drawing, painting, collage, clay, color — to explore emotions, reduce stress, and work through difficult experiences. The goal is not to make beautiful art. The goal is to make contact with what you feel.',
+        text: 'Art as therapy is a form of psychotherapy that uses the creative process — drawing, painting, collage, clay, color — to explore emotions, reduce stress, and work through difficult experiences. The goal isn’t to make beautiful art. The goal is to make contact with what you feel.',
       },
-      { type: 'h2', text: 'You do not need to be an artist' },
+      { type: 'h2', text: 'You don’t need to be an artist' },
       {
         type: 'p',
-        text: 'This is the first thing everyone worries about, so let us settle it: art as therapy has nothing to do with talent. Stick figures, scribbles, and messy color are perfect. In fact, the “worse” the drawing, the freer it often is. You are not being judged on technique — the image is simply a bridge to your inner world.',
+        text: 'This is the first thing everyone worries about, so let’s settle it: art as therapy has nothing to do with talent. Stick figures, scribbles, and messy color are perfect. In fact, the “worse” the drawing, the freer it often is. You aren’t being judged on technique — the image is simply a bridge to your inner world.',
       },
-      { type: 'h2', text: 'Why it works when words are not enough' },
+      { type: 'h2', text: 'Why it works when words aren’t enough' },
       {
         type: 'p',
         text: 'Much of what we feel lives below language — in the body, in images, in sensation. Trauma and grief especially can be hard to put into words. Making art bypasses the part of the brain that edits and explains, letting buried feelings surface safely, at your own pace.',
@@ -299,7 +299,7 @@ export const enArticles: EnArticle[] = [
         type: 'ul',
         items: [
           'A short check-in to notice how you are arriving and what you would like to explore.',
-          'A creative invitation — for example, “draw where you feel the tension in your body,” or “use color to show today’s mood.” There is no wrong response.',
+          'A creative invitation — for example, “draw where you feel the tension in your body,” or “use color to show today’s mood.” There’s no wrong response.',
           'A reflection, where you and the therapist look at the image together and gently unpack what came up. You always stay in control of how much you share.',
         ],
       },
@@ -317,17 +317,17 @@ export const enArticles: EnArticle[] = [
       { type: 'h2', text: 'Who is art as therapy for?' },
       {
         type: 'p',
-        text: 'Art as therapy helps children, adults, and older adults facing grief, anxiety, chronic illness, trauma, life transitions, or simply the wish to understand themselves better. It is especially valuable for people who find traditional talk therapy difficult or who feel “stuck” putting their experience into words.',
+        text: 'Art as therapy helps children, adults, and older adults facing grief, anxiety, chronic illness, trauma, life transitions, or simply the wish to understand themselves better. It’s especially valuable for people who find traditional talk therapy difficult or who feel “stuck” putting their experience into words.',
       },
       { type: 'h2', text: 'Art as therapy vs. an art class' },
       {
         type: 'p',
-        text: 'An art class teaches you to make art. Art as therapy uses art to help you heal, guided by a trained therapist who holds the emotional process safely. The focus is never the final product — it is you, and what the creative process reveals and releases.',
+        text: 'An art class teaches you to make art. Art as therapy uses art to help you heal, guided by a trained therapist who holds the emotional process safely. The focus is never the final product — it’s you, and what the creative process reveals and releases.',
       },
       { type: 'h2', text: 'Getting started' },
       {
         type: 'p',
-        text: 'You do not need supplies, skill, or a plan. You only need willingness to show up and make a mark. If you are curious, a first orientation session is a gentle way to see how it feels.',
+        text: 'You don’t need supplies, skill, or a plan. You only need willingness to show up and make a mark. If you are curious, a free introductory session is a gentle way to see how it feels.',
       },
     ],
     faq: [
@@ -337,7 +337,7 @@ export const enArticles: EnArticle[] = [
       },
       {
         q: 'What can art as therapy help with?',
-        a: 'It supports grief, anxiety, trauma, stress, chronic illness, life transitions, and self-understanding. It is especially helpful when feelings are hard to put into words.',
+        a: 'It supports grief, anxiety, trauma, stress, chronic illness, life transitions, and self-understanding. It’s especially helpful when feelings are hard to put into words.',
       },
       {
         q: 'Is art as therapy real therapy?',
@@ -370,7 +370,7 @@ export const enArticles: EnArticle[] = [
     content: [
       {
         type: 'p',
-        text: 'Anxiety keeps the mind sprinting into a future that has not happened yet. Art as therapy does something quietly powerful: it brings you back to your hands, your breath, and this present moment. You cannot worry about tomorrow and stay fully absorbed in mixing a color at the same time.',
+        text: 'Anxiety keeps the mind sprinting into a future that hasn’t happened yet. Art as therapy does something quietly powerful: it brings you back to your hands, your breath, and this present moment. You can’t worry about tomorrow and stay fully absorbed in mixing a color at the same time.',
       },
       { type: 'h2', text: 'Why creativity calms anxiety' },
       {
@@ -379,7 +379,7 @@ export const enArticles: EnArticle[] = [
       },
       {
         type: 'quote',
-        text: 'You cannot always think your way out of anxiety. Sometimes you have to make your way out.',
+        text: 'You can’t always think your way out of anxiety. Sometimes you have to make your way out.',
       },
       { type: 'h2', text: '4 simple art exercises to try today' },
       { type: 'h3', text: '1. Scribble release' },
@@ -390,12 +390,12 @@ export const enArticles: EnArticle[] = [
       { type: 'h3', text: '2. Color your feeling' },
       {
         type: 'p',
-        text: 'Ask yourself: if this anxiety had a color, what would it be? Fill a page with it, using pressure and movement that match the feeling. There is nothing to “make” — you are simply giving the emotion a place to exist outside of you.',
+        text: 'Ask yourself: if this anxiety had a color, what would it be? Fill a page with it, using pressure and movement that match the feeling. There’s nothing to “make” — you are simply giving the emotion a place to exist outside of you.',
       },
       { type: 'h3', text: '3. The worry container' },
       {
         type: 'p',
-        text: 'Draw a box, a jar, or a container of any kind. Inside it, write or draw the worries you are carrying today. Closing the lid is a symbolic way of telling your mind: these are held here for now, I can set them down.',
+        text: 'Draw a box, a jar, or a container of any kind. Inside it, write or draw the worries you’re carrying today. Closing the lid is a symbolic way of telling your mind: these are held here for now, I can set them down.',
       },
       { type: 'h3', text: '4. Mindful patterns' },
       {
@@ -405,18 +405,18 @@ export const enArticles: EnArticle[] = [
       { type: 'h2', text: 'What to expect' },
       {
         type: 'p',
-        text: 'You may not feel instant bliss — and that is okay. The aim is not to erase anxiety but to lower its volume and remind your body that it is safe right now. Practiced regularly, even for ten minutes, these tools build a reliable way to come back to yourself.',
+        text: 'You may not feel instant bliss — and that is okay. The aim isn’t to erase anxiety but to lower its volume and remind your body that it is safe right now. Practiced regularly, even for ten minutes, these tools build a reliable way to come back to yourself.',
       },
       { type: 'h2', text: 'When to seek professional support' },
       {
         type: 'p',
-        text: 'Self-care exercises are wonderful, but they are not a replacement for help when anxiety is taking over your life. If anxiety is constant, interfering with sleep, work, or relationships, working with an art therapist gives you a safe space to explore the roots of it — not just manage the symptoms.',
+        text: 'Self-care exercises are wonderful, but they aren’t a replacement for help when anxiety is taking over your life. If anxiety is constant, interfering with sleep, work, or relationships, working with an art therapist gives you a safe space to explore the roots of it — not just manage the symptoms.',
       },
     ],
     faq: [
       {
         q: 'Can art as therapy really help with anxiety?',
-        a: 'Yes. Creative, rhythmic activity calms the nervous system, interrupts anxious thought loops, and helps externalise worry, making it feel more manageable.',
+        a: 'Yes. Creative, rhythmic activity calms the nervous system, interrupts anxious thought loops, and helps externalize worry, making it feel more manageable.',
       },
       {
         q: 'What art is good for anxiety?',
@@ -458,7 +458,7 @@ export const enArticles: EnArticle[] = [
       { type: 'h2', text: 'Why losing a parent hits so deeply' },
       {
         type: 'p',
-        text: 'Your parents were, for most of your life, your first sense of home and safety. Losing them can bring a profound feeling of being unanchored — even if you are a fully grown adult with a family of your own. Many people describe suddenly feeling like an orphan, or like the generational “buffer” between them and mortality is gone.',
+        text: 'Your parents were, for most of your life, your first sense of home and safety. Losing them can bring a profound feeling of being unanchored — even if you’re a fully grown adult with a family of your own. Many people describe suddenly feeling like an orphan, or like the generational “buffer” between them and mortality is gone.',
       },
       { type: 'h2', text: 'When the relationship was complicated' },
       {
@@ -490,7 +490,7 @@ export const enArticles: EnArticle[] = [
           'Let yourself feel whatever comes — sadness, anger, numbness, even relief. None of it is wrong.',
           'Create small rituals: cook their recipe, visit a place they loved, light a candle on hard days.',
           'Tell their story. Writing or making art about your parent keeps the bond alive in a new form.',
-          'Protect your energy around people who minimise your loss. You do not owe anyone a timeline.',
+          'Protect your energy around people who minimize your loss. You don’t owe anyone a timeline.',
         ],
       },
       { type: 'h2', text: 'How art can help you carry it' },
@@ -501,7 +501,7 @@ export const enArticles: EnArticle[] = [
       { type: 'h2', text: 'When to reach out for support' },
       {
         type: 'p',
-        text: 'If your grief feels frozen, if guilt or unresolved feelings weigh on you, or if you simply do not want to walk this alone, accompaniment from a grief professional can help. There is no shame in needing support to grieve one of the biggest losses a person can face.',
+        text: 'If your grief feels frozen, if guilt or unresolved feelings weigh on you, or if you simply don’t want to walk this alone, support from a grief professional can help. There’s no shame in needing support to grieve one of the biggest losses a person can face.',
       },
     ],
     faq: [
@@ -515,7 +515,7 @@ export const enArticles: EnArticle[] = [
       },
       {
         q: 'How long does grief last after losing a parent?',
-        a: 'There is no set timeline. The intense pain usually softens over the first year or two, but missing your parent — especially on anniversaries and milestones — can continue for life and is completely normal.',
+        a: 'There’s no set timeline. The intense pain usually softens over the first year or two, but missing your parent — especially on anniversaries and milestones — can continue for life and is completely normal.',
       },
     ],
     related: ['how-long-does-grief-last', 'seven-stages-of-grief'],
@@ -544,12 +544,12 @@ export const enArticles: EnArticle[] = [
     content: [
       {
         type: 'p',
-        text: 'A cancer diagnosis changes everything in an instant. Beyond the physical treatment, there is an emotional storm: fear, uncertainty, loss of control, and a shifting sense of who you are. Art as therapy offers a space to tend to that inner world — the part of healing that scans and medications cannot reach.',
+        text: 'A cancer diagnosis changes everything in an instant. Beyond the physical treatment, there is an emotional storm: fear, uncertainty, loss of control, and a shifting sense of who you are. Art as therapy offers a space to tend to that inner world — the part of healing that scans and medications can’t reach.',
       },
       { type: 'h2', text: 'The emotional weight of cancer' },
       {
         type: 'p',
-        text: 'Patients often feel they must “stay strong” for everyone around them, leaving little room for their own fear and grief. Those unspoken emotions do not disappear — they build. Art as therapy gives them a safe, private outlet, without the pressure to find the right words or protect anyone else’s feelings.',
+        text: 'Patients often feel they must “stay strong” for everyone around them, leaving little room for their own fear and grief. Those unspoken emotions don’t disappear — they build. Art as therapy gives them a safe, private outlet, without the pressure to find the right words or protect anyone else’s feelings.',
       },
       { type: 'h2', text: 'What art as therapy offers during treatment' },
       {
@@ -564,7 +564,7 @@ export const enArticles: EnArticle[] = [
       },
       {
         type: 'quote',
-        text: 'You are not your diagnosis. Creativity reminds you that the person inside is still whole, still here, still you.',
+        text: 'You aren’t your diagnosis. Creativity reminds you that the person inside is still whole, still here, still you.',
       },
       { type: 'h2', text: 'Simple creative practices to try' },
       {
@@ -589,13 +589,13 @@ export const enArticles: EnArticle[] = [
       { type: 'h2', text: 'Finding support' },
       {
         type: 'p',
-        text: 'You do not have to hold all of it alone. Whether through a structured art as therapy process or small daily creative rituals, tending to your emotional health is part of your healing — not a luxury, and not a distraction from it.',
+        text: 'You don’t have to hold all of it alone. Whether through a structured art as therapy process or small daily creative rituals, tending to your emotional health is part of your healing — not a luxury, and not a distraction from it.',
       },
     ],
     faq: [
       {
         q: 'How does art as therapy help cancer patients?',
-        a: 'It reduces anxiety and stress, restores a sense of control, and gives patients a safe way to process fear and grief without needing words — supporting emotional wellbeing alongside medical treatment.',
+        a: 'It reduces anxiety and stress, restores a sense of control, and gives patients a safe way to process fear and grief without needing words — supporting emotional well-being alongside medical treatment.',
       },
       {
         q: 'Do you need art skills to benefit?',
@@ -632,21 +632,21 @@ export const enArticles: EnArticle[] = [
     content: [
       {
         type: 'p',
-        text: 'Grief does not always wait for death. When someone you love is seriously ill, ageing, or fading from a condition like dementia, you can begin to mourn while they are still here. This is called anticipatory grief — and it is one of the most confusing, isolating forms of loss.',
+        text: 'Grief doesn’t always wait for death. When someone you love is seriously ill, aging, or fading from a condition like dementia, you can begin to mourn while they are still here. This is called anticipatory grief — and it is one of the most confusing, isolating forms of loss.',
       },
       { type: 'h2', text: 'What is anticipatory grief?' },
       {
         type: 'p',
-        text: 'Anticipatory grief is the emotional response to an expected loss. You grieve the future you will not have, the decline you are watching, and the slow goodbyes along the way. It is common among caregivers, families facing a terminal diagnosis, and anyone loving someone through a long illness.',
+        text: 'Anticipatory grief is the emotional response to an expected loss. You grieve the future you won’t have, the decline you are watching, and the slow goodbyes along the way. It’s common among caregivers, families facing a terminal diagnosis, and anyone loving someone through a long illness.',
       },
       { type: 'h2', text: 'Why it feels so confusing' },
       {
         type: 'p',
-        text: 'Part of you is still hoping, caring, and showing up each day. Another part is already aching for a loss that has not happened. You may feel guilty for grieving “too soon,” or for the exhaustion and even relief that creep in. None of this makes you a bad person. It makes you human, carrying an impossible weight.',
+        text: 'Part of you is still hoping, caring, and showing up each day. Another part is already aching for a loss that hasn’t happened. You may feel guilty for grieving “too soon,” or for the exhaustion and even relief that creep in. None of this makes you a bad person. It makes you human, carrying an impossible weight.',
       },
       {
         type: 'quote',
-        text: 'Anticipatory grief is love and loss happening at the same time. You are saying hello and goodbye in the same breath.',
+        text: 'Anticipatory grief is love and loss happening at the same time. You’re saying hello and goodbye in the same breath.',
       },
       { type: 'h2', text: 'What it can look like' },
       {
@@ -664,33 +664,33 @@ export const enArticles: EnArticle[] = [
         items: [
           'Let both feelings exist: you can love someone fully and grieve them at the same time.',
           'Say what matters now. Anticipatory grief can be an invitation to express love, forgiveness, and gratitude while there is still time.',
-          'Care for yourself too. Caregiver burnout is real — rest is not a betrayal.',
+          'Care for yourself too. Caregiver burnout is real — rest isn’t a betrayal.',
           'Use art or writing to hold feelings too big to say out loud.',
         ],
       },
       { type: 'h2', text: 'How art helps in this in-between' },
       {
         type: 'p',
-        text: 'When you cannot say the words — to them or to yourself — art can. A drawn letter, an image of a shared memory, a page of color for the day’s emotion: these give your anticipatory grief a safe place to live, so it does not have to be carried silently.',
+        text: 'When you can’t say the words — to them or to yourself — art can. A drawn letter, an image of a shared memory, a page of color for the day’s emotion: these give your anticipatory grief a safe place to live, so it doesn’t have to be carried silently.',
       },
-      { type: 'h2', text: 'You do not have to carry it alone' },
+      { type: 'h2', text: 'You don’t have to carry it alone' },
       {
         type: 'p',
-        text: 'Anticipatory grief is real grief, and it deserves support. If you are walking someone toward the end of their life, accompaniment for you matters just as much as care for them.',
+        text: 'Anticipatory grief is real grief, and it deserves support. If you’re walking someone toward the end of their life, support for you matters just as much as care for them.',
       },
     ],
     faq: [
       {
         q: 'Is it normal to grieve before someone dies?',
-        a: 'Yes. Anticipatory grief is a well-recognised experience, especially for caregivers and families facing a terminal illness. Mourning a loss before it happens does not mean you are giving up hope.',
+        a: 'Yes. Anticipatory grief is a well-recognized experience, especially for caregivers and families facing a terminal illness. Mourning a loss before it happens doesn’t mean you are giving up hope.',
       },
       {
         q: 'Does anticipatory grief make the loss easier later?',
-        a: 'Not necessarily. It does not “use up” your grief. After the death you may still grieve deeply — but having expressed love and said goodbye can bring some peace.',
+        a: 'Not necessarily. It doesn’t “use up” your grief. After the death you may still grieve deeply — but having expressed love and said goodbye can bring some peace.',
       },
       {
         q: 'Is feeling relief when someone dies wrong?',
-        a: 'No. Relief after a long illness — that their suffering is over, or that caregiving has ended — is common and human. It does not mean you loved them any less.',
+        a: 'No. Relief after a long illness — that their suffering is over, or that caregiving has ended — is common and human. It doesn’t mean you loved them any less.',
       },
     ],
     related: ['how-long-does-grief-last', 'grief-after-losing-a-parent'],
@@ -703,7 +703,7 @@ export const enArticles: EnArticle[] = [
     title: 'Pet Loss Grief: Why Losing a Pet Hurts So Much',
     metaTitle: 'Pet Loss Grief: Why It Hurts So Much & How to Cope | ColorMe',
     description:
-      'Losing a pet is a real and profound loss. Learn why pet loss grief hurts so deeply, why your pain is valid, and gentle ways to cope and honour your companion.',
+      'Losing a pet is a real and profound loss. Learn why pet loss grief hurts so deeply, why your pain is valid, and gentle ways to cope and honor your companion.',
     keywords: [
       'pet loss grief',
       'losing a pet',
@@ -719,41 +719,41 @@ export const enArticles: EnArticle[] = [
     content: [
       {
         type: 'p',
-        text: 'If you have lost a pet and the grief has floored you, you are not overreacting. Losing an animal companion can hurt as much as losing a person — sometimes more. Your pain is real, and it is valid.',
+        text: 'If you have lost a pet and the grief has floored you, you aren’t overreacting. Losing an animal companion can hurt as much as losing a person — sometimes more. Your pain is real, and it is valid.',
       },
       { type: 'h2', text: 'Why pet loss cuts so deep' },
       {
         type: 'p',
-        text: 'A pet offers something rare: unconditional love with no judgement. They are woven into the fabric of daily life — the morning greeting, the walk, the warm weight beside you. When they die, you lose not just a companion but a constant source of comfort and a witness to your everyday world.',
+        text: 'A pet offers something rare: unconditional love with no judgment. They’re woven into the fabric of daily life — the morning greeting, the walk, the warm weight beside you. When they die, you lose not just a companion but a constant source of comfort and a witness to your everyday world.',
       },
       { type: 'h2', text: 'The pain of disenfranchised grief' },
       {
         type: 'p',
-        text: 'Part of what makes pet loss so hard is that society often minimises it. “It was just a dog.” “You can get another one.” These comments can leave you grieving in silence, feeling you have no right to hurt this much. This is called disenfranchised grief — real loss that goes unacknowledged.',
+        text: 'Part of what makes pet loss so hard is that society often minimizes it. “It was just a dog.” “You can get another one.” These comments can leave you grieving in silence, feeling you have no right to hurt this much. This is called disenfranchised grief — real loss that goes unacknowledged.',
       },
       {
         type: 'quote',
-        text: 'The size of your grief reflects the size of the love. There is no “just” about it.',
+        text: 'The size of your grief reflects the size of the love. There’s no “just” about it.',
       },
       { type: 'h2', text: 'Gentle ways to cope' },
       {
         type: 'ul',
         items: [
-          'Let yourself grieve fully, without apologising for it.',
+          'Let yourself grieve fully, without apologizing for it.',
           'Create a small ritual or memorial — a photo, a paw print, a special spot.',
-          'Make art about your pet: draw a favourite memory or a portrait, however imperfect.',
+          'Make art about your pet: draw a favorite memory or a portrait, however imperfect.',
           'Talk to people who understand, and protect your energy around those who dismiss it.',
         ],
       },
-      { type: 'h2', text: 'Honouring the bond through art' },
+      { type: 'h2', text: 'Honoring the bond through art' },
       {
         type: 'p',
-        text: 'Creating something in memory of your pet can be deeply healing — a drawing, a page of the things you loved about them, a colour that reminds you of them. It keeps the bond alive in a new form and gives your grief a place to go.',
+        text: 'Creating something in memory of your pet can be deeply healing — a drawing, a page of the things you loved about them, a color that reminds you of them. It keeps the bond alive in a new form and gives your grief a place to go.',
       },
       { type: 'h2', text: 'When to seek support' },
       {
         type: 'p',
-        text: 'If the grief feels overwhelming, or the world around you does not understand, you do not have to carry it alone. Support for pet loss is not silly — it is a compassionate response to a genuine loss.',
+        text: 'If the grief feels overwhelming, or the world around you doesn’t understand, you don’t have to carry it alone. Support for pet loss isn’t silly — it’s a compassionate response to a genuine loss.',
       },
     ],
     faq: [
@@ -767,7 +767,7 @@ export const enArticles: EnArticle[] = [
       },
       {
         q: 'How long does grief over a pet last?',
-        a: 'There is no set timeline. The sharpest pain usually eases over weeks and months, but missing your companion can continue and may resurface on anniversaries.',
+        a: 'There’s no set timeline. The sharpest pain usually eases over weeks and months, but missing your companion can continue and may resurface on anniversaries.',
       },
     ],
     related: ['how-long-does-grief-last', 'seven-stages-of-grief'],
@@ -801,13 +801,13 @@ export const enArticles: EnArticle[] = [
       { type: 'h2', text: 'What is complicated grief?' },
       {
         type: 'p',
-        text: 'Complicated grief is a persistent, intense form of mourning that does not ease over time and significantly interferes with daily functioning. It is not a weakness or a failure to “move on” — it is a signal that the loss is too heavy to carry alone.',
+        text: 'Complicated grief is a persistent, intense form of mourning that doesn’t ease over time and significantly interferes with daily functioning. It isn’t a weakness or a failure to “move on” — it’s a signal that the loss is too heavy to carry alone.',
       },
       { type: 'h2', text: 'Signs grief may be stuck' },
       {
         type: 'ul',
         items: [
-          'Intense longing or preoccupation with the person that does not lessen over many months.',
+          'Intense longing or preoccupation with the person that doesn’t lessen over many months.',
           'An inability to accept the reality of the death.',
           'Avoiding all reminders — or being unable to do anything but focus on the loss.',
           'Feeling that life has no meaning, or that a part of you died too.',
@@ -821,12 +821,12 @@ export const enArticles: EnArticle[] = [
       },
       {
         type: 'quote',
-        text: 'Needing help to grieve is not a sign that you loved wrong. It is a sign that you loved deeply.',
+        text: 'Needing help to grieve isn’t a sign that you loved wrong. It’s a sign that you loved deeply.',
       },
       { type: 'h2', text: 'How support helps' },
       {
         type: 'p',
-        text: 'Complicated grief usually does not resolve on its own — but it responds well to support. Grief-focused accompaniment helps you face the loss safely, work through what is stuck, and slowly find a way to live alongside it. Art as therapy can be especially helpful when the pain is too tangled or too deep for words.',
+        text: 'Complicated grief usually doesn’t resolve on its own — but it responds well to support. Grief-focused support helps you face the loss safely, work through what is stuck, and slowly find a way to live alongside it. Art as therapy can be especially helpful when the pain is too tangled or too deep for words.',
       },
       { type: 'h2', text: 'When to reach out' },
       {
@@ -841,7 +841,7 @@ export const enArticles: EnArticle[] = [
       },
       {
         q: 'How long before grief is considered “complicated”?',
-        a: 'There is no exact cutoff, but grief that remains severe and disabling roughly a year or more after the loss, with no improvement, may be complicated grief worth discussing with a professional.',
+        a: 'There’s no exact cutoff, but grief that remains severe and disabling roughly a year or more after the loss, with no improvement, may be complicated grief worth discussing with a professional.',
       },
       {
         q: 'Can complicated grief be treated?',
@@ -874,7 +874,7 @@ export const enArticles: EnArticle[] = [
     content: [
       {
         type: 'p',
-        text: 'You do not need a studio, expensive materials, or any artistic skill to benefit from art as therapy at home. A pen and paper are enough. These eight exercises help you process emotions, calm your mind, and reconnect with yourself. There is no wrong way to do them.',
+        text: 'You don’t need a studio, expensive materials, or any artistic skill to benefit from art as therapy at home. A pen and paper are enough. These eight exercises help you process emotions, calm your mind, and reconnect with yourself. There’s no wrong way to do them.',
       },
       { type: 'h2', text: 'Before you begin' },
       {
@@ -902,7 +902,7 @@ export const enArticles: EnArticle[] = [
         type: 'p',
         text: 'Draw a jar or box and place your worries inside it. Closing the lid tells your mind you can set them down for now.',
       },
-      { type: 'h3', text: '5. A letter you will not send' },
+      { type: 'h3', text: '5. A letter you won’t send' },
       {
         type: 'p',
         text: 'Write or draw a message to someone — living or gone — saying what you never got to say. This is powerful for grief and unfinished goodbyes.',
@@ -910,7 +910,7 @@ export const enArticles: EnArticle[] = [
       { type: 'h3', text: '6. Mandala for focus' },
       {
         type: 'p',
-        text: 'Draw a circle and fill it with repeating patterns from the centre outward. The rhythm quiets a racing mind, like a moving meditation.',
+        text: 'Draw a circle and fill it with repeating patterns from the center outward. The rhythm quiets a racing mind, like a moving meditation.',
       },
       { type: 'h3', text: '7. Gratitude page' },
       {
@@ -920,16 +920,16 @@ export const enArticles: EnArticle[] = [
       { type: 'h3', text: '8. Then and now' },
       {
         type: 'p',
-        text: 'Divide a page in two: how you felt before a hard event, and how you feel now. It helps you see movement and honour how far you have come.',
+        text: 'Divide a page in two: how you felt before a hard event, and how you feel now. It helps you see movement and honor how far you have come.',
       },
       {
         type: 'quote',
-        text: 'The page cannot judge you. That is exactly why it can hold what words cannot.',
+        text: 'The page can’t judge you. That’s exactly why it can hold what words can’t.',
       },
       { type: 'h2', text: 'When to go deeper' },
       {
         type: 'p',
-        text: 'These exercises are wonderful self-care, but they are not a substitute for support when you are struggling. If painful feelings surface and feel too big to hold alone, working with an art therapist gives you a safe space to explore them.',
+        text: 'These exercises are wonderful self-care, but they aren’t a substitute for support when you are struggling. If painful feelings surface and feel too big to hold alone, working with an art therapist gives you a safe space to explore them.',
       },
     ],
     faq: [
@@ -939,7 +939,7 @@ export const enArticles: EnArticle[] = [
       },
       {
         q: 'Do art as therapy exercises really work?',
-        a: 'Yes. Simple creative activities help regulate the nervous system, externalise difficult emotions, and build self-awareness, even done on your own.',
+        a: 'Yes. Simple creative activities help regulate the nervous system, externalize difficult emotions, and build self-awareness, even done on your own.',
       },
       {
         q: 'Can I do art as therapy exercises if I can’t draw?',
@@ -956,7 +956,7 @@ export const enArticles: EnArticle[] = [
     title: 'Art as Therapy for Children: Helping Kids Express Big Feelings',
     metaTitle: 'Art as Therapy for Children: Helping Kids Express Feelings | ColorMe',
     description:
-      'Children often cannot put big feelings into words — but they can draw them. Learn how art as therapy helps kids process emotions, grief, and anxiety, and how to support them.',
+      'Children often can’t put big feelings into words — but they can draw them. Learn how art as therapy helps kids process emotions, grief, and anxiety, and how to support them.',
     keywords: [
       'art as therapy for children',
       'art as therapy for kids',
@@ -972,7 +972,7 @@ export const enArticles: EnArticle[] = [
     content: [
       {
         type: 'p',
-        text: 'Children feel just as deeply as adults, but they rarely have the words to explain it. A four-year-old cannot say “I feel anxious and abandoned.” But they can draw a tiny figure alone in a big, dark space. For kids, art is a natural language — and art as therapy meets them exactly where they are.',
+        text: 'Children feel just as deeply as adults, but they rarely have the words to explain it. A four-year-old can’t say “I feel anxious and abandoned.” But they can draw a tiny figure alone in a big, dark space. For kids, art is a natural language — and art as therapy meets them exactly where they are.',
       },
       { type: 'h2', text: 'Why art works so well for children' },
       {
@@ -984,7 +984,7 @@ export const enArticles: EnArticle[] = [
         type: 'ul',
         items: [
           'Grief and loss, including the death of a loved one or a pet.',
-          'Anxiety, fears, and worries they cannot explain.',
+          'Anxiety, fears, and worries they can’t explain.',
           'Big life changes: divorce, a new sibling, moving, or starting school.',
           'Trauma or difficult experiences that are hard to talk about.',
           'Building confidence, emotional vocabulary, and self-regulation.',
@@ -997,7 +997,7 @@ export const enArticles: EnArticle[] = [
       { type: 'h2', text: 'How a session works' },
       {
         type: 'p',
-        text: 'In child art as therapy, a trained therapist creates a safe, playful space with simple materials. The child is invited to draw, paint, or build freely. The therapist gently notices themes and feelings in the work, following the child’s lead rather than directing them. There is never pressure to explain or perform.',
+        text: 'In child art as therapy, a trained therapist creates a safe, playful space with simple materials. The child is invited to draw, paint, or build freely. The therapist gently notices themes and feelings in the work, following the child’s lead rather than directing them. There’s never pressure to explain or perform.',
       },
       { type: 'h2', text: 'Simple ways parents can support at home' },
       {
@@ -1005,14 +1005,14 @@ export const enArticles: EnArticle[] = [
         items: [
           'Offer art materials and time, without correcting or judging the result.',
           'Ask open, curious questions: “Tell me about your drawing,” instead of “What is that?”',
-          'Let them lead — do not force meaning or interpret their art for them.',
+          'Let them lead — don’t force meaning or interpret their art for them.',
           'Notice and name feelings gently: “It looks like this part feels stormy.”',
         ],
       },
       { type: 'h2', text: 'When to seek professional support' },
       {
         type: 'p',
-        text: 'If a child is struggling with grief, anxiety, big behavioural changes, or a difficult experience, a professional art therapist can help them process it safely. Early support gives children tools that last a lifetime.',
+        text: 'If a child is struggling with grief, anxiety, big behavioral changes, or a difficult experience, a professional art therapist can help them process it safely. Early support gives children tools that last a lifetime.',
       },
     ],
     faq: [
@@ -1022,7 +1022,7 @@ export const enArticles: EnArticle[] = [
       },
       {
         q: 'How does art as therapy help a grieving child?',
-        a: 'It lets children express grief they cannot put into words, gives them a safe outlet for confusing feelings, and offers a sense of control and relief during a frightening time.',
+        a: 'It lets children express grief they can’t put into words, gives them a safe outlet for confusing feelings, and offers a sense of control and relief during a frightening time.',
       },
       {
         q: 'What can parents do at home?',
@@ -1055,9 +1055,9 @@ export const enArticles: EnArticle[] = [
     content: [
       {
         type: 'p',
-        text: 'When you lose a baby to miscarriage, stillbirth, or in the first days of life, you do not just lose a pregnancy. You lose a future — the name you imagined, the first steps, the whole life you had already begun to dream. Your baby existed, and your grief is real.',
+        text: 'When you lose a baby to miscarriage, stillbirth, or in the first days of life, you don’t just lose a pregnancy. You lose a future — the name you imagined, the first steps, the whole life you had already begun to dream. Your baby existed, and your grief is real.',
       },
-      { type: 'h2', text: 'A grief the world often cannot see' },
+      { type: 'h2', text: 'A grief the world often can’t see' },
       {
         type: 'p',
         text: 'Perinatal loss is one of the loneliest griefs, because others often never met your baby and may not know what to say. Some stay silent, or offer well-meaning words that wound — “at least it was early,” “you can try again.” But your bond with your baby was real from the start, and so is your loss.',
@@ -1070,18 +1070,18 @@ export const enArticles: EnArticle[] = [
       {
         type: 'ul',
         items: [
-          'Deep sadness and longing for the baby you will not raise.',
-          'Guilt or the endless question of whether you did something wrong (you almost certainly did not).',
+          'Deep sadness and longing for the baby you won’t raise.',
+          'Guilt or the endless question of whether you did something wrong (you almost certainly didn’t).',
           'Anger, envy around others’ pregnancies, or fear about the future.',
-          'A sense of isolation, as if you are grieving alone.',
+          'A sense of isolation, as if you’re grieving alone.',
         ],
       },
       { type: 'h2', text: 'For partners, too' },
       {
         type: 'p',
-        text: 'Partners grieve this loss as well, often silently while trying to be strong. There is no right way to grieve a baby, and no comparison of whose pain is greater. Both of you are allowed to mourn.',
+        text: 'Partners grieve this loss as well, often silently while trying to be strong. There’s no right way to grieve a baby, and no comparison of whose pain is greater. Both of you’re allowed to mourn.',
       },
-      { type: 'h2', text: 'Ways to honour your baby and your grief' },
+      { type: 'h2', text: 'Ways to honor your baby and your grief' },
       {
         type: 'ul',
         items: [
@@ -1091,20 +1091,20 @@ export const enArticles: EnArticle[] = [
           'Use art to express what has no words — a page of color, an image of the love you carry.',
         ],
       },
-      { type: 'h2', text: 'You do not have to grieve alone' },
+      { type: 'h2', text: 'You don’t have to grieve alone' },
       {
         type: 'p',
-        text: 'This loss deserves acknowledgement and support. If the grief feels overwhelming, or those around you cannot hold it, compassionate accompaniment can help you carry it and heal at your own pace.',
+        text: 'This loss deserves acknowledgement and support. If the grief feels overwhelming, or those around you can’t hold it, compassionate support can help you carry it and heal at your own pace.',
       },
     ],
     faq: [
       {
         q: 'Is it normal to grieve deeply after an early miscarriage?',
-        a: 'Yes. Grief is not measured by how many weeks the pregnancy lasted. The bond and the dreams were real from the beginning, so profound grief is completely valid.',
+        a: 'Yes. Grief isn’t measured by how many weeks the pregnancy lasted. The bond and the dreams were real from the beginning, so profound grief is completely valid.',
       },
       {
         q: 'Was the miscarriage my fault?',
-        a: 'Almost always, no. The vast majority of miscarriages are caused by factors entirely outside your control. Guilt is common, but it does not mean you did anything wrong.',
+        a: 'Almost always, no. The vast majority of miscarriages are caused by factors entirely outside your control. Guilt is common, but it doesn’t mean you did anything wrong.',
       },
       {
         q: 'How can I support my partner after pregnancy loss?',
@@ -1137,7 +1137,7 @@ export const enArticles: EnArticle[] = [
     content: [
       {
         type: 'p',
-        text: 'When someone we love is grieving, we freeze. We are so afraid of saying the wrong thing that we sometimes say nothing at all. But your presence matters far more than finding perfect words. Here is how to show up.',
+        text: 'When someone we love is grieving, we freeze. We’re so afraid of saying the wrong thing that we sometimes say nothing at all. But your presence matters far more than finding perfect words. Here is how to show up.',
       },
       { type: 'h2', text: 'What helps to say' },
       {
@@ -1163,12 +1163,12 @@ export const enArticles: EnArticle[] = [
       },
       {
         type: 'quote',
-        text: 'Grief does not need to be fixed. It needs to be witnessed.',
+        text: 'Grief doesn’t need to be fixed. It needs to be witnessed.',
       },
       { type: 'h2', text: 'Why those phrases hurt' },
       {
         type: 'p',
-        text: 'Most unhelpful comments try to minimise the pain or rush the person past it. Even when kindly meant, they can leave a grieving person feeling unseen or pressured to hide what they feel. You do not need to explain the loss or find a silver lining — you just need to stay.',
+        text: 'Most unhelpful comments try to minimize the pain or rush the person past it. Even when kindly meant, they can leave a grieving person feeling unseen or pressured to hide what they feel. You don’t need to explain the loss or find a silver lining — you just need to stay.',
       },
       { type: 'h2', text: 'Showing up beyond words' },
       {
@@ -1193,11 +1193,11 @@ export const enArticles: EnArticle[] = [
       },
       {
         q: 'What should you not say to someone grieving?',
-        a: 'Avoid phrases that minimise or rush the loss, like “everything happens for a reason,” “at least…,” “they’re in a better place,” or “it’s time to move on.”',
+        a: 'Avoid phrases that minimize or rush the loss, like “everything happens for a reason,” “at least…,” “they’re in a better place,” or “it’s time to move on.”',
       },
       {
         q: 'Is it okay to mention the person who died?',
-        a: 'Yes. Saying their name and sharing memories is usually comforting. The grieving person has not forgotten them — being able to talk about them often helps.',
+        a: 'Yes. Saying their name and sharing memories is usually comforting. The grieving person hasn’t forgotten them — being able to talk about them often helps.',
       },
     ],
     related: ['seven-stages-of-grief', 'grief-after-losing-a-parent'],
@@ -1220,22 +1220,22 @@ export const enArticles: EnArticle[] = [
       'processing trauma',
     ],
     image: '/arte-y-trauma.webp',
-    imageAlt: 'Art as therapy for trauma — healing what words cannot reach',
+    imageAlt: 'Art as therapy for trauma — healing what words can’t reach',
     datePublished: '2026-07-30',
     readingTime: '6 min read',
     content: [
       {
         type: 'p',
-        text: 'Trauma is not stored the way ordinary memories are. It lives in the body, in sensations and images, often in a place words cannot easily reach. This is why talking alone sometimes is not enough — and why art as therapy can be so powerful for healing trauma.',
+        text: 'Trauma isn’t stored the way ordinary memories are. It lives in the body, in sensations and images, often in a place words can’t easily reach. This is why talking alone sometimes isn’t enough — and why art as therapy can be so powerful for healing trauma.',
       },
       { type: 'h2', text: 'Why trauma resists words' },
       {
         type: 'p',
-        text: 'During overwhelming experiences, the brain’s language centres can go offline while sensory and emotional memory keeps recording. Later, the trauma may surface as flashbacks, tension, or dread rather than a clear story. Art offers a different route in — through image, color, and the body — allowing what is wordless to be expressed safely.',
+        text: 'During overwhelming experiences, the brain’s language centers can go offline while sensory and emotional memory keeps recording. Later, the trauma may surface as flashbacks, tension, or dread rather than a clear story. Art offers a different route in — through image, color, and the body — allowing what is wordless to be expressed safely.',
       },
       {
         type: 'quote',
-        text: 'You do not have to relive a trauma to heal it. Sometimes you only have to give it a shape.',
+        text: 'You don’t have to relive a trauma to heal it. Sometimes you only have to give it a shape.',
       },
       { type: 'h2', text: 'How art as therapy helps' },
       {
@@ -1251,7 +1251,7 @@ export const enArticles: EnArticle[] = [
       { type: 'h2', text: 'Safety comes first' },
       {
         type: 'p',
-        text: 'Trauma work should never be rushed. A trained art therapist moves at your pace, building safety and grounding before approaching anything painful. You are always in control of how much you explore and share. The goal is not to reopen wounds, but to help them heal.',
+        text: 'Trauma work should never be rushed. A trained art therapist moves at your pace, building safety and grounding before approaching anything painful. You’re always in control of how much you explore and share. The goal isn’t to reopen wounds, but to help them heal.',
       },
       { type: 'h2', text: 'A note on doing this alone' },
       {
@@ -1270,7 +1270,7 @@ export const enArticles: EnArticle[] = [
       },
       {
         q: 'Is art as therapy safe for trauma?',
-        a: 'When guided by a trained therapist who prioritises grounding and pacing, yes. Trauma-informed art as therapy is designed to help wounds heal, not reopen them.',
+        a: 'When guided by a trained therapist who prioritizes grounding and pacing, yes. Trauma-informed art as therapy is designed to help wounds heal, not reopen them.',
       },
     ],
     related: ['what-is-art-therapy', 'art-therapy-for-anxiety'],
@@ -1283,7 +1283,7 @@ export const enArticles: EnArticle[] = [
     title: 'What Is a Thanatologist? How Grief Specialists Help',
     metaTitle: 'What Is a Thanatologist? How Grief Specialists Help | ColorMe',
     description:
-      'A thanatologist is a specialist in death, dying, and grief who accompanies people through loss. Learn what thanatology is, what a thanatologist does, and when to see one.',
+      'A thanatologist is a specialist in death, dying, and grief who supports people through loss. Learn what thanatology is, what a thanatologist does, and when to see one.',
     keywords: [
       'what is a thanatologist',
       'thanatology',
@@ -1293,13 +1293,13 @@ export const enArticles: EnArticle[] = [
       'thanatologist meaning',
     ],
     image: '/tanatologia-acompanamiento-duelo.webp',
-    imageAlt: 'What is a thanatologist — a specialist who accompanies people through grief',
+    imageAlt: 'What is a thanatologist — a specialist who supports people through grief',
     datePublished: '2026-07-30',
     readingTime: '5 min read',
     content: [
       {
         type: 'p',
-        text: 'The word “thanatologist” is unfamiliar to many people — but the work is deeply human. A thanatologist is a professional who specialises in death, dying, and grief, accompanying people through some of the hardest passages of life.',
+        text: 'The word “thanatologist” is unfamiliar to many people — but the work is deeply human. A thanatologist is a professional who specializes in death, dying, and grief, supporting people through some of the hardest passages of life.',
       },
       { type: 'h2', text: 'What is thanatology?' },
       {
@@ -1314,17 +1314,17 @@ export const enArticles: EnArticle[] = [
           'Supports those facing a terminal diagnosis, and their families.',
           'Helps with anticipatory grief and end-of-life processes.',
           'Guides people through non-death losses too: divorce, illness, major life change.',
-          'Offers tools and a safe, non-judgemental space to process loss.',
+          'Offers tools and a safe, non-judgmental space to process loss.',
         ],
       },
       {
         type: 'quote',
-        text: 'A thanatologist does not take the pain away. They walk beside you so you do not have to face it alone.',
+        text: 'A thanatologist doesn’t take the pain away. They walk beside you so you don’t have to face it alone.',
       },
       { type: 'h2', text: 'When might you see a thanatologist?' },
       {
         type: 'p',
-        text: 'You might reach out when a loss feels too heavy to carry alone, when you are supporting a dying loved one, when grief has become stuck, or when you simply want compassionate guidance through a painful transition. You do not have to be “in crisis” to deserve support.',
+        text: 'You might reach out when a loss feels too heavy to carry alone, when you are supporting a dying loved one, when grief has become stuck, or when you simply want compassionate guidance through a painful transition. You don’t have to be “in crisis” to deserve support.',
       },
       { type: 'h2', text: 'Thanatology and art as therapy together' },
       {
@@ -1335,7 +1335,7 @@ export const enArticles: EnArticle[] = [
     faq: [
       {
         q: 'What does a thanatologist do?',
-        a: 'A thanatologist specialises in death, dying, and grief. They accompany people through bereavement, terminal illness, anticipatory grief, and other losses, offering tools and a safe space to process them.',
+        a: 'A thanatologist specializes in death, dying, and grief. They support people through bereavement, terminal illness, anticipatory grief, and other losses, offering tools and a safe space to process them.',
       },
       {
         q: 'What is the difference between a thanatologist and a therapist?',
@@ -1372,12 +1372,12 @@ export const enArticles: EnArticle[] = [
     content: [
       {
         type: 'p',
-        text: 'A mandala is a circular design radiating from a centre point. For thousands of years, across many cultures, mandalas have been used for meditation, prayer, and healing. In art as therapy, they are a simple, powerful tool for calming the mind and returning to yourself.',
+        text: 'A mandala is a circular design radiating from a center point. For thousands of years, across many cultures, mandalas have been used for meditation, prayer, and healing. In art as therapy, they are a simple, powerful tool for calming the mind and returning to yourself.',
       },
       { type: 'h2', text: 'What mandalas represent' },
       {
         type: 'p',
-        text: 'The word “mandala” means “circle” in Sanskrit. The circle symbolises wholeness, unity, and the cycles of life. Working from the centre outward can feel like an act of gathering yourself — of finding a still point in the middle of everything.',
+        text: 'The word “mandala” means “circle” in Sanskrit. The circle symbolizes wholeness, unity, and the cycles of life. Working from the center outward can feel like an act of gathering yourself — of finding a still point in the middle of everything.',
       },
       { type: 'h2', text: 'Why they calm the mind' },
       {
@@ -1397,22 +1397,22 @@ export const enArticles: EnArticle[] = [
       {
         type: 'ul',
         items: [
-          'Draw a dot in the centre of your page and a light circle around it.',
+          'Draw a dot in the center of your page and a light circle around it.',
           'Add simple shapes radiating outward — petals, dots, waves — repeating them around the circle.',
-          'Work slowly, letting each ring build on the last. There is no “right” design.',
+          'Work slowly, letting each ring build on the last. There’s no “right” design.',
           'Add color intuitively, choosing whatever feels calming or true today.',
         ],
       },
       { type: 'h2', text: 'Using mandalas in daily life' },
       {
         type: 'p',
-        text: 'You do not need to be an artist. Even coloring a pre-drawn mandala for ten minutes can lower stress and steady a racing mind. Keep a small mandala practice for hard days — it is a portable way to come back to calm.',
+        text: 'You don’t need to be an artist. Even coloring a pre-drawn mandala for ten minutes can lower stress and steady a racing mind. Keep a small mandala practice for hard days — it’s a portable way to come back to calm.',
       },
     ],
     faq: [
       {
         q: 'What is the meaning of a mandala?',
-        a: 'A mandala is a circular design symbolising wholeness, unity, and the cycles of life. Across many cultures it has been used for meditation, prayer, and healing.',
+        a: 'A mandala is a circular design symbolizing wholeness, unity, and the cycles of life. Across many cultures it has been used for meditation, prayer, and healing.',
       },
       {
         q: 'How do mandalas help with anxiety?',
@@ -1449,7 +1449,7 @@ export const enArticles: EnArticle[] = [
     content: [
       {
         type: 'p',
-        text: 'Alongside the sadness of grief often comes a quieter, sharper pain: guilt. The endless “I should have,” “if only,” and “why didn’t I.” If guilt is weighing on your grief, you are not alone — and you are not the failure your mind is telling you that you are.',
+        text: 'Alongside the sadness of grief often comes a quieter, sharper pain: guilt. The endless “I should have,” “if only,” and “why didn’t I.” If guilt is weighing on your grief, you aren’t alone — and you aren’t the failure your mind is telling you that you are.',
       },
       { type: 'h2', text: 'Why guilt and grief go together' },
       {
@@ -1469,7 +1469,7 @@ export const enArticles: EnArticle[] = [
       },
       {
         type: 'quote',
-        text: 'You made the best decisions you could with the information, love, and strength you had at the time. That is all any of us can do.',
+        text: 'You made the best decisions you could with the information, love, and strength you had at the time. That’s all any of us can do.',
       },
       { type: 'h2', text: 'Gentle steps toward self-forgiveness' },
       {
@@ -1477,14 +1477,14 @@ export const enArticles: EnArticle[] = [
         items: [
           'Name the guilt out loud or on paper — unspoken, it grows in the dark.',
           'Ask what you would say to a friend who felt this. Offer yourself the same compassion.',
-          'Separate responsibility from hindsight: you could not have known then what you know now.',
+          'Separate responsibility from hindsight: you couldn’t have known then what you know now.',
           'Write or draw a letter to the person, saying what guilt keeps you from saying.',
         ],
       },
       { type: 'h2', text: 'When guilt won’t loosen its grip' },
       {
         type: 'p',
-        text: 'If guilt is keeping you stuck, tormenting you, or convincing you that you do not deserve to heal, please reach out for support. Grief guilt is common and workable — you do not have to carry it as a life sentence.',
+        text: 'If guilt is keeping you stuck, tormenting you, or convincing you that you don’t deserve to heal, please reach out for support. Grief guilt is common and workable — you don’t have to carry it as a life sentence.',
       },
     ],
     faq: [
@@ -1494,7 +1494,7 @@ export const enArticles: EnArticle[] = [
       },
       {
         q: 'Is it normal to feel relief when someone dies?',
-        a: 'Yes, especially after a long illness or difficult relationship. Relief does not mean you did not love them, and it is nothing to be ashamed of.',
+        a: 'Yes, especially after a long illness or difficult relationship. Relief doesn’t mean you didn’t love them, and it is nothing to be ashamed of.',
       },
       {
         q: 'How do I stop feeling guilty about a loss?',
@@ -1511,7 +1511,7 @@ export const enArticles: EnArticle[] = [
     title: 'Grief During the Holidays: Surviving the Season After a Loss',
     metaTitle: 'Grief During the Holidays: Surviving the Season | ColorMe',
     description:
-      'The holidays can be unbearable when you are grieving. Gentle, practical ways to survive Christmas and the season after a loss, honour your person, and protect your heart.',
+      'The holidays can be unbearable when you’re grieving. Gentle, practical ways to survive Christmas and the season after a loss, honor your person, and protect your heart.',
     keywords: [
       'grief during the holidays',
       'grief at christmas',
@@ -1527,7 +1527,7 @@ export const enArticles: EnArticle[] = [
     content: [
       {
         type: 'p',
-        text: 'When the world is lit up with celebration and togetherness, grief can feel unbearably loud. The empty chair, the traditions that now ache, the pressure to be merry — the holidays after a loss can be one of the hardest stretches of the year. Be gentle with yourself. You are allowed to do this differently.',
+        text: 'When the world is lit up with celebration and togetherness, grief can feel unbearably loud. The empty chair, the traditions that now ache, the pressure to be merry — the holidays after a loss can be one of the hardest stretches of the year. Be gentle with yourself. You’re allowed to do this differently.',
       },
       { type: 'h2', text: 'Why the holidays hurt so much' },
       {
@@ -1538,7 +1538,7 @@ export const enArticles: EnArticle[] = [
       {
         type: 'ul',
         items: [
-          'Give yourself permission to opt out of what feels too painful. You do not owe anyone your presence.',
+          'Give yourself permission to opt out of what feels too painful. You don’t owe anyone your presence.',
           'Decide in advance how much you can handle, and have an exit plan for gatherings.',
           'Keep, change, or skip traditions — whatever your heart needs this year.',
           'Include your person: light a candle, set a place, share a memory, cook their dish.',
@@ -1547,17 +1547,17 @@ export const enArticles: EnArticle[] = [
       },
       {
         type: 'quote',
-        text: 'You do not have to be festive to be worthy of care. Surviving the day is enough.',
+        text: 'You don’t have to be festive to be worthy of care. Surviving the day is enough.',
       },
       { type: 'h2', text: 'Making space for your person' },
       {
         type: 'p',
-        text: 'Many people find comfort in a small ritual of remembrance: an ornament, a drawing, a letter, a moment of quiet with their name. Creating something — even a simple page of color for how you feel — can hold the grief so it does not have to be carried in silence through the celebrations.',
+        text: 'Many people find comfort in a small ritual of remembrance: an ornament, a drawing, a letter, a moment of quiet with their name. Creating something — even a simple page of color for how you feel — can hold the grief so it doesn’t have to be carried in silence through the celebrations.',
       },
       { type: 'h2', text: 'When you need more support' },
       {
         type: 'p',
-        text: 'If the season feels impossible, you do not have to white-knuckle through it alone. Reaching out for accompaniment during the hardest weeks of the year is a kindness to yourself, not a weakness.',
+        text: 'If the season feels impossible, you don’t have to white-knuckle through it alone. Reaching out for support during the hardest weeks of the year is a kindness to yourself, not a weakness.',
       },
     ],
     faq: [
@@ -1567,11 +1567,11 @@ export const enArticles: EnArticle[] = [
       },
       {
         q: 'Is it okay to skip holiday celebrations while grieving?',
-        a: 'Yes. You are allowed to opt out of anything too painful. Protecting your heart is not selfish — it is necessary.',
+        a: 'Yes. You’re allowed to opt out of anything too painful. Protecting your heart isn’t selfish — it’s necessary.',
       },
       {
-        q: 'How can I honour my loved one during the holidays?',
-        a: 'Light a candle, set a place at the table, cook their favourite dish, share memories, or create a small keepsake or drawing in their memory.',
+        q: 'How can I honor my loved one during the holidays?',
+        a: 'Light a candle, set a place at the table, cook their favorite dish, share memories, or create a small keepsake or drawing in their memory.',
       },
     ],
     related: ['how-long-does-grief-last', 'what-to-say-to-someone-grieving'],
@@ -1600,12 +1600,12 @@ export const enArticles: EnArticle[] = [
     content: [
       {
         type: 'p',
-        text: 'When someone dies suddenly — an accident, a heart attack, an overnight tragedy — the ground vanishes beneath you. There was no warning, no chance to say goodbye, no time to prepare. Sudden loss is not just grief; it is grief tangled with shock and trauma.',
+        text: 'When someone dies suddenly — an accident, a heart attack, an overnight tragedy — the ground vanishes beneath you. There was no warning, no chance to say goodbye, no time to prepare. Sudden loss isn’t just grief; it’s grief tangled with shock and trauma.',
       },
       { type: 'h2', text: 'Why sudden loss is so disorienting' },
       {
         type: 'p',
-        text: 'Your mind was given no time to absorb the reality, so it keeps rejecting it. You may replay the last ordinary moments, struggle to believe it is real, or feel frozen and numb. This is your nervous system trying to protect you from a blow it could not see coming.',
+        text: 'Your mind was given no time to absorb the reality, so it keeps rejecting it. You may replay the last ordinary moments, struggle to believe it is real, or feel frozen and numb. This is your nervous system trying to protect you from a blow it couldn’t see coming.',
       },
       {
         type: 'quote',
@@ -1625,8 +1625,8 @@ export const enArticles: EnArticle[] = [
       {
         type: 'ul',
         items: [
-          'Take it one hour at a time. You do not have to process it all at once.',
-          'Lean on practical support for daily tasks while you are in shock.',
+          'Take it one hour at a time. You don’t have to process it all at once.',
+          'Lean on practical support for daily tasks while you’re in shock.',
           'Find safe ways to say the goodbye you never got — a letter, a drawing, a spoken message.',
           'Be patient: trauma-touched grief often takes longer to settle.',
         ],
@@ -1640,7 +1640,7 @@ export const enArticles: EnArticle[] = [
     faq: [
       {
         q: 'Why is sudden death harder to grieve?',
-        a: 'There is no time to prepare or say goodbye, so the mind struggles to accept the reality. Sudden loss often combines grief with shock and trauma, which can make it more disorienting and longer to settle.',
+        a: 'There’s no time to prepare or say goodbye, so the mind struggles to accept the reality. Sudden loss often combines grief with shock and trauma, which can make it more disorienting and longer to settle.',
       },
       {
         q: 'How do you cope when you didn’t get to say goodbye?',
@@ -1677,14 +1677,14 @@ export const enArticles: EnArticle[] = [
     content: [
       {
         type: 'p',
-        text: 'Grief needs somewhere to go. When it stays locked inside, it can feel like it is swallowing you. A journal — one where you can both write and draw — offers a private, judgement-free place to pour it out, at your own pace, on your own terms.',
+        text: 'Grief needs somewhere to go. When it stays locked inside, it can feel like it is swallowing you. A journal — one where you can both write and draw — offers a private, judgment-free place to pour it out, at your own pace, on your own terms.',
       },
       { type: 'h2', text: 'Why journaling helps you grieve' },
       {
         type: 'ul',
         items: [
           'It gives shapeless, overwhelming feelings a form you can see and hold.',
-          'It lets you say the things you cannot say out loud to anyone.',
+          'It lets you say the things you can’t say out loud to anyone.',
           'It keeps your bond with the person alive through memory and words.',
           'It becomes a record of your healing — proof of how far you have come.',
         ],
@@ -1707,22 +1707,22 @@ export const enArticles: EnArticle[] = [
       { type: 'h2', text: 'Combine words and art' },
       {
         type: 'p',
-        text: 'You do not have to choose between writing and drawing. Some feelings come out in words; others only in color, line, or image. Let your journal hold both. A page can be half letter, half scribble — whatever your grief needs that day.',
+        text: 'You don’t have to choose between writing and drawing. Some feelings come out in words; others only in color, line, or image. Let your journal hold both. A page can be half letter, half scribble — whatever your grief needs that day.',
       },
       { type: 'h2', text: 'A gentle reminder' },
       {
         type: 'p',
-        text: 'There is no right way and no schedule. Skip days. Write one line. Fill ten pages. Journaling is not homework — it is a companion. And if the feelings that surface feel too heavy to hold alone, that is a sign to reach out for support, not to stop.',
+        text: 'There’s no right way and no schedule. Skip days. Write one line. Fill ten pages. Journaling isn’t homework — it’s a companion. And if the feelings that surface feel too heavy to hold alone, that is a sign to reach out for support, not to stop.',
       },
     ],
     faq: [
       {
         q: 'Does journaling really help with grief?',
-        a: 'Yes. Expressive writing and drawing help externalise overwhelming emotions, preserve memories, and track healing over time, giving grief a safe place to be felt and released.',
+        a: 'Yes. Expressive writing and drawing help externalize overwhelming emotions, preserve memories, and track healing over time, giving grief a safe place to be felt and released.',
       },
       {
         q: 'What should I write in a grief journal?',
-        a: 'Anything honest — how your grief feels today, a letter to the person you lost, memories you cherish, things you miss, or what you need right now. There is no wrong entry.',
+        a: 'Anything honest — how your grief feels today, a letter to the person you lost, memories you cherish, things you miss, or what you need right now. There’s no wrong entry.',
       },
       {
         q: 'How often should I journal while grieving?',
@@ -1755,17 +1755,17 @@ export const enArticles: EnArticle[] = [
     content: [
       {
         type: 'p',
-        text: 'Talk therapy has helped millions of people — but words are not the only path to healing. For some, especially when emotions live below language, art as therapy reaches places that talking cannot. So how do you know which is right for you? Often, the answer is not either/or.',
+        text: 'Talk therapy has helped millions of people — but words aren’t the only path to healing. For some, especially when emotions live below language, art as therapy reaches places that talking can’t. So how do you know which is right for you? Often, the answer isn’t either/or.',
       },
       { type: 'h2', text: 'How talk therapy works' },
       {
         type: 'p',
-        text: 'Talk therapy uses conversation to explore thoughts, feelings, and patterns. It is powerful for gaining insight, understanding relationships, and working things through verbally. It works best when you can access and articulate what you feel.',
+        text: 'Talk therapy uses conversation to explore thoughts, feelings, and patterns. It’s powerful for gaining insight, understanding relationships, and working things through verbally. It works best when you can access and articulate what you feel.',
       },
       { type: 'h2', text: 'How art as therapy works' },
       {
         type: 'p',
-        text: 'Art as therapy uses the creative process — drawing, color, image — guided by a trained therapist. It is especially helpful when feelings are hard to name, when talking feels blocked, or when trauma and grief live in the body more than in words. You do not need any artistic skill.',
+        text: 'Art as therapy uses the creative process — drawing, color, image — guided by a trained therapist. It’s especially helpful when feelings are hard to name, when talking feels blocked, or when trauma and grief live in the body more than in words. You don’t need any artistic skill.',
       },
       {
         type: 'quote',
@@ -1777,11 +1777,11 @@ export const enArticles: EnArticle[] = [
         items: [
           'You find it hard to put your feelings into words.',
           'You feel “stuck” or shut down in traditional talk therapy.',
-          'You are processing trauma or grief that resists language.',
-          'You are a child, or you simply think in images more than sentences.',
+          'You’re processing trauma or grief that resists language.',
+          'You’re a child, or you simply think in images more than sentences.',
         ],
       },
-      { type: 'h2', text: 'You do not have to choose' },
+      { type: 'h2', text: 'You don’t have to choose' },
       {
         type: 'p',
         text: 'Art as therapy is a form of psychotherapy, not a lesser alternative to it. Many people benefit from combining approaches — talking where words help, and creating where they fall short. The best therapy is the one that meets you where you are.',
@@ -1790,7 +1790,7 @@ export const enArticles: EnArticle[] = [
     faq: [
       {
         q: 'Is art as therapy as effective as talk therapy?',
-        a: 'Yes. Art as therapy is an established form of psychotherapy. For people who struggle to verbalise feelings, or who are processing trauma and grief, it can reach places talking alone cannot.',
+        a: 'Yes. Art as therapy is an established form of psychotherapy. For people who struggle to verbalize feelings, or who are processing trauma and grief, it can reach places talking alone can’t.',
       },
       {
         q: 'What is the main difference between art as therapy and talk therapy?',
@@ -1827,7 +1827,7 @@ export const enArticles: EnArticle[] = [
     content: [
       {
         type: 'p',
-        text: 'Losing a spouse is losing far more than a person. It is losing your partner in the everyday, your shared history, your plans for the future, and the person who knew you best. The grief can feel total, because your whole life was built together.',
+        text: 'Losing a spouse is losing far more than a person. It’s losing your partner in the everyday, your shared history, your plans for the future, and the person who knew you best. The grief can feel total, because your whole life was built together.',
       },
       { type: 'h2', text: 'Why this loss reshapes everything' },
       {
@@ -1855,20 +1855,20 @@ export const enArticles: EnArticle[] = [
         items: [
           'Take practical decisions slowly. Avoid big changes while grief is raw.',
           'Let yourself feel the full weight — loneliness, anger, fear, and love.',
-          'Keep their memory close through rituals, photos, or creating something in their honour.',
+          'Keep their memory close through rituals, photos, or creating something in their honor.',
           'Accept help, and stay connected to people even when you want to withdraw.',
         ],
       },
       { type: 'h2', text: 'Rebuilding, in your own time' },
       {
         type: 'p',
-        text: 'Healing does not mean forgetting or “moving on” from your partner. It means slowly learning to carry your love for them into a changed life. There is no timeline for this, and no need to rush. If the loneliness or grief feels unbearable, support can help you find your footing again.',
+        text: 'Healing doesn’t mean forgetting or “moving on” from your partner. It means slowly learning to carry your love for them into a changed life. There’s no timeline for this, and no need to rush. If the loneliness or grief feels unbearable, support can help you find your footing again.',
       },
     ],
     faq: [
       {
         q: 'How do you cope with losing a spouse?',
-        a: 'Take practical decisions slowly, allow yourself to feel the full range of grief, keep your partner’s memory close, and lean on support. There is no timeline — be gentle with yourself.',
+        a: 'Take practical decisions slowly, allow yourself to feel the full range of grief, keep your partner’s memory close, and lean on support. There’s no timeline — be gentle with yourself.',
       },
       {
         q: 'Why does losing a spouse feel so overwhelming?',
@@ -1889,7 +1889,7 @@ export const enArticles: EnArticle[] = [
     title: 'Grief and Relief: The Feelings No One Talks About',
     metaTitle: 'Grief and Relief: The Feelings No One Talks About | ColorMe',
     description:
-      'Feeling relief after a death does not make you a bad person. An honest look at the messy, contradictory feelings of grief — relief, anger, numbness — and why they are normal.',
+      'Feeling relief after a death doesn’t make you a bad person. An honest look at the messy, contradictory feelings of grief — relief, anger, numbness — and why they are normal.',
     keywords: [
       'grief and relief',
       'relief after death',
@@ -1905,12 +1905,12 @@ export const enArticles: EnArticle[] = [
     content: [
       {
         type: 'p',
-        text: 'We are taught that grief looks like sadness and tears. But real grief is far messier than that. It can include relief, anger, numbness, even moments of laughter — sometimes all in the same hour. If your grief does not look “right,” you are not broken. You are human.',
+        text: 'We’re taught that grief looks like sadness and tears. But real grief is far messier than that. It can include relief, anger, numbness, even moments of laughter — sometimes all in the same hour. If your grief doesn’t look “right,” you aren’t broken. You’re human.',
       },
       { type: 'h2', text: 'The relief no one admits to' },
       {
         type: 'p',
-        text: 'After a long illness, a difficult relationship, or an exhausting caregiving journey, relief is common — relief that the suffering is over, that the waiting has ended, that you can breathe again. And almost always, relief comes bundled with guilt. But relief is not a betrayal of love. It is a natural response to the end of pain.',
+        text: 'After a long illness, a difficult relationship, or an exhausting caregiving journey, relief is common — relief that the suffering is over, that the waiting has ended, that you can breathe again. And almost always, relief comes bundled with guilt. But relief isn’t a betrayal of love. It’s a natural response to the end of pain.',
       },
       {
         type: 'quote',
@@ -1929,7 +1929,7 @@ export const enArticles: EnArticle[] = [
       { type: 'h2', text: 'Why the mess is normal' },
       {
         type: 'p',
-        text: 'Human relationships are complicated, so our grief is too. We rarely feel just one clean emotion about anyone. Allowing the full, contradictory truth of what you feel — without judging it — is not a detour from healing. It is the path.',
+        text: 'Human relationships are complicated, so our grief is too. We rarely feel just one clean emotion about anyone. Allowing the full, contradictory truth of what you feel — without judging it — isn’t a detour from healing. It’s the path.',
       },
       { type: 'h2', text: 'Giving the feelings somewhere to go' },
       {
@@ -1940,11 +1940,11 @@ export const enArticles: EnArticle[] = [
     faq: [
       {
         q: 'Is it normal to feel relief when someone dies?',
-        a: 'Yes. After a long illness, caregiving, or a difficult relationship, relief is a natural response to the end of suffering. It does not mean you loved the person any less.',
+        a: 'Yes. After a long illness, caregiving, or a difficult relationship, relief is a natural response to the end of suffering. It doesn’t mean you loved the person any less.',
       },
       {
         q: 'Why do I feel numb instead of sad?',
-        a: 'Numbness is a common protective response, especially early in grief or after shock. Feeling little or nothing does not mean you did not care — it is your mind buffering the pain.',
+        a: 'Numbness is a common protective response, especially early in grief or after shock. Feeling little or nothing doesn’t mean you didn’t care — it’s your mind buffering the pain.',
       },
       {
         q: 'Can you grieve someone who hurt you?',
@@ -1977,17 +1977,17 @@ export const enArticles: EnArticle[] = [
     content: [
       {
         type: 'p',
-        text: 'Grief is the natural process we move through when we lose something or someone meaningful. It is not a disease or a weakness — it is the price of having loved, cared, and been attached. And it looks different for everyone.',
+        text: 'Grief is the natural process we move through when we lose something or someone meaningful. It isn’t a disease or a weakness — it’s the price of having loved, cared, and been attached. And it looks different for everyone.',
       },
       { type: 'h2', text: 'More than sadness' },
       {
         type: 'p',
         text: 'We often imagine grief as only tears and sadness, but it is far wider than that. Grief can show up as anger, guilt, exhaustion, numbness, anxiety, relief, or even physical symptoms like a tight chest or no appetite. All of these belong to grief.',
       },
-      { type: 'h2', text: 'Grief is not only about death' },
+      { type: 'h2', text: 'Grief isn’t only about death' },
       {
         type: 'p',
-        text: 'We grieve many losses that are not deaths: a divorce, a diagnosis, the end of a friendship, leaving a country, losing a job, or a version of ourselves we can no longer be. Any meaningful loss can bring real grief.',
+        text: 'We grieve many losses that aren’t deaths: a divorce, a diagnosis, the end of a friendship, leaving a country, losing a job, or a version of ourselves we can no longer be. Any meaningful loss can bring real grief.',
       },
       {
         type: 'ul',
@@ -2003,21 +2003,21 @@ export const enArticles: EnArticle[] = [
         type: 'quote',
         text: 'Grief is love with nowhere to go. Its size is a measure of how much something mattered.',
       },
-      { type: 'h2', text: 'There is no “right” way to grieve' },
+      { type: 'h2', text: 'There’s no “right” way to grieve' },
       {
         type: 'p',
-        text: 'There is no correct order, no schedule, and no finish line. You may feel waves of intense pain followed by calm, only for the pain to return. This is normal. Grief is not a problem to solve but an experience to move through, at your own pace.',
+        text: 'There’s no correct order, no schedule, and no finish line. You may feel waves of intense pain followed by calm, only for the pain to return. This is normal. Grief isn’t a problem to solve but an experience to move through, at your own pace.',
       },
       { type: 'h2', text: 'When to reach for support' },
       {
         type: 'p',
-        text: 'If your grief feels unbearable, stuck, or is keeping you from living your life, you do not have to carry it alone. Compassionate accompaniment — through conversation or through creative expression like art as therapy — can help you find your way.',
+        text: 'If your grief feels unbearable, stuck, or is keeping you from living your life, you don’t have to carry it alone. Compassionate support — through conversation or through creative expression like art as therapy — can help you find your way.',
       },
     ],
     faq: [
       {
         q: 'What exactly is grief?',
-        a: 'Grief is the natural emotional, physical, and mental response to losing something or someone meaningful. It is much broader than sadness and can include anger, guilt, numbness, and relief.',
+        a: 'Grief is the natural emotional, physical, and mental response to losing something or someone meaningful. It’s much broader than sadness and can include anger, guilt, numbness, and relief.',
       },
       {
         q: 'Can you grieve something other than a death?',
@@ -2054,12 +2054,12 @@ export const enArticles: EnArticle[] = [
     content: [
       {
         type: 'p',
-        text: 'Nobody prepares you for the first days after a death. The world keeps moving as if nothing happened, while yours has stopped completely. If you are in those first raw days, this is a space to breathe. You do not have to be strong right now.',
+        text: 'Nobody prepares you for the first days after a death. The world keeps moving as if nothing happened, while yours has stopped completely. If you’re in those first raw days, this is a space to breathe. You don’t have to be strong right now.',
       },
       { type: 'h2', text: 'The shock is protecting you' },
       {
         type: 'p',
-        text: 'In the first hours and days, many people feel strangely numb, robotic, or unable to cry. You may go through the motions of arrangements and phone calls as if watching yourself from outside. This is not coldness — it is your mind buffering a reality too big to absorb all at once.',
+        text: 'In the first hours and days, many people feel strangely numb, robotic, or unable to cry. You may go through the motions of arrangements and phone calls as if watching yourself from outside. This isn’t coldness — it’s your mind buffering a reality too big to absorb all at once.',
       },
       { type: 'h2', text: 'What you might feel' },
       {
@@ -2073,15 +2073,15 @@ export const enArticles: EnArticle[] = [
       },
       {
         type: 'quote',
-        text: 'You do not have to understand it, accept it, or be okay. You only have to get through the next hour.',
+        text: 'You don’t have to understand it, accept it, or be okay. You only have to get through the next hour.',
       },
       { type: 'h2', text: 'Gentle things that help' },
       {
         type: 'ul',
         items: [
           'Let people help with practical tasks — food, calls, logistics.',
-          'Take it one hour at a time. Do not think about “forever” yet.',
-          'Drink water and rest when you can, even if you cannot sleep.',
+          'Take it one hour at a time. Don’t think about “forever” yet.',
+          'Drink water and rest when you can, even if you can’t sleep.',
           'Say no to anything that feels like too much. There will be time.',
         ],
       },
@@ -2094,15 +2094,15 @@ export const enArticles: EnArticle[] = [
     faq: [
       {
         q: 'Why do I feel numb after a death instead of sad?',
-        a: 'Numbness is a common protective response to shock. Your mind shields you from a reality too overwhelming to absorb at once. It does not mean you did not love the person.',
+        a: 'Numbness is a common protective response to shock. Your mind shields you from a reality too overwhelming to absorb at once. It doesn’t mean you didn’t love the person.',
       },
       {
         q: 'What should I do in the first days after someone dies?',
-        a: 'Take it one hour at a time, accept practical help, rest and hydrate when you can, and say no to anything that feels like too much. There is no need to process everything immediately.',
+        a: 'Take it one hour at a time, accept practical help, rest and hydrate when you can, and say no to anything that feels like too much. There’s no need to process everything immediately.',
       },
       {
         q: 'When does grief hit hardest?',
-        a: 'For many people it is not the first days but the weeks after the funeral, when others return to normal life and the silence sets in. Support at that stage is especially valuable.',
+        a: 'For many people it isn’t the first days but the weeks after the funeral, when others return to normal life and the silence sets in. Support at that stage is especially valuable.',
       },
     ],
     related: ['what-is-grief', 'how-long-does-grief-last'],
@@ -2131,21 +2131,21 @@ export const enArticles: EnArticle[] = [
     content: [
       {
         type: 'p',
-        text: 'You do not “get over” losing someone you love — you slowly learn to live with the loss. There is no formula, but there are gentle practices that help you move through grief and find moments of peace along the way. Here are twelve.',
+        text: 'You don’t “get over” losing someone you love — you slowly learn to live with the loss. There’s no formula, but there are gentle practices that help you move through grief and find moments of peace along the way. Here are twelve.',
       },
       { type: 'h2', text: '12 keys to move through grief' },
       {
         type: 'ul',
         items: [
-          'Let yourself feel it. Suppressed grief does not disappear; it waits.',
-          'Drop the timeline. There is no schedule and no deadline for healing.',
+          'Let yourself feel it. Suppressed grief doesn’t disappear; it waits.',
+          'Drop the timeline. There’s no schedule and no deadline for healing.',
           'Name your emotions — sadness, anger, guilt, relief — without judging them.',
           'Talk about the person. Saying their name keeps the bond alive.',
           'Create small rituals: a candle, a photo, a place, a date.',
           'Move your body gently. Grief lives in the body, not just the mind.',
-          'Protect your energy around people who minimise your loss.',
+          'Protect your energy around people who minimize your loss.',
           'Accept help, and let others show up for you.',
-          'Express what words cannot — through writing, art, or music.',
+          'Express what words can’t — through writing, art, or music.',
           'Rest without guilt. Grieving is exhausting work.',
           'Mark the hard dates in your own way, with no pressure.',
           'Ask for support when the weight is too much to carry alone.',
@@ -2153,17 +2153,17 @@ export const enArticles: EnArticle[] = [
       },
       {
         type: 'quote',
-        text: 'Healing is not forgetting. It is learning to carry your love and your loss in the same heart.',
+        text: 'Healing isn’t forgetting. It’s learning to carry your love and your loss in the same heart.',
       },
       { type: 'h2', text: 'Be patient with the waves' },
       {
         type: 'p',
-        text: 'Grief comes in waves — calm days followed by sudden, sharp pain triggered by a song or a smell. This is not going backward. Over time the waves usually come less often, even if they never fully disappear.',
+        text: 'Grief comes in waves — calm days followed by sudden, sharp pain triggered by a song or a smell. This isn’t going backward. Over time the waves usually come less often, even if they never fully disappear.',
       },
       { type: 'h2', text: 'When to seek support' },
       {
         type: 'p',
-        text: 'If the grief feels frozen, all-consuming, or impossible to face alone, professional accompaniment can help. Reaching out is not a failure — it is one of the kindest things you can do for yourself.',
+        text: 'If the grief feels frozen, all-consuming, or impossible to face alone, professional support can help. Reaching out isn’t a failure — it’s one of the kindest things you can do for yourself.',
       },
     ],
     faq: [
@@ -2173,11 +2173,11 @@ export const enArticles: EnArticle[] = [
       },
       {
         q: 'How long does it take to heal from losing someone?',
-        a: 'There is no set timeline. The sharpest pain usually softens over the first year or two, but missing the person can continue for life, especially on anniversaries and milestones.',
+        a: 'There’s no set timeline. The sharpest pain usually softens over the first year or two, but missing the person can continue for life, especially on anniversaries and milestones.',
       },
       {
         q: 'Is it normal to still feel fine some days and shattered others?',
-        a: 'Completely. Grief comes in waves. Calm moments interrupted by sudden pain are a normal part of the process, not a sign you are grieving wrong.',
+        a: 'Completely. Grief comes in waves. Calm moments interrupted by sudden pain are a normal part of the process, not a sign you’re grieving wrong.',
       },
     ],
     related: ['what-is-grief', 'seven-stages-of-grief'],
@@ -2187,37 +2187,37 @@ export const enArticles: EnArticle[] = [
   {
     slug: 'disenfranchised-grief',
     category: 'Grief Counseling',
-    title: 'Disenfranchised Grief: When Your Loss Isn’t Recognised',
-    metaTitle: 'Disenfranchised Grief: When Loss Isn’t Recognised | ColorMe',
+    title: 'Disenfranchised Grief: When Your Loss Isn’t Recognized',
+    metaTitle: 'Disenfranchised Grief: When Loss Isn’t Recognized | ColorMe',
     description:
       'Disenfranchised grief is real loss that society fails to validate. Learn what it is, common examples, and why your pain is legitimate even when no one else names it.',
     keywords: [
       'disenfranchised grief',
-      'unrecognised grief',
+      'unrecognized grief',
       'invisible grief',
       'grief no one understands',
       'unacknowledged loss',
       'types of grief',
     ],
     image: '/duelos-invisibles.jpeg',
-    imageAlt: 'Disenfranchised grief — when your loss is not recognised',
+    imageAlt: 'Disenfranchised grief — when your loss isn’t recognized',
     datePublished: '2026-07-31',
     readingTime: '5 min read',
     content: [
       {
         type: 'p',
-        text: 'Some losses come with flowers, cards, and time off work. Others are met with silence — as if they do not count. When a loss is real but society fails to acknowledge it, we call it disenfranchised grief. And it can be one of the loneliest kinds of pain.',
+        text: 'Some losses come with flowers, cards, and time off work. Others are met with silence — as if they don’t count. When a loss is real but society fails to acknowledge it, we call it disenfranchised grief. And it can be one of the loneliest kinds of pain.',
       },
       { type: 'h2', text: 'What is disenfranchised grief?' },
       {
         type: 'p',
-        text: 'It is grief that is not openly recognised, publicly mourned, or socially supported. Because others do not see the loss as significant, the griever is left without the validation and comfort that usually surrounds mourning.',
+        text: 'It’s grief that isn’t openly recognized, publicly mourned, or socially supported. Because others don’t see the loss as significant, the griever is left without the validation and comfort that usually surrounds mourning.',
       },
       { type: 'h2', text: 'Common examples' },
       {
         type: 'ul',
         items: [
-          'The death of a pet, an ex-partner, or someone you were not “supposed” to grieve.',
+          'The death of a pet, an ex-partner, or someone you weren’t “supposed” to grieve.',
           'Miscarriage, infertility, or pregnancy loss.',
           'The loss of a friendship, or an estranged family member.',
           'Grief over a diagnosis, addiction, or dementia in a loved one.',
@@ -2226,14 +2226,14 @@ export const enArticles: EnArticle[] = [
       },
       {
         type: 'quote',
-        text: 'A loss does not need anyone’s permission to hurt. Your grief is valid, even if no one else names it.',
+        text: 'A loss doesn’t need anyone’s permission to hurt. Your grief is valid, even if no one else names it.',
       },
       { type: 'h2', text: 'Why it hurts extra' },
       {
         type: 'p',
-        text: 'When people minimise your loss — “it was just a pet,” “at least you can try again” — you can feel ashamed of your own pain, and start to hide it. That isolation adds a second wound on top of the first.',
+        text: 'When people minimize your loss — “it was just a pet,” “at least you can try again” — you can feel ashamed of your own pain, and start to hide it. That isolation adds a second wound on top of the first.',
       },
-      { type: 'h2', text: 'How to honour your grief' },
+      { type: 'h2', text: 'How to honor your grief' },
       {
         type: 'ul',
         items: [
@@ -2247,7 +2247,7 @@ export const enArticles: EnArticle[] = [
     faq: [
       {
         q: 'What is disenfranchised grief?',
-        a: 'It is grief over a loss that society does not openly recognise or support — such as a pet, a miscarriage, a friendship, or a divorce — leaving the griever without the usual validation and comfort.',
+        a: 'It’s grief over a loss that society doesn’t openly recognize or support — such as a pet, a miscarriage, a friendship, or a divorce — leaving the griever without the usual validation and comfort.',
       },
       {
         q: 'Is disenfranchised grief real grief?',
@@ -2265,20 +2265,20 @@ export const enArticles: EnArticle[] = [
   {
     slug: 'death-anniversary',
     category: 'Grief Counseling',
-    title: 'The Anniversary of a Death: How to Live and Honour the Date',
-    metaTitle: 'The Anniversary of a Death: How to Honour the Date | ColorMe',
+    title: 'The Anniversary of a Death: How to Get Through and Honor the Day',
+    metaTitle: 'The Anniversary of a Death: How to Honor the Day | ColorMe',
     description:
-      'A death anniversary can reopen grief. Gentle ways to prepare for, live through, and honour the date that marks the absence of someone you love.',
+      'A death anniversary can reopen grief. Gentle ways to prepare for, live through, and honor the date that marks the absence of someone you love.',
     keywords: [
       'death anniversary',
       'anniversary of a death',
       'grief anniversary',
-      'honouring a death anniversary',
+      'honoring a death anniversary',
       'coping with anniversary of loss',
       'remembering a loved one',
     ],
     image: '/aniversario-muerte.jpeg',
-    imageAlt: 'The anniversary of a death — how to live and honour the date',
+    imageAlt: 'The anniversary of a death — how to get through and honor the day',
     datePublished: '2026-07-31',
     readingTime: '5 min read',
     content: [
@@ -2291,12 +2291,12 @@ export const enArticles: EnArticle[] = [
         type: 'p',
         text: 'Many people find the days leading up to an anniversary heavier than the day itself. A quiet dread, more tears, trouble sleeping — this “anniversary reaction” is your grief remembering. Naming it can take away some of its power.',
       },
-      { type: 'h2', text: 'Ways to honour the date' },
+      { type: 'h2', text: 'Ways to honor the date' },
       {
         type: 'ul',
         items: [
           'Visit a meaningful place, or a place they loved.',
-          'Cook their favourite meal or play their music.',
+          'Cook their favorite meal or play their music.',
           'Light a candle, write them a letter, or make art in their memory.',
           'Gather with people who loved them and share stories.',
           'Or spend it quietly alone — there is no obligation to mark it a certain way.',
@@ -2304,7 +2304,7 @@ export const enArticles: EnArticle[] = [
       },
       {
         type: 'quote',
-        text: 'You are not “still” grieving. You are loving someone who is no longer here — and love does not expire.',
+        text: 'You aren’t “still” grieving. You’re loving someone who is no longer here — and love doesn’t expire.',
       },
       { type: 'h2', text: 'Plan gently, and be flexible' },
       {
@@ -2318,8 +2318,8 @@ export const enArticles: EnArticle[] = [
         a: 'Anniversaries reactivate grief, often before you consciously recall the date. This “anniversary reaction” — sadness, dread, poor sleep — is a normal way your grief remembers the loss.',
       },
       {
-        q: 'How do you honour the anniversary of a death?',
-        a: 'Visit a meaningful place, cook their favourite meal, light a candle, write a letter, make art, gather with loved ones, or spend it quietly — whatever feels right to you.',
+        q: 'How do you honor the anniversary of a death?',
+        a: 'Visit a meaningful place, cook their favorite meal, light a candle, write a letter, make art, gather with loved ones, or spend it quietly — whatever feels right to you.',
       },
       {
         q: 'Is it normal to grieve harder before the anniversary than on the day?',
@@ -2352,12 +2352,12 @@ export const enArticles: EnArticle[] = [
     content: [
       {
         type: 'p',
-        text: 'After a loss, the calendar can become a minefield. Birthdays, holidays, wedding anniversaries, the change of seasons — dates that once meant joy can now bring a wave of pain. If certain days on the calendar feel heavy, you are not alone.',
+        text: 'After a loss, the calendar can become a minefield. Birthdays, holidays, wedding anniversaries, the change of seasons — dates that once meant joy can now bring a wave of pain. If certain days on the calendar feel heavy, you aren’t alone.',
       },
       { type: 'h2', text: 'Why dates carry so much weight' },
       {
         type: 'p',
-        text: 'Special dates are woven with memory and ritual. They highlight the absence, the empty chair, the tradition that now aches. Even your body can register a date before your mind does, bringing a heaviness you cannot quite explain.',
+        text: 'Special dates are woven with memory and ritual. They highlight the absence, the empty chair, the tradition that now aches. Even your body can register a date before your mind does, bringing a heaviness you can’t quite explain.',
       },
       { type: 'h2', text: 'Strategies that help' },
       {
@@ -2372,12 +2372,12 @@ export const enArticles: EnArticle[] = [
       },
       {
         type: 'quote',
-        text: 'You cannot avoid the date, but you can decide how to meet it — gently, and on your own terms.',
+        text: 'You can’t avoid the date, but you can decide how to meet it — gently, and on your own terms.',
       },
       { type: 'h2', text: 'When the dates stay overwhelming' },
       {
         type: 'p',
-        text: 'If difficult dates consistently pull you under with no relief, support can help you build tools to face them. You do not have to dread the calendar forever.',
+        text: 'If difficult dates consistently pull you under with no relief, support can help you build tools to face them. You don’t have to dread the calendar forever.',
       },
     ],
     faq: [
@@ -2401,41 +2401,41 @@ export const enArticles: EnArticle[] = [
   {
     slug: 'birthday-of-someone-who-died',
     category: 'Grief Counseling',
-    title: 'The Birthday of Someone Who Died: How to Honour the Day',
-    metaTitle: 'The Birthday of Someone Who Died: How to Honour It | ColorMe',
+    title: 'The Birthday of Someone Who Died: How to Honor the Day',
+    metaTitle: 'The Birthday of Someone Who Died: How to Honor It | ColorMe',
     description:
-      'The birthday of someone who died can be tender and painful. Gentle ways to remember, celebrate, and honour the birthday of a person you have lost.',
+      'The birthday of someone who died can be tender and painful. Gentle ways to remember, celebrate, and honor the birthday of a person you have lost.',
     keywords: [
       'birthday of someone who died',
       'deceased loved one birthday',
-      'honouring a birthday after death',
+      'honoring a birthday after death',
       'grief birthday',
       'remembering someone on their birthday',
       'celebrating a life',
     ],
     image: '/cumpleanos-persona-fallecida.jpeg',
-    imageAlt: 'The birthday of someone who died — how to honour the day',
+    imageAlt: 'The birthday of someone who died — how to honor the day',
     datePublished: '2026-07-31',
     readingTime: '4 min read',
     content: [
       {
         type: 'p',
-        text: 'A birthday is a day made for celebrating a life. When that person is gone, the date becomes bittersweet — a tender mix of love, memory, and ache. There is no wrong way to spend it, but many people find comfort in honouring the day rather than avoiding it.',
+        text: 'A birthday is a day made for celebrating a life. When that person is gone, the date becomes bittersweet — a tender mix of love, memory, and ache. There’s no wrong way to spend it, but many people find comfort in honoring the day rather than avoiding it.',
       },
       { type: 'h2', text: 'Turning the day toward celebration' },
       {
         type: 'p',
         text: 'A birthday can be a chance to celebrate that the person existed, rather than only mourning that they are gone. Remembering the joy they brought can sit alongside the sadness — both are welcome.',
       },
-      { type: 'h2', text: 'Ways to honour their birthday' },
+      { type: 'h2', text: 'Ways to honor their birthday' },
       {
         type: 'ul',
         items: [
-          'Bake or buy their favourite cake and share it with loved ones.',
+          'Bake or buy their favorite cake and share it with loved ones.',
           'Do something they loved, or visit a place that reminds you of them.',
-          'Write them a birthday letter, or make art in their honour.',
+          'Write them a birthday letter, or make art in their honor.',
           'Do a small act of kindness in their name.',
-          'Gather to share favourite memories and stories about them.',
+          'Gather to share favorite memories and stories about them.',
         ],
       },
       {
@@ -2450,16 +2450,16 @@ export const enArticles: EnArticle[] = [
     ],
     faq: [
       {
-        q: 'How do you honour the birthday of someone who died?',
-        a: 'Celebrate that they existed: share their favourite cake, do something they loved, write them a letter, make art, perform an act of kindness in their name, or gather to share memories.',
+        q: 'How do you honor the birthday of someone who died?',
+        a: 'Celebrate that they existed: share their favorite cake, do something they loved, write them a letter, make art, perform an act of kindness in their name, or gather to share memories.',
       },
       {
         q: 'Is it okay to celebrate the birthday of someone who passed away?',
-        a: 'Yes. Celebrating their birthday honours their life and keeps their memory alive. Joy and grief can coexist on the same day.',
+        a: 'Yes. Celebrating their birthday honors their life and keeps their memory alive. Joy and grief can coexist on the same day.',
       },
       {
         q: 'What if their birthday is too painful?',
-        a: 'That is valid too. You can keep the day quiet and low-key, and lean on someone who understands. There is no obligation to mark it a certain way.',
+        a: 'That’s valid too. You can keep the day quiet and low-key, and lean on someone who understands. There’s no obligation to mark it a certain way.',
       },
     ],
     related: ['death-anniversary', 'difficult-anniversaries'],
@@ -2493,7 +2493,7 @@ export const enArticles: EnArticle[] = [
       { type: 'h2', text: 'When your father has died' },
       {
         type: 'p',
-        text: 'If your dad is gone, Father’s Day can reopen the loss. You might miss his voice, his advice, or simply his presence. Honouring him — through a memory, a ritual, or a story — can hold both the love and the grief.',
+        text: 'If your dad is gone, Father’s Day can reopen the loss. You might miss his voice, his advice, or simply his presence. Honoring him — through a memory, a ritual, or a story — can hold both the love and the grief.',
       },
       { type: 'h2', text: 'When the relationship was complicated' },
       {
@@ -2509,12 +2509,12 @@ export const enArticles: EnArticle[] = [
         type: 'ul',
         items: [
           'Give yourself permission to opt out of celebrations that hurt.',
-          'Honour him in your own way — his music, his food, a place he loved.',
+          'Honor him in your own way — his music, his food, a place he loved.',
           'Write him a letter or make art for the things left unsaid.',
           'Protect your energy and lean on people who understand.',
         ],
       },
-      { type: 'h2', text: 'You are not alone' },
+      { type: 'h2', text: 'You aren’t alone' },
       {
         type: 'p',
         text: 'However you feel about your father, the ache of this day deserves compassion. If it feels too heavy, reaching out for support is a gift to yourself.',
@@ -2523,7 +2523,7 @@ export const enArticles: EnArticle[] = [
     faq: [
       {
         q: 'How do I cope with Father’s Day after my dad died?',
-        a: 'Give yourself permission to skip painful celebrations, honour him in your own way, express what was left unsaid through a letter or art, and lean on people who understand.',
+        a: 'Give yourself permission to skip painful celebrations, honor him in your own way, express what was left unsaid through a letter or art, and lean on people who understand.',
       },
       {
         q: 'Is it normal to grieve a father I had a difficult relationship with?',
@@ -2544,7 +2544,7 @@ export const enArticles: EnArticle[] = [
     title: 'Rainbow Baby: The Light That Comes After the Storm',
     metaTitle: 'Rainbow Baby: The Light After Loss | ColorMe',
     description:
-      'A rainbow baby is a child born after pregnancy or infant loss. It does not erase the grief, but it brings hope. Navigating the tender mix of joy and mourning.',
+      'A rainbow baby is a child born after pregnancy or infant loss. It doesn’t erase the grief, but it brings hope. Navigating the tender mix of joy and mourning.',
     keywords: [
       'rainbow baby',
       'rainbow baby meaning',
@@ -2560,7 +2560,7 @@ export const enArticles: EnArticle[] = [
     content: [
       {
         type: 'p',
-        text: 'A “rainbow baby” is a baby born after the loss of a previous pregnancy or infant — the rainbow that appears after the storm. This child does not erase the one that came before, but they bring light and hope into a place that knew deep grief.',
+        text: 'A “rainbow baby” is a baby born after the loss of a previous pregnancy or infant — the rainbow that appears after the storm. This child doesn’t erase the one that came before, but they bring light and hope into a place that knew deep grief.',
       },
       { type: 'h2', text: 'Joy and grief, side by side' },
       {
@@ -2574,9 +2574,9 @@ export const enArticles: EnArticle[] = [
       },
       {
         type: 'quote',
-        text: 'A rainbow baby does not replace the storm. It reminds us that light and love can return after the rain.',
+        text: 'A rainbow baby doesn’t replace the storm. It reminds us that light and love can return after the rain.',
       },
-      { type: 'h2', text: 'Honouring both babies' },
+      { type: 'h2', text: 'Honoring both babies' },
       {
         type: 'ul',
         items: [
@@ -2590,7 +2590,7 @@ export const enArticles: EnArticle[] = [
     faq: [
       {
         q: 'What is a rainbow baby?',
-        a: 'A rainbow baby is a baby born after the loss of a previous pregnancy, stillbirth, or infant death — symbolising the rainbow that appears after a storm.',
+        a: 'A rainbow baby is a baby born after the loss of a previous pregnancy, stillbirth, or infant death — symbolizing the rainbow that appears after a storm.',
       },
       {
         q: 'Is it normal to feel anxious during a pregnancy after loss?',
@@ -2627,13 +2627,13 @@ export const enArticles: EnArticle[] = [
     content: [
       {
         type: 'p',
-        text: 'When you spend your days caring for someone who is ill, ageing, or dying, it is easy to disappear. You give and give until there is nothing left for yourself. Caregiver burnout is the physical and emotional exhaustion that follows — and it is far more common than people admit.',
+        text: 'When you spend your days caring for someone who is ill, aging, or dying, it is easy to disappear. You give and give until there is nothing left for yourself. Caregiver burnout is the physical and emotional exhaustion that follows — and it is far more common than people admit.',
       },
       { type: 'h2', text: 'Signs of caregiver burnout' },
       {
         type: 'ul',
         items: [
-          'Constant exhaustion that rest does not fix.',
+          'Constant exhaustion that rest doesn’t fix.',
           'Irritability, resentment, or feeling numb.',
           'Neglecting your own health, meals, or sleep.',
           'Anxiety, sadness, or a sense of hopelessness.',
@@ -2643,11 +2643,11 @@ export const enArticles: EnArticle[] = [
       { type: 'h2', text: 'Why caregivers ignore their own needs' },
       {
         type: 'p',
-        text: 'Love, duty, and guilt keep caregivers going long past their limits. Many feel they have no right to rest while their loved one suffers. But an empty cup cannot pour. Your wellbeing is not a betrayal of theirs.',
+        text: 'Love, duty, and guilt keep caregivers going long past their limits. Many feel they have no right to rest while their loved one suffers. But an empty cup can’t pour. Your well-being isn’t a betrayal of theirs.',
       },
       {
         type: 'quote',
-        text: 'You cannot care for someone from an empty place. Looking after yourself is part of looking after them.',
+        text: 'You can’t care for someone from an empty place. Looking after yourself is part of looking after them.',
       },
       { type: 'h2', text: 'Gentle ways to protect yourself' },
       {
@@ -2655,7 +2655,7 @@ export const enArticles: EnArticle[] = [
         items: [
           'Accept help and share the load where you can.',
           'Protect small pockets of rest without guilt.',
-          'Let yourself feel resentment or grief — it does not make you a bad caregiver.',
+          'Let yourself feel resentment or grief — it doesn’t make you a bad caregiver.',
           'Seek support before you reach breaking point.',
         ],
       },
@@ -2663,11 +2663,11 @@ export const enArticles: EnArticle[] = [
     faq: [
       {
         q: 'What is caregiver burnout?',
-        a: 'It is the physical, emotional, and mental exhaustion that comes from caring for a sick or dying loved one, often marked by fatigue, resentment, guilt, and neglecting your own needs.',
+        a: 'It’s the physical, emotional, and mental exhaustion that comes from caring for a sick or dying loved one, often marked by fatigue, resentment, guilt, and neglecting your own needs.',
       },
       {
         q: 'Is it normal to feel resentment as a caregiver?',
-        a: 'Yes. Resentment, frustration, and grief are common and do not make you a bad person. They are signs you are carrying too much without enough support.',
+        a: 'Yes. Resentment, frustration, and grief are common and don’t make you a bad person. They’re signs you’re carrying too much without enough support.',
       },
       {
         q: 'How do caregivers avoid burnout?',
@@ -2682,14 +2682,14 @@ export const enArticles: EnArticle[] = [
     slug: 'caregiver-grief',
     category: 'Grief Counseling',
     title: 'Caregiver Grief: The Silent Mourning of Those Who Care',
-    metaTitle: 'Caregiver Grief: The Silent Mourning of Carers | ColorMe',
+    metaTitle: 'Caregiver Grief: The Silent Mourning of Caregivers | ColorMe',
     description:
       'Caregivers grieve too — often silently, and long before and after a death. Understanding the layered grief of caring for a loved one through illness and loss.',
     keywords: [
       'caregiver grief',
       'grief after caregiving ends',
       'caregiver loss',
-      'grieving as a carer',
+      'grieving as a caregiver',
       'grief after caring for someone',
       'caregiver mourning',
     ],
@@ -2700,7 +2700,7 @@ export const enArticles: EnArticle[] = [
     content: [
       {
         type: 'p',
-        text: 'Caregivers carry a grief that few people see. They mourn while their loved one is still alive, and again — differently — when they are gone. This layered, often silent grief deserves to be named and honoured.',
+        text: 'Caregivers carry a grief that few people see. They mourn while their loved one is still alive, and again — differently — when they are gone. This layered, often silent grief deserves to be named and honored.',
       },
       { type: 'h2', text: 'Grief that starts before the death' },
       {
@@ -2714,7 +2714,7 @@ export const enArticles: EnArticle[] = [
       },
       {
         type: 'quote',
-        text: 'You did not just lose a person. You lost a role, a routine, and a purpose that shaped your days.',
+        text: 'You didn’t just lose a person. You lost a role, a routine, and a purpose that shaped your days.',
       },
       { type: 'h2', text: 'Being gentle with yourself' },
       {
@@ -2738,7 +2738,7 @@ export const enArticles: EnArticle[] = [
       },
       {
         q: 'Is relief after a loved one dies normal for caregivers?',
-        a: 'Completely. Relief that their suffering — and the exhausting caregiving — has ended is human and common. It does not mean you loved them any less.',
+        a: 'Completely. Relief that their suffering — and the exhausting caregiving — has ended is human and common. It doesn’t mean you loved them any less.',
       },
     ],
     related: ['caregiver-burnout', 'anticipatory-grief'],
@@ -2772,7 +2772,7 @@ export const enArticles: EnArticle[] = [
       { type: 'h2', text: 'Why divorce brings grief' },
       {
         type: 'p',
-        text: 'You are not only losing a relationship. You may be grieving your identity as part of a couple, your home, your routines, mutual friends, and the family life you imagined. Divorce touches nearly every part of your world at once.',
+        text: 'You aren’t only losing a relationship. You may be grieving your identity as part of a couple, your home, your routines, mutual friends, and the family life you imagined. Divorce touches nearly every part of your world at once.',
       },
       { type: 'h2', text: 'The complicated feelings' },
       {
@@ -2805,7 +2805,7 @@ export const enArticles: EnArticle[] = [
       },
       {
         q: 'How long does grief after divorce last?',
-        a: 'There is no fixed timeline. The intensity usually eases over months as you rebuild, but healing happens at its own pace. Support can help.',
+        a: 'There’s no fixed timeline. The intensity usually eases over months as you rebuild, but healing happens at its own pace. Support can help.',
       },
     ],
     related: ['what-is-grief', 'coping-with-loss-of-a-spouse'],
@@ -2834,7 +2834,7 @@ export const enArticles: EnArticle[] = [
     content: [
       {
         type: 'p',
-        text: 'A serious diagnosis does not only change your body — it can shatter the future you assumed you had. The grief that follows is real, even though no one has died. You are mourning your health, your certainty, and the life you thought lay ahead.',
+        text: 'A serious diagnosis doesn’t only change your body — it can shatter the future you assumed you had. The grief that follows is real, even though no one has died. You’re mourning your health, your certainty, and the life you thought lay ahead.',
       },
       { type: 'h2', text: 'What you might be grieving' },
       {
@@ -2853,12 +2853,12 @@ export const enArticles: EnArticle[] = [
       },
       {
         type: 'quote',
-        text: 'You are allowed to grieve your health and still fight for it. Hope and grief can live together.',
+        text: 'You’re allowed to grieve your health and still fight for it. Hope and grief can live together.',
       },
       { type: 'h2', text: 'Caring for the emotional weight' },
       {
         type: 'p',
-        text: 'Tending to your emotional health is part of your care, not a distraction from it. Talking, writing, or making art about what you are living through can ease the burden. And you do not have to face it alone.',
+        text: 'Tending to your emotional health is part of your care, not a distraction from it. Talking, writing, or making art about what you’re living through can ease the burden. And you don’t have to face it alone.',
       },
     ],
     faq: [
@@ -2915,7 +2915,7 @@ export const enArticles: EnArticle[] = [
       },
       {
         type: 'quote',
-        text: 'You do not have to grieve online, or on anyone else’s schedule. Private grief is just as real.',
+        text: 'You don’t have to grieve online, or on anyone else’s schedule. Private grief is just as real.',
       },
       { type: 'h2', text: 'Protecting yourself online' },
       {
@@ -2935,7 +2935,7 @@ export const enArticles: EnArticle[] = [
       },
       {
         q: 'Should I post about my grief online?',
-        a: 'Only if it helps you. There is no obligation to grieve publicly or on any timeline. Private grief is just as valid as public mourning.',
+        a: 'Only if it helps you. There’s no obligation to grieve publicly or on any timeline. Private grief is just as valid as public mourning.',
       },
       {
         q: 'How do I handle painful reminders on social media?',
@@ -2973,7 +2973,7 @@ export const enArticles: EnArticle[] = [
       { type: 'h2', text: 'Use clear, simple words' },
       {
         type: 'p',
-        text: 'Avoid euphemisms like “went to sleep,” “passed away,” or “we lost them” — young children take language literally and can become confused or frightened. It is kinder to use the real words: “died,” “death,” and to explain that the body stopped working and will not come back.',
+        text: 'Avoid euphemisms like “went to sleep,” “passed away,” or “we lost them” — young children take language literally and can become confused or frightened. It’s kinder to use the real words: “died,” “death,” and to explain that the body stopped working and won’t come back.',
       },
       { type: 'h2', text: 'Match the explanation to their age' },
       {
@@ -2982,12 +2982,12 @@ export const enArticles: EnArticle[] = [
           'Young children need short, concrete, repeated explanations.',
           'They may ask the same questions again and again — that is how they process.',
           'Older children can handle more detail and may hide big feelings.',
-          'Reassure them the death was not their fault and that they are safe and loved.',
+          'Reassure them the death wasn’t their fault and that they are safe and loved.',
         ],
       },
       {
         type: 'quote',
-        text: 'Children do not need perfect words. They need honesty, reassurance, and permission to feel.',
+        text: 'Children don’t need perfect words. They need honesty, reassurance, and permission to feel.',
       },
       { type: 'h2', text: 'Let them grieve their own way' },
       {
@@ -2997,13 +2997,13 @@ export const enArticles: EnArticle[] = [
       { type: 'h2', text: 'When to seek support' },
       {
         type: 'p',
-        text: 'If a child seems stuck, withdrawn, or overwhelmed, art as therapy and child grief support offer safe, playful ways to process a loss they cannot yet put into words.',
+        text: 'If a child seems stuck, withdrawn, or overwhelmed, art as therapy and child grief support offer safe, playful ways to process a loss they can’t yet put into words.',
       },
     ],
     faq: [
       {
         q: 'What words should I use to explain death to a child?',
-        a: 'Use clear, honest language like “died” and “death,” and explain that the body stopped working and will not come back. Avoid euphemisms like “went to sleep,” which can confuse or frighten young children.',
+        a: 'Use clear, honest language like “died” and “death,” and explain that the body stopped working and won’t come back. Avoid euphemisms like “went to sleep,” which can confuse or frighten young children.',
       },
       {
         q: 'Why does my child keep asking the same questions about death?',
@@ -3045,7 +3045,7 @@ export const enArticles: EnArticle[] = [
       { type: 'h2', text: 'Fear of the unknown' },
       {
         type: 'p',
-        text: 'Death is the ultimate uncertainty. We cannot control it, predict it, or fully understand it. Avoiding the topic can feel like a way to keep it at a distance — as if not naming it might keep it away.',
+        text: 'Death is the ultimate uncertainty. We can’t control it, predict it, or fully understand it. Avoiding the topic can feel like a way to keep it at a distance — as if not naming it might keep it away.',
       },
       { type: 'h2', text: 'A culture that hides death' },
       {
@@ -3054,17 +3054,17 @@ export const enArticles: EnArticle[] = [
       },
       {
         type: 'quote',
-        text: 'Talking about death does not bring it closer. It helps us live more fully while we are here.',
+        text: 'Talking about death doesn’t bring it closer. It helps us live more fully while we are here.',
       },
       { type: 'h2', text: 'Why the conversation matters' },
       {
         type: 'p',
-        text: 'Naming death allows us to prepare, to say what matters, and to support one another in grief. Families who talk openly about death often navigate loss with more peace. Avoiding the subject does not protect us — it leaves us alone with our fear.',
+        text: 'Naming death allows us to prepare, to say what matters, and to support one another in grief. Families who talk openly about death often navigate loss with more peace. Avoiding the subject doesn’t protect us — it leaves us alone with our fear.',
       },
       { type: 'h2', text: 'Beginning gently' },
       {
         type: 'p',
-        text: 'You do not have to solve your relationship with mortality in one conversation. Small, honest openings — with loved ones, or with a professional — can slowly turn dread into acceptance.',
+        text: 'You don’t have to solve your relationship with mortality in one conversation. Small, honest openings — with loved ones, or with a professional — can slowly turn dread into acceptance.',
       },
     ],
     faq: [
@@ -3078,7 +3078,7 @@ export const enArticles: EnArticle[] = [
       },
       {
         q: 'How do I start a conversation about death?',
-        a: 'Begin small and honestly with a trusted person or professional. You do not need to resolve everything at once — gentle, repeated openings ease the discomfort over time.',
+        a: 'Begin small and honestly with a trusted person or professional. You don’t need to resolve everything at once — gentle, repeated openings ease the discomfort over time.',
       },
     ],
     related: ['what-is-a-thanatologist', 'what-is-grief'],
@@ -3091,7 +3091,7 @@ export const enArticles: EnArticle[] = [
     title: 'Menopause and Grief: The Invisible Losses',
     metaTitle: 'Menopause and Grief: The Invisible Losses | ColorMe',
     description:
-      'Menopause is not only a physical transition — it carries real, often invisible grief. Understanding the losses of this stage and how to move through them with compassion.',
+      'Menopause isn’t only a physical transition — it carries real, often invisible grief. Understanding the losses of this stage and how to move through them with compassion.',
     keywords: [
       'menopause and grief',
       'menopause emotional',
@@ -3113,20 +3113,20 @@ export const enArticles: EnArticle[] = [
       {
         type: 'ul',
         items: [
-          'The end of fertility, and the door it closes — even for those who did not want more children.',
+          'The end of fertility, and the door it closes — even for those who didn’t want more children.',
           'A changing body and a shifting sense of identity.',
           'The passing of youth and how the world sees you.',
-          'A reckoning with time, ageing, and what comes next.',
+          'A reckoning with time, aging, and what comes next.',
         ],
       },
       { type: 'h2', text: 'Grief tangled with hormones' },
       {
         type: 'p',
-        text: 'Hormonal changes can intensify emotions, making sadness and anxiety feel bigger and harder to place. The grief is real, and it is not “just hormones.” It deserves acknowledgement, not dismissal.',
+        text: 'Hormonal changes can intensify emotions, making sadness and anxiety feel bigger and harder to place. The grief is real, and it isn’t “just hormones.” It deserves acknowledgement, not dismissal.',
       },
       {
         type: 'quote',
-        text: 'This is not only an ending. It can also be a threshold — but you are allowed to grieve what you leave behind.',
+        text: 'This isn’t only an ending. It can also be a threshold — but you’re allowed to grieve what you leave behind.',
       },
       { type: 'h2', text: 'Moving through with compassion' },
       {
@@ -3158,14 +3158,14 @@ export const enArticles: EnArticle[] = [
     title: 'Farewell Rituals: How to Create Your Own',
     metaTitle: 'Farewell Rituals: How to Create Your Own | ColorMe',
     description:
-      'Rituals help us grieve, remember, and say goodbye. How to create your own meaningful farewell ritual to honour someone or something you have lost.',
+      'Rituals help us grieve, remember, and say goodbye. How to create your own meaningful farewell ritual to honor someone or something you have lost.',
     keywords: [
       'farewell rituals',
       'grief rituals',
       'creating a ritual for the dead',
       'memorial ritual ideas',
       'saying goodbye ritual',
-      'honouring a loss',
+      'honoring a loss',
     ],
     image: '/rituales-despedida.webp',
     imageAlt: 'Farewell rituals — how to create your own',
@@ -3174,7 +3174,7 @@ export const enArticles: EnArticle[] = [
     content: [
       {
         type: 'p',
-        text: 'Across every culture and century, humans have used rituals to grieve. A ritual gives shape to what feels shapeless, marks a moment, and helps the heart do what the mind cannot force. And you do not need a religion or a tradition to create one — you can make your own.',
+        text: 'Across every culture and century, humans have used rituals to grieve. A ritual gives shape to what feels shapeless, marks a moment, and helps the heart do what the mind can’t force. And you don’t need a religion or a tradition to create one — you can make your own.',
       },
       { type: 'h2', text: 'Why rituals help us grieve' },
       {
@@ -3194,7 +3194,7 @@ export const enArticles: EnArticle[] = [
       },
       {
         type: 'quote',
-        text: 'A ritual does not have to make sense to anyone else. It only has to mean something to you.',
+        text: 'A ritual doesn’t have to make sense to anyone else. It only has to mean something to you.',
       },
       { type: 'h2', text: 'Make it yours' },
       {
@@ -3226,7 +3226,7 @@ export const enArticles: EnArticle[] = [
     title: 'How to Support Someone With Terminal Cancer',
     metaTitle: 'How to Support Someone With Terminal Cancer | ColorMe',
     description:
-      'Being present for a loved one with terminal cancer is tender and hard. How to accompany them with honesty and love, and care for yourself through it.',
+      'Being present for a loved one with terminal cancer is tender and hard. How to support them with honesty and love, and care for yourself through it.',
     keywords: [
       'supporting someone with terminal cancer',
       'accompanying a dying loved one',
@@ -3247,7 +3247,7 @@ export const enArticles: EnArticle[] = [
       { type: 'h2', text: 'Presence over answers' },
       {
         type: 'p',
-        text: 'You do not need to say the right thing. Often the greatest gift is simply being there — sitting in silence, holding a hand, listening without trying to cheer them up or fix their fear. Let them lead the conversation.',
+        text: 'You don’t need to say the right thing. Often the greatest gift is simply being there — sitting in silence, holding a hand, listening without trying to cheer them up or fix their fear. Let them lead the conversation.',
       },
       { type: 'h2', text: 'How to show up' },
       {
@@ -3262,18 +3262,18 @@ export const enArticles: EnArticle[] = [
       },
       {
         type: 'quote',
-        text: 'You cannot take away the fear or the illness. But you can make sure they do not face it alone.',
+        text: 'You can’t take away the fear or the illness. But you can make sure they don’t face it alone.',
       },
       { type: 'h2', text: 'Care for yourself too' },
       {
         type: 'p',
-        text: 'Accompanying someone toward the end of life is exhausting and grief-filled. Your anticipatory grief is real. Rest, accept support, and give yourself permission to feel — you cannot pour from an empty cup.',
+        text: 'Accompanying someone toward the end of life is exhausting and grief-filled. Your anticipatory grief is real. Rest, accept support, and give yourself permission to feel — you can’t pour from an empty cup.',
       },
     ],
     faq: [
       {
         q: 'What do you say to someone with terminal cancer?',
-        a: 'You do not need perfect words. Being present, listening, and following their lead matters more. Honest, gentle conversation — including about their fears — is often more comforting than forced positivity.',
+        a: 'You don’t need perfect words. Being present, listening, and following their lead matters more. Honest, gentle conversation — including about their fears — is often more comforting than forced positivity.',
       },
       {
         q: 'How can I support a dying loved one?',
@@ -3281,7 +3281,7 @@ export const enArticles: EnArticle[] = [
       },
       {
         q: 'How do I cope with my own grief while caring for them?',
-        a: 'Recognise your anticipatory grief as real, rest, accept help, and give yourself permission to feel. Supporting your own wellbeing helps you keep showing up.',
+        a: 'Recognize your anticipatory grief as real, rest, accept help, and give yourself permission to feel. Supporting your own well-being helps you keep showing up.',
       },
     ],
     related: ['anticipatory-grief', 'caregiver-burnout'],
@@ -3321,8 +3321,8 @@ export const enArticles: EnArticle[] = [
       {
         type: 'ul',
         items: [
-          'That it is not their fault, and cancer is not their doing.',
-          'That they cannot “catch” it, and they will always be cared for.',
+          'That it isn’t their fault, and cancer isn’t their doing.',
+          'That they can’t “catch” it, and they will always be cared for.',
           'What might change day to day — treatments, tiredness, hospital visits.',
           'That it is okay to feel scared, sad, or angry, and to ask questions.',
         ],
@@ -3344,7 +3344,7 @@ export const enArticles: EnArticle[] = [
       },
       {
         q: 'What do children need to hear about cancer?',
-        a: 'That it is not their fault, they cannot catch it, they will be cared for, what may change day to day, and that all their feelings and questions are welcome.',
+        a: 'That it isn’t their fault, they can’t catch it, they will be cared for, what may change day to day, and that all their feelings and questions are welcome.',
       },
       {
         q: 'How can I help my child cope with a parent’s cancer?',
@@ -3377,7 +3377,7 @@ export const enArticles: EnArticle[] = [
     content: [
       {
         type: 'p',
-        text: 'The end of a close friendship can hurt as deeply as a romantic breakup — sometimes more. Yet there are no cards, no rituals, and little acknowledgement for this kind of loss. If you are grieving a friendship, your pain is real and it deserves to be named.',
+        text: 'The end of a close friendship can hurt as deeply as a romantic breakup — sometimes more. Yet there are no cards, no rituals, and little acknowledgement for this kind of loss. If you’re grieving a friendship, your pain is real and it deserves to be named.',
       },
       { type: 'h2', text: 'Why losing a friend hurts so much' },
       {
@@ -3387,18 +3387,18 @@ export const enArticles: EnArticle[] = [
       { type: 'h2', text: 'A grief that is rarely acknowledged' },
       {
         type: 'p',
-        text: 'Because society does not treat friendship breakups as “real” losses, you may feel you have no right to grieve. That lack of validation can make it lonelier. But love and loss do not only live in romantic or family bonds.',
+        text: 'Because society doesn’t treat friendship breakups as “real” losses, you may feel you have no right to grieve. That lack of validation can make it lonelier. But love and loss don’t only live in romantic or family bonds.',
       },
       {
         type: 'quote',
-        text: 'You are allowed to grieve a friendship as deeply as you loved it.',
+        text: 'You’re allowed to grieve a friendship as deeply as you loved it.',
       },
       { type: 'h2', text: 'Moving through the loss' },
       {
         type: 'ul',
         items: [
-          'Let yourself grieve without minimising it.',
-          'Honour what the friendship gave you, even if it ended painfully.',
+          'Let yourself grieve without minimizing it.',
+          'Honor what the friendship gave you, even if it ended painfully.',
           'Accept that some friendships are for a season, not forever.',
           'Express the unsaid through writing or art, and lean on other connections.',
         ],
@@ -3415,7 +3415,7 @@ export const enArticles: EnArticle[] = [
       },
       {
         q: 'How do I cope with losing a friendship?',
-        a: 'Allow yourself to grieve, honour what the friendship gave you, accept that some friendships are for a season, and express your feelings through writing, art, or other connections.',
+        a: 'Allow yourself to grieve, honor what the friendship gave you, accept that some friendships are for a season, and express your feelings through writing, art, or other connections.',
       },
     ],
     related: ['disenfranchised-grief', 'what-is-grief'],
@@ -3453,7 +3453,7 @@ export const enArticles: EnArticle[] = [
           'Family, friends, and the daily closeness of loved ones.',
           'Your native language and the ease of being fully understood.',
           'Familiar streets, food, smells, and a sense of belonging.',
-          'Status, profession, or identity that did not travel with you.',
+          'Status, profession, or identity that didn’t travel with you.',
           'The self you were “at home,” now reshaped by a new place.',
         ],
       },
@@ -3469,13 +3469,13 @@ export const enArticles: EnArticle[] = [
       { type: 'h2', text: 'Moving through it' },
       {
         type: 'p',
-        text: 'Honour what you left behind rather than pushing it away. Keep meaningful traditions, connect with others who understand, and give yourself time to adapt. Creative expression can help hold the complex feelings of living between two worlds.',
+        text: 'Honor what you left behind rather than pushing it away. Keep meaningful traditions, connect with others who understand, and give yourself time to adapt. Creative expression can help hold the complex feelings of living between two worlds.',
       },
     ],
     faq: [
       {
         q: 'What is migration grief?',
-        a: 'It is the grief that comes from leaving your country — mourning home, language, belonging, relationships, and the identity you had there, even when the move brings new opportunities.',
+        a: 'It’s the grief that comes from leaving your country — mourning home, language, belonging, relationships, and the identity you had there, even when the move brings new opportunities.',
       },
       {
         q: 'Is it normal to feel sad after moving abroad even if life is better?',
@@ -3483,7 +3483,7 @@ export const enArticles: EnArticle[] = [
       },
       {
         q: 'How do I cope with homesickness and migration grief?',
-        a: 'Honour what you left behind, keep meaningful traditions, connect with others who understand, allow time to adapt, and express your feelings creatively or with support.',
+        a: 'Honor what you left behind, keep meaningful traditions, connect with others who understand, allow time to adapt, and express your feelings creatively or with support.',
       },
     ],
     related: ['what-is-grief', 'disenfranchised-grief'],
@@ -3496,7 +3496,7 @@ export const enArticles: EnArticle[] = [
     title: 'Grieving Your Body: When It’s No Longer the Same',
     metaTitle: 'Grieving Your Body: When It Changes | ColorMe',
     description:
-      'Illness, ageing, injury, or change can leave you grieving the body you used to have. How to process the loss and make peace with a body that has changed.',
+      'Illness, aging, injury, or change can leave you grieving the body you used to have. How to process the loss and make peace with a body that has changed.',
     keywords: [
       'grieving your body',
       'body grief',
@@ -3512,12 +3512,12 @@ export const enArticles: EnArticle[] = [
     content: [
       {
         type: 'p',
-        text: 'When your body changes — through illness, injury, ageing, surgery, or time — you can find yourself grieving the body you used to have. This grief is real, even though no one has died. You are mourning a version of yourself, and the ease you once took for granted.',
+        text: 'When your body changes — through illness, injury, aging, surgery, or time — you can find yourself grieving the body you used to have. This grief is real, even though no one has died. You’re mourning a version of yourself, and the ease you once took for granted.',
       },
       { type: 'h2', text: 'A loss that lives in the mirror' },
       {
         type: 'p',
-        text: 'Unlike other losses, this one is always with you. Every reflection, every limitation, every reminder of what your body could once do can reopen the grief. It is a loss you carry, not one you leave behind.',
+        text: 'Unlike other losses, this one is always with you. Every reflection, every limitation, every reminder of what your body could once do can reopen the grief. It’s a loss you carry, not one you leave behind.',
       },
       { type: 'h2', text: 'What you might grieve' },
       {
@@ -3531,7 +3531,7 @@ export const enArticles: EnArticle[] = [
       },
       {
         type: 'quote',
-        text: 'Making peace with a changed body does not mean loving every part of it. It means learning to live in it with less war.',
+        text: 'Making peace with a changed body doesn’t mean loving every part of it. It means learning to live in it with less war.',
       },
       { type: 'h2', text: 'Toward acceptance' },
       {
@@ -3542,7 +3542,7 @@ export const enArticles: EnArticle[] = [
     faq: [
       {
         q: 'Can you grieve your own body?',
-        a: 'Yes. Illness, ageing, injury, or change can bring real grief for the body and abilities you used to have. Mourning a changed body is valid, even though no one has died.',
+        a: 'Yes. Illness, aging, injury, or change can bring real grief for the body and abilities you used to have. Mourning a changed body is valid, even though no one has died.',
       },
       {
         q: 'Why does body grief keep coming back?',
@@ -3563,7 +3563,7 @@ export const enArticles: EnArticle[] = [
     title: 'The Siblings Who Don’t Get Sick: A Hidden Grief',
     metaTitle: 'Siblings of Sick Children: A Hidden Grief | ColorMe',
     description:
-      'When one child is seriously ill, their healthy siblings carry an invisible grief. How to recognise and support the quiet needs of the brothers and sisters.',
+      'When one child is seriously ill, their healthy siblings carry an invisible grief. How to recognize and support the quiet needs of the brothers and sisters.',
     keywords: [
       'siblings of sick children',
       'healthy sibling grief',
@@ -3573,7 +3573,7 @@ export const enArticles: EnArticle[] = [
       'family illness siblings',
     ],
     image: '/hermanos-de-ninos-enfermos.jpeg',
-    imageAlt: 'The siblings who do not get sick — a hidden grief',
+    imageAlt: 'The siblings who don’t get sick — a hidden grief',
     datePublished: '2026-07-31',
     readingTime: '5 min read',
     content: [
@@ -3584,7 +3584,7 @@ export const enArticles: EnArticle[] = [
       { type: 'h2', text: 'The grief no one sees' },
       {
         type: 'p',
-        text: 'Healthy siblings often become “the easy one” — the child who must not add to the family’s burden. They may feel guilty for wanting attention, scared about their sibling, and lonely in a home organised around illness. These feelings rarely get spoken aloud.',
+        text: 'Healthy siblings often become “the easy one” — the child who must not add to the family’s burden. They may feel guilty for wanting attention, scared about their sibling, and lonely in a home organized around illness. These feelings rarely get spoken aloud.',
       },
       { type: 'h2', text: 'What they may be feeling' },
       {
@@ -3593,12 +3593,12 @@ export const enArticles: EnArticle[] = [
           'Guilt for being healthy, or for their own needs.',
           'Fear about their sibling, and about the future.',
           'Jealousy of the attention their sibling receives — followed by more guilt.',
-          'Loneliness, and a sense that their feelings do not matter.',
+          'Loneliness, and a sense that their feelings don’t matter.',
         ],
       },
       {
         type: 'quote',
-        text: 'A child does not have to be sick to be struggling. The healthy sibling needs care too.',
+        text: 'A child doesn’t have to be sick to be struggling. The healthy sibling needs care too.',
       },
       { type: 'h2', text: 'How to support them' },
       {
@@ -3607,14 +3607,14 @@ export const enArticles: EnArticle[] = [
           'Name their feelings and reassure them all emotions are okay.',
           'Carve out one-on-one time, however small.',
           'Keep them informed in age-appropriate ways.',
-          'Offer creative outlets — art and play — to express what they cannot say.',
+          'Offer creative outlets — art and play — to express what they can’t say.',
         ],
       },
     ],
     faq: [
       {
         q: 'Do siblings of sick children experience grief?',
-        a: 'Yes. Healthy siblings often carry an invisible grief — worry, guilt, jealousy, and loneliness — as family life reorganises around their ill brother or sister.',
+        a: 'Yes. Healthy siblings often carry an invisible grief — worry, guilt, jealousy, and loneliness — as family life reorganizes around their ill brother or sister.',
       },
       {
         q: 'Why do healthy siblings feel guilty?',
@@ -3622,7 +3622,7 @@ export const enArticles: EnArticle[] = [
       },
       {
         q: 'How can I support a healthy sibling?',
-        a: 'Acknowledge their feelings, give them one-on-one time, keep them informed age-appropriately, and offer creative outlets like art and play to express what they cannot put into words.',
+        a: 'Acknowledge their feelings, give them one-on-one time, keep them informed age-appropriately, and offer creative outlets like art and play to express what they can’t put into words.',
       },
     ],
     related: ['art-therapy-for-children', 'explaining-death-to-a-child'],
@@ -3689,7 +3689,7 @@ export const enArticles: EnArticle[] = [
       },
       {
         q: 'How do I cope with the grief of unemployment?',
-        a: 'Let yourself grieve before rushing ahead, keep some daily structure, lean on support, and remember your worth is not defined by your job title.',
+        a: 'Let yourself grieve before rushing ahead, keep some daily structure, lean on support, and remember your worth isn’t defined by your job title.',
       },
     ],
     related: ['what-is-grief', 'grief-after-divorce'],
@@ -3718,7 +3718,7 @@ export const enArticles: EnArticle[] = [
     content: [
       {
         type: 'p',
-        text: 'Motherhood is celebrated as pure joy — and it is profound. But alongside the love, many mothers carry a quiet grief that no one warned them about: for the self, the freedom, and the life they had before. Naming this grief does not make you a bad mother. It makes you honest.',
+        text: 'Motherhood is celebrated as pure joy — and it is profound. But alongside the love, many mothers carry a quiet grief that no one warned them about: for the self, the freedom, and the life they had before. Naming this grief doesn’t make you a bad mother. It makes you honest.',
       },
       { type: 'h2', text: 'The self that changes forever' },
       {
@@ -3742,7 +3742,7 @@ export const enArticles: EnArticle[] = [
       { type: 'h2', text: 'Holding love and grief together' },
       {
         type: 'p',
-        text: 'This grief does not compete with your love — it lives alongside it. Allow yourself to feel it without guilt, connect with other mothers who understand, and seek support. Making space for the loss helps you show up more fully for the joy.',
+        text: 'This grief doesn’t compete with your love — it lives alongside it. Allow yourself to feel it without guilt, connect with other mothers who understand, and seek support. Making space for the loss helps you show up more fully for the joy.',
       },
     ],
     faq: [
@@ -3752,7 +3752,7 @@ export const enArticles: EnArticle[] = [
       },
       {
         q: 'Does grieving my old life mean I regret having children?',
-        a: 'No. You can deeply love your child and still grieve the life and self you had before. Love and grief coexist; one does not cancel the other.',
+        a: 'No. You can deeply love your child and still grieve the life and self you had before. Love and grief coexist; one doesn’t cancel the other.',
       },
       {
         q: 'What is matrescence?',
@@ -3779,18 +3779,18 @@ export const enArticles: EnArticle[] = [
       'involuntary childlessness',
     ],
     image: '/duelo-invisible-infertilidad.jpeg',
-    imageAlt: 'When parenthood does not come — the grief of infertility',
+    imageAlt: 'When parenthood doesn’t come — the grief of infertility',
     datePublished: '2026-07-31',
     readingTime: '5 min read',
     content: [
       {
         type: 'p',
-        text: 'Infertility carries a grief with no funeral, no flowers, and no condolences — but the pain is very real. It is the grief of a child who was hoped for and never came, of a future imagined and slowly let go. This loss deserves to be named.',
+        text: 'Infertility carries a grief with no funeral, no flowers, and no condolences — but the pain is very real. It’s the grief of a child who was hoped for and never came, of a future imagined and slowly let go. This loss deserves to be named.',
       },
       { type: 'h2', text: 'Grieving something that never was' },
       {
         type: 'p',
-        text: 'How do you mourn someone who never existed? You grieve the dream, the imagined faces, the role of parent you longed to hold. It is an ambiguous loss — ongoing, without a clear ending — which can make it especially hard to move through.',
+        text: 'How do you mourn someone who never existed? You grieve the dream, the imagined faces, the role of parent you longed to hold. It’s an ambiguous loss — ongoing, without a clear ending — which can make it especially hard to move through.',
       },
       { type: 'h2', text: 'The layers of infertility grief' },
       {
@@ -3804,7 +3804,7 @@ export const enArticles: EnArticle[] = [
       },
       {
         type: 'quote',
-        text: 'You are allowed to grieve the child who never came. Their absence is a real presence in your life.',
+        text: 'You’re allowed to grieve the child who never came. Their absence is a real presence in your life.',
       },
       { type: 'h2', text: 'Caring for yourself through it' },
       {
@@ -3815,7 +3815,7 @@ export const enArticles: EnArticle[] = [
     faq: [
       {
         q: 'Is infertility a form of grief?',
-        a: 'Yes. Infertility brings real grief — for the child who was hoped for, the imagined future, and the role of parent. It is an ambiguous, ongoing loss that deserves acknowledgement.',
+        a: 'Yes. Infertility brings real grief — for the child who was hoped for, the imagined future, and the role of parent. It’s an ambiguous, ongoing loss that deserves acknowledgement.',
       },
       {
         q: 'Why is infertility grief so hard?',
@@ -3836,12 +3836,12 @@ export const enArticles: EnArticle[] = [
     title: 'The Fear of Getting Older: When Birthdays Hurt',
     metaTitle: 'The Fear of Getting Older: When Birthdays Hurt | ColorMe',
     description:
-      'For some, birthdays bring anxiety instead of joy. Understanding the fear of ageing, the grief hidden inside it, and how to meet each year with more peace.',
+      'For some, birthdays bring anxiety instead of joy. Understanding the fear of aging, the grief hidden inside it, and how to meet each year with more peace.',
     keywords: [
       'fear of getting older',
-      'ageing anxiety',
+      'aging anxiety',
       'birthday anxiety',
-      'fear of ageing',
+      'fear of aging',
       'midlife fears',
       'accepting getting older',
     ],
@@ -3852,12 +3852,12 @@ export const enArticles: EnArticle[] = [
     content: [
       {
         type: 'p',
-        text: 'For many people, birthdays are not simple celebrations but quiet sources of anxiety. Each year can feel like a countdown, a reminder of time passing and of everything not yet done. If birthdays bring you more dread than joy, there is a real grief hiding underneath.',
+        text: 'For many people, birthdays aren’t simple celebrations but quiet sources of anxiety. Each year can feel like a countdown, a reminder of time passing and of everything not yet done. If birthdays bring you more dread than joy, there is a real grief hiding underneath.',
       },
       { type: 'h2', text: 'What the fear is really about' },
       {
         type: 'p',
-        text: 'The fear of ageing is often less about a number and more about what it represents: lost time, unfulfilled dreams, changing appearance, and the awareness of our own mortality. It can stir grief for the younger self and the futures that did not happen.',
+        text: 'The fear of aging is often less about a number and more about what it represents: lost time, unfulfilled dreams, changing appearance, and the awareness of our own mortality. It can stir grief for the younger self and the futures that didn’t happen.',
       },
       { type: 'h2', text: 'The grief inside the fear' },
       {
@@ -3871,25 +3871,25 @@ export const enArticles: EnArticle[] = [
       },
       {
         type: 'quote',
-        text: 'Ageing is not only loss. It is also depth, freedom, and the chance to become more yourself.',
+        text: 'Aging isn’t only loss. It’s also depth, freedom, and the chance to become more yourself.',
       },
       { type: 'h2', text: 'Meeting each year more gently' },
       {
         type: 'p',
-        text: 'Allow yourself to grieve what has passed while noticing what each year also brings. Focus on meaning rather than milestones, and let go of comparison. If birthday anxiety runs deep, support can help you meet ageing with more peace.',
+        text: 'Allow yourself to grieve what has passed while noticing what each year also brings. Focus on meaning rather than milestones, and let go of comparison. If birthday anxiety runs deep, support can help you meet aging with more peace.',
       },
     ],
     faq: [
       {
         q: 'Why do I feel anxious about getting older?',
-        a: 'The fear of ageing often reflects deeper concerns — lost time, unfulfilled dreams, a changing body, and awareness of mortality. Underneath it is frequently a real grief.',
+        a: 'The fear of aging often reflects deeper concerns — lost time, unfulfilled dreams, a changing body, and awareness of mortality. Underneath it is frequently a real grief.',
       },
       {
         q: 'Why do birthdays make me sad instead of happy?',
-        a: 'Birthdays can highlight the passage of time and the gap between where you are and where you hoped to be, stirring grief for the younger self and unrealised futures.',
+        a: 'Birthdays can highlight the passage of time and the gap between where you are and where you hoped to be, stirring grief for the younger self and unrealized futures.',
       },
       {
-        q: 'How can I feel more at peace with ageing?',
+        q: 'How can I feel more at peace with aging?',
         a: 'Grieve what has passed while noticing what each year brings, focus on meaning over milestones, let go of comparison, and seek support if the anxiety runs deep.',
       },
     ],
@@ -3919,9 +3919,9 @@ export const enArticles: EnArticle[] = [
     content: [
       {
         type: 'p',
-        text: 'We are taught to fear sadness — to fix it, numb it, or escape it as fast as possible. But sadness is not your enemy. It is a messenger, arriving to tell you that something matters, something hurts, or something needs your attention.',
+        text: 'We’re taught to fear sadness — to fix it, numb it, or escape it as fast as possible. But sadness isn’t your enemy. It’s a messenger, arriving to tell you that something matters, something hurts, or something needs your attention.',
       },
-      { type: 'h2', text: 'Sadness is not depression' },
+      { type: 'h2', text: 'Sadness isn’t depression' },
       {
         type: 'p',
         text: 'Sadness is a healthy, passing emotion in response to loss or disappointment. Depression is heavier and more persistent. Allowing yourself to feel sadness — rather than suppressing it — can actually protect you from getting stuck.',
@@ -3929,11 +3929,11 @@ export const enArticles: EnArticle[] = [
       { type: 'h2', text: 'What happens when we run from it' },
       {
         type: 'p',
-        text: 'The more we flee sadness, the louder it becomes. Suppressed emotions do not disappear; they resurface as anxiety, irritability, exhaustion, or numbness. Paradoxically, letting yourself be sad is often the fastest way through it.',
+        text: 'The more we flee sadness, the louder it becomes. Suppressed emotions don’t disappear; they resurface as anxiety, irritability, exhaustion, or numbness. Paradoxically, letting yourself be sad is often the fastest way through it.',
       },
       {
         type: 'quote',
-        text: 'Sadness is not a sign that something is wrong with you. It is a sign that something mattered.',
+        text: 'Sadness isn’t a sign that something is wrong with you. It’s a sign that something mattered.',
       },
       { type: 'h2', text: 'Learning to sit with it' },
       {
@@ -3949,7 +3949,7 @@ export const enArticles: EnArticle[] = [
     faq: [
       {
         q: 'Is sadness a bad emotion?',
-        a: 'No. Sadness is a healthy, natural response to loss or disappointment. It is a messenger pointing to what matters, not a flaw to eliminate.',
+        a: 'No. Sadness is a healthy, natural response to loss or disappointment. It’s a messenger pointing to what matters, not a flaw to eliminate.',
       },
       {
         q: 'What is the difference between sadness and depression?',
@@ -3970,7 +3970,7 @@ export const enArticles: EnArticle[] = [
     title: 'Shame: The Emotion That Makes You Hide',
     metaTitle: 'Shame: The Emotion That Makes You Hide | ColorMe',
     description:
-      'Shame silences grief and makes us hide what we feel for fear of judgement. Understanding shame, how it silences mourning, and how to bring it into the light.',
+      'Shame silences grief and makes us hide what we feel for fear of judgment. Understanding shame, how it silences mourning, and how to bring it into the light.',
     keywords: [
       'shame and grief',
       'shame emotion',
@@ -3988,19 +3988,19 @@ export const enArticles: EnArticle[] = [
         type: 'p',
         text: 'Shame is the emotion that whispers, “if they really knew you, they would turn away.” It makes us hide — our grief, our struggles, our true selves — for fear of being judged. And in grief, shame can be one of the quietest, most isolating forces of all.',
       },
-      { type: 'h2', text: 'Guilt says “I did something bad.” Shame says “I am bad.”' },
+      { type: 'h2', text: 'Guilt says “I did something bad.” Shame says “I’m bad.”' },
       {
         type: 'p',
-        text: 'That is the crucial difference. Guilt is about behaviour; shame is about identity. Shame convinces us that something is fundamentally wrong with us — which is why it makes us want to disappear rather than reach out.',
+        text: 'That’s the crucial difference. Guilt is about behavior; shame is about identity. Shame convinces us that something is fundamentally wrong with us — which is why it makes us want to disappear rather than reach out.',
       },
       { type: 'h2', text: 'How shame silences grief' },
       {
         type: 'p',
-        text: 'We feel ashamed of grieving “too much,” “too long,” or “the wrong way.” Ashamed of relief, of anger, of still not being okay. So we hide our pain behind “I’m fine” — and grief in hiding cannot heal.',
+        text: 'We feel ashamed of grieving “too much,” “too long,” or “the wrong way.” Ashamed of relief, of anger, of still not being okay. So we hide our pain behind “I’m fine” — and grief in hiding can’t heal.',
       },
       {
         type: 'quote',
-        text: 'Shame cannot survive being spoken. The moment you share it with someone safe, it begins to lose its grip.',
+        text: 'Shame can’t survive being spoken. The moment you share it with someone safe, it begins to lose its grip.',
       },
       { type: 'h2', text: 'Bringing it into the light' },
       {
@@ -4016,15 +4016,15 @@ export const enArticles: EnArticle[] = [
     faq: [
       {
         q: 'What is the difference between guilt and shame?',
-        a: 'Guilt says “I did something bad” and focuses on behaviour; shame says “I am bad” and attacks identity. Shame makes us want to hide rather than reach out.',
+        a: 'Guilt says “I did something bad” and focuses on behavior; shame says “I’m bad” and attacks identity. Shame makes us want to hide rather than reach out.',
       },
       {
         q: 'How does shame affect grief?',
-        a: 'Shame makes people feel they are grieving “wrong” or “too much,” so they hide their pain behind “I’m fine.” Grief kept in hiding cannot heal.',
+        a: 'Shame makes people feel they are grieving “wrong” or “too much,” so they hide their pain behind “I’m fine.” Grief kept in hiding can’t heal.',
       },
       {
         q: 'How do you overcome shame?',
-        a: 'Shame cannot survive being spoken. Naming it, sharing it with someone safe, practising self-compassion, and expressing it through art all loosen its grip.',
+        a: 'Shame can’t survive being spoken. Naming it, sharing it with someone safe, practicing self-compassion, and expressing it through art all loosen its grip.',
       },
     ],
     related: ['grief-and-guilt', 'why-cant-i-cry'],
@@ -4037,7 +4037,7 @@ export const enArticles: EnArticle[] = [
     title: 'Why Can’t I Cry? Grief Without Tears',
     metaTitle: 'Why Can’t I Cry? Grief Without Tears | ColorMe',
     description:
-      'Not crying after a loss does not mean you do not care. Why some people grieve without tears, what blocks them, and how to process pain that will not release.',
+      'Not crying after a loss doesn’t mean you don’t care. Why some people grieve without tears, what blocks them, and how to process pain that won’t release.',
     keywords: [
       'why can’t i cry',
       'grief without tears',
@@ -4053,7 +4053,7 @@ export const enArticles: EnArticle[] = [
     content: [
       {
         type: 'p',
-        text: 'You have lost someone, and everyone around you is crying — but your eyes stay dry. You wonder if something is wrong with you, if you are cold, if you even loved them enough. Please hear this: not crying does not mean you are not grieving.',
+        text: 'You have lost someone, and everyone around you is crying — but your eyes stay dry. You wonder if something is wrong with you, if you are cold, if you even loved them enough. Please hear this: not crying doesn’t mean you aren’t grieving.',
       },
       { type: 'h2', text: 'Grief without tears is still grief' },
       {
@@ -4066,24 +4066,24 @@ export const enArticles: EnArticle[] = [
         items: [
           'Shock and numbness are protecting you from a blow too big to feel yet.',
           'You learned, somewhere, that crying was unsafe or not allowed.',
-          'You are in “survival mode,” holding everything together for others.',
+          'You’re in “survival mode,” holding everything together for others.',
           'Your grief is coming out sideways — as anger, tension, or exhaustion.',
         ],
       },
       {
         type: 'quote',
-        text: 'Tears are not the price of admission to grief. Your love and your loss are valid without them.',
+        text: 'Tears aren’t the price of admission to grief. Your love and your loss are valid without them.',
       },
       { type: 'h2', text: 'Letting the feeling find a way out' },
       {
         type: 'p',
-        text: 'You do not have to force tears. But you can give grief other exits — writing, movement, music, or art. Sometimes, when we stop demanding tears and simply make space, they arrive on their own. And if the numbness stays heavy, support can help.',
+        text: 'You don’t have to force tears. But you can give grief other exits — writing, movement, music, or art. Sometimes, when we stop demanding tears and simply make space, they arrive on their own. And if the numbness stays heavy, support can help.',
       },
     ],
     faq: [
       {
         q: 'Why can’t I cry after a loss?',
-        a: 'Shock, numbness, learned emotional suppression, or being in survival mode can all block tears. It does not mean you are not grieving or did not care.',
+        a: 'Shock, numbness, learned emotional suppression, or being in survival mode can all block tears. It doesn’t mean you aren’t grieving or didn’t care.',
       },
       {
         q: 'Is it normal to grieve without crying?',
@@ -4122,7 +4122,7 @@ export const enArticles: EnArticle[] = [
         type: 'p',
         text: 'Losing your faith — whether slowly or in a sudden crisis — is a profound loss, even though nothing physical has died. When belief that once anchored your life falls away, you can be left grieving meaning, community, and certainty all at once.',
       },
-      { type: 'h2', text: 'A loss that is rarely recognised' },
+      { type: 'h2', text: 'A loss that is rarely recognized' },
       {
         type: 'p',
         text: 'Spiritual grief is often invisible. Others may not understand it, or may try to argue you back into belief. But letting go of faith can mean losing your framework for right and wrong, your sense of an afterlife, and the community that came with it.',
@@ -4139,18 +4139,18 @@ export const enArticles: EnArticle[] = [
       },
       {
         type: 'quote',
-        text: 'A crisis of faith is not a failure. It can be the painful beginning of a more honest search for meaning.',
+        text: 'A crisis of faith isn’t a failure. It can be the painful beginning of a more honest search for meaning.',
       },
       { type: 'h2', text: 'Moving through spiritual grief' },
       {
         type: 'p',
-        text: 'Allow yourself to grieve what belief gave you, even as you question it. Look for new sources of meaning, connection, and awe. This is disorienting territory, and you do not have to walk it alone — compassionate support can help you find your footing.',
+        text: 'Allow yourself to grieve what belief gave you, even as you question it. Look for new sources of meaning, connection, and awe. This is disorienting territory, and you don’t have to walk it alone — compassionate support can help you find your footing.',
       },
     ],
     faq: [
       {
         q: 'Can losing your faith cause grief?',
-        a: 'Yes. Losing faith means losing meaning, comfort, community, and certainty. It is a real, often invisible grief, even though nothing physical has died.',
+        a: 'Yes. Losing faith means losing meaning, comfort, community, and certainty. It’s a real, often invisible grief, even though nothing physical has died.',
       },
       {
         q: 'Why does a crisis of faith feel so disorienting?',
@@ -4171,7 +4171,7 @@ export const enArticles: EnArticle[] = [
     title: 'I Feel Nothing: When Emotions Shut Down',
     metaTitle: 'I Feel Nothing: When Emotions Shut Down | ColorMe',
     description:
-      'Emotional numbness is not the absence of feeling but a shield against it. Why we go numb, what it protects us from, and how to gently reconnect with what we feel.',
+      'Emotional numbness isn’t the absence of feeling but a shield against it. Why we go numb, what it protects us from, and how to gently reconnect with what we feel.',
     keywords: [
       'emotional numbness',
       'i feel nothing',
@@ -4187,12 +4187,12 @@ export const enArticles: EnArticle[] = [
     content: [
       {
         type: 'p',
-        text: '“I feel nothing.” It can be one of the most unsettling experiences — a flatness where emotion should be, a sense of watching your life from behind glass. Emotional numbness is not the absence of feeling. It is a shield your mind builds to protect you from feeling too much.',
+        text: '“I feel nothing.” It can be one of the most unsettling experiences — a flatness where emotion should be, a sense of watching your life from behind glass. Emotional numbness isn’t the absence of feeling. It’s a shield your mind builds to protect you from feeling too much.',
       },
       { type: 'h2', text: 'Numbness is protection, not coldness' },
       {
         type: 'p',
-        text: 'When pain, grief, or stress become overwhelming, the mind can turn the volume down on all emotion to keep you functioning. It is a survival response — but when it lingers, it can leave you disconnected from joy as well as pain.',
+        text: 'When pain, grief, or stress become overwhelming, the mind can turn the volume down on all emotion to keep you functioning. It’s a survival response — but when it lingers, it can leave you disconnected from joy as well as pain.',
       },
       { type: 'h2', text: 'What numbness can look like' },
       {
@@ -4206,26 +4206,26 @@ export const enArticles: EnArticle[] = [
       },
       {
         type: 'quote',
-        text: 'You are not broken or cold. You are protected. And protection, when you are ready, can gently loosen.',
+        text: 'You aren’t broken or cold. You’re protected. And protection, when you are ready, can gently loosen.',
       },
       { type: 'h2', text: 'Reconnecting, gently' },
       {
         type: 'p',
-        text: 'You cannot force feeling to return, but you can invite it — through the body, the senses, and creativity. Movement, music, and art can reach emotions that words cannot. If numbness persists or worries you, support can help you thaw safely, at your own pace.',
+        text: 'You can’t force feeling to return, but you can invite it — through the body, the senses, and creativity. Movement, music, and art can reach emotions that words can’t. If numbness persists or worries you, support can help you thaw safely, at your own pace.',
       },
     ],
     faq: [
       {
         q: 'What is emotional numbness?',
-        a: 'It is a protective shutting-down of emotion when feelings become overwhelming. Rather than an absence of feeling, it is a shield the mind builds to help you cope.',
+        a: 'It’s a protective shutting-down of emotion when feelings become overwhelming. Rather than an absence of feeling, it is a shield the mind builds to help you cope.',
       },
       {
         q: 'Why do I feel numb after a loss or stress?',
-        a: 'When pain or stress become too much, the mind turns down all emotion to keep you functioning. It is a normal survival response, though it can linger.',
+        a: 'When pain or stress become too much, the mind turns down all emotion to keep you functioning. It’s a normal survival response, though it can linger.',
       },
       {
         q: 'How do I reconnect with my emotions?',
-        a: 'Invite feeling gently through the body and senses — movement, music, and art can reach emotions words cannot. If numbness persists, seek support to thaw safely.',
+        a: 'Invite feeling gently through the body and senses — movement, music, and art can reach emotions words can’t. If numbness persists, seek support to thaw safely.',
       },
     ],
     related: ['why-cant-i-cry', 'sadness-as-a-teacher'],
@@ -4238,7 +4238,7 @@ export const enArticles: EnArticle[] = [
     title: 'How Art Heals: What Happens in Your Brain When You Create',
     metaTitle: 'How Art Heals the Brain When You Create | ColorMe',
     description:
-      'The neuroscience behind why making art reduces stress and boosts wellbeing. What happens in your brain when you create — and why you don’t need to be an artist.',
+      'The neuroscience behind why making art reduces stress and boosts well-being. What happens in your brain when you create — and why you don’t need to be an artist.',
     keywords: [
       'how art heals the brain',
       'art and the brain',
@@ -4272,17 +4272,17 @@ export const enArticles: EnArticle[] = [
           'Reduces stress and calms the nervous system.',
           'Releases dopamine and boosts mood.',
           'Engages both logical and emotional parts of the brain.',
-          'Helps process emotions that words cannot reach.',
+          'Helps process emotions that words can’t reach.',
         ],
       },
       {
         type: 'quote',
-        text: 'You do not create art to be good at it. You create because of what it does to you while you make it.',
+        text: 'You don’t create art to be good at it. You create because of what it does to you while you make it.',
       },
       { type: 'h2', text: 'Why this matters for healing' },
       {
         type: 'p',
-        text: 'Because art engages the emotional, sensory brain, it can access and process feelings that talking alone cannot — which is exactly why art as therapy is so powerful for grief, anxiety, and trauma. And you need no skill to receive the benefits.',
+        text: 'Because art engages the emotional, sensory brain, it can access and process feelings that talking alone can’t — which is exactly why art as therapy is so powerful for grief, anxiety, and trauma. And you need no skill to receive the benefits.',
       },
     ],
     faq: [
@@ -4296,7 +4296,7 @@ export const enArticles: EnArticle[] = [
       },
       {
         q: 'Why does art help with emotions?',
-        a: 'Art engages the emotional, sensory brain, allowing it to access and process feelings that words alone cannot reach — which is why it helps with grief, anxiety, and trauma.',
+        a: 'Art engages the emotional, sensory brain, allowing it to access and process feelings that words alone can’t reach — which is why it helps with grief, anxiety, and trauma.',
       },
     ],
     related: ['what-is-art-therapy', 'art-therapy-exercises'],
@@ -4325,17 +4325,17 @@ export const enArticles: EnArticle[] = [
     content: [
       {
         type: 'p',
-        text: 'Psychology and art as therapy both support mental and emotional health, and they can work beautifully together — but they are not the same. Understanding the difference can help you choose what fits your needs.',
+        text: 'Psychology and art as therapy both support mental and emotional health, and they can work beautifully together — but they aren’t the same. Understanding the difference can help you choose what fits your needs.',
       },
       { type: 'h2', text: 'How psychology works' },
       {
         type: 'p',
-        text: 'Traditional psychology and psychotherapy work mainly through conversation — exploring thoughts, behaviours, and patterns to gain insight and change. It is verbal, analytical, and highly effective when you can access and articulate your feelings.',
+        text: 'Traditional psychology and psychotherapy work mainly through conversation — exploring thoughts, behaviors, and patterns to gain insight and change. It’s verbal, analytical, and highly effective when you can access and articulate your feelings.',
       },
       { type: 'h2', text: 'How art as therapy works' },
       {
         type: 'p',
-        text: 'Art as therapy uses the creative process — image, colour, and material — guided by a trained therapist. It reaches feelings that live below language, making it especially helpful when words are hard to find, or when talking feels blocked.',
+        text: 'Art as therapy uses the creative process — image, color, and material — guided by a trained therapist. It reaches feelings that live below language, making it especially helpful when words are hard to find, or when talking feels blocked.',
       },
       {
         type: 'quote',
@@ -4392,12 +4392,12 @@ export const enArticles: EnArticle[] = [
     content: [
       {
         type: 'p',
-        text: 'For many autistic children and adults, words are not the easiest way to communicate feelings. Art as therapy offers another door — a sensory, visual language that can express what speech cannot, at a pace and in a way that feels safe.',
+        text: 'For many autistic children and adults, words aren’t the easiest way to communicate feelings. Art as therapy offers another door — a sensory, visual language that can express what speech can’t, at a pace and in a way that feels safe.',
       },
       { type: 'h2', text: 'Communication beyond words' },
       {
         type: 'p',
-        text: 'Art as therapy does not require verbal explanation. Through colour, shape, and material, an autistic person can express emotions, experiences, and inner worlds — giving both them and those around them a new way to connect.',
+        text: 'Art as therapy doesn’t require verbal explanation. Through color, shape, and material, an autistic person can express emotions, experiences, and inner worlds — giving both them and those around them a new way to connect.',
       },
       { type: 'h2', text: 'How art as therapy can support autism' },
       {
@@ -4427,11 +4427,11 @@ export const enArticles: EnArticle[] = [
       },
       {
         q: 'Do you need to be verbal to benefit from art as therapy?',
-        a: 'No. Art as therapy works through image, colour, and material rather than speech, making it especially valuable for those who find words difficult.',
+        a: 'No. Art as therapy works through image, color, and material rather than speech, making it especially valuable for those who find words difficult.',
       },
       {
         q: 'Is art as therapy adapted to each autistic person?',
-        a: 'Yes. It is tailored to individual sensory preferences, strengths, and needs, with the goal of understanding and expression rather than “fixing.”',
+        a: 'Yes. It’s tailored to individual sensory preferences, strengths, and needs, with the goal of understanding and expression rather than “fixing.”',
       },
     ],
     related: ['art-therapy-for-children', 'what-is-art-therapy'],
@@ -4444,7 +4444,7 @@ export const enArticles: EnArticle[] = [
     title: 'Art as Therapy vs. Art Class: What’s the Difference?',
     metaTitle: 'Art as Therapy vs. Art Class: The Difference | ColorMe',
     description:
-      'Making art to learn is not the same as making art to heal. The key differences between an art class and art as therapy, and how to know which one you need.',
+      'Making art to learn isn’t the same as making art to heal. The key differences between an art class and art as therapy, and how to know which one you need.',
     keywords: [
       'art as therapy vs art class',
       'difference art as therapy art class',
@@ -4470,11 +4470,11 @@ export const enArticles: EnArticle[] = [
       { type: 'h2', text: 'Art as therapy: the process' },
       {
         type: 'p',
-        text: 'Art as therapy uses creating as a path to emotional healing, guided by a trained therapist. The focus is never the final product but what the process reveals and releases. There is no skill to master and no judgement — only what the art helps you feel and understand.',
+        text: 'Art as therapy uses creating as a path to emotional healing, guided by a trained therapist. The focus is never the final product but what the process reveals and releases. There’s no skill to master and no judgment — only what the art helps you feel and understand.',
       },
       {
         type: 'quote',
-        text: 'In an art class, the art is the goal. In art as therapy, you are the goal.',
+        text: 'In an art class, the art is the goal. In art as therapy, you’re the goal.',
       },
       { type: 'h2', text: 'Which one do you need?' },
       {
@@ -4482,7 +4482,7 @@ export const enArticles: EnArticle[] = [
         items: [
           'Choose an art class to build skills and enjoy making art.',
           'Choose art as therapy to process emotions, grief, or stress.',
-          'You do not need any artistic ability for art as therapy.',
+          'You don’t need any artistic ability for art as therapy.',
           'Both are valuable — they simply serve different purposes.',
         ],
       },
@@ -4511,7 +4511,7 @@ export const enArticles: EnArticle[] = [
     title: 'Day of the Dead: Where Mexico Celebrates Death With Life',
     metaTitle: 'Day of the Dead in Mexico: Traditions & Meaning | ColorMe',
     description:
-      'Discover Día de Muertos, Mexico’s Day of the Dead — the ofrenda, marigolds, and the joyful tradition of honouring those who have died by welcoming them back with life.',
+      'Discover Día de Muertos, Mexico’s Day of the Dead — the ofrenda, marigolds, and the joyful tradition of honoring those who have died by welcoming them back with life.',
     keywords: [
       'day of the dead',
       'dia de muertos',
@@ -4527,7 +4527,7 @@ export const enArticles: EnArticle[] = [
     content: [
       {
         type: 'p',
-        text: 'In much of the world, death is met with silence and black. In Mexico, it is met with marigolds, candles, music, and the favourite foods of those who have died. Día de Muertos — the Day of the Dead — is one of the most beautiful ways any culture has found to hold grief and love together.',
+        text: 'In much of the world, death is met with silence and black. In Mexico, it is met with marigolds, candles, music, and the favorite foods of those who have died. Día de Muertos — the Day of the Dead — is one of the most beautiful ways any culture has found to hold grief and love together.',
       },
       { type: 'h2', text: 'A celebration, not a mourning' },
       {
@@ -4542,16 +4542,16 @@ export const enArticles: EnArticle[] = [
       {
         type: 'ul',
         items: [
-          'Marigolds (cempasúchil), whose scent and colour guide the souls home.',
-          'Photos of the departed, at the centre of the altar.',
-          'Their favourite foods, drinks, and belongings.',
+          'Marigolds (cempasúchil), whose scent and color guide the souls home.',
+          'Photos of the departed, at the center of the altar.',
+          'Their favorite foods, drinks, and belongings.',
           'Candles, water, salt, and pan de muerto (bread of the dead).',
           'Papel picado and sugar skulls, symbols of the fragility and sweetness of life.',
         ],
       },
       {
         type: 'quote',
-        text: 'In Mexico, the dead are not mourned in silence but welcomed back with everything they loved in life.',
+        text: 'In Mexico, the dead aren’t mourned in silence but welcomed back with everything they loved in life.',
       },
       { type: 'h2', text: 'What the world can learn from it' },
       {
@@ -4562,15 +4562,15 @@ export const enArticles: EnArticle[] = [
     faq: [
       {
         q: 'What is the Day of the Dead?',
-        a: 'Día de Muertos is a Mexican tradition on 1–2 November when families welcome back the souls of loved ones with altars, marigolds, food, and celebration, honouring them with joy rather than only sorrow.',
+        a: 'Día de Muertos is a Mexican tradition on 1–2 November when families welcome back the souls of loved ones with altars, marigolds, food, and celebration, honoring them with joy rather than only sorrow.',
       },
       {
         q: 'What is an ofrenda?',
-        a: 'An ofrenda is a home altar built for the Day of the Dead with marigolds, photos, candles, favourite foods, and symbolic objects to guide and welcome the departed souls.',
+        a: 'An ofrenda is a home altar built for the Day of the Dead with marigolds, photos, candles, favorite foods, and symbolic objects to guide and welcome the departed souls.',
       },
       {
         q: 'Can I build an ofrenda for my own loved one?',
-        a: 'Yes. Creating an altar with photos, marigolds, candles, and their favourite things can be a healing ritual of remembrance, wherever you live.',
+        a: 'Yes. Creating an altar with photos, marigolds, candles, and their favorite things can be a healing ritual of remembrance, wherever you live.',
       },
     ],
     related: ['farewell-rituals', 'grief-rituals-india'],
@@ -4581,15 +4581,15 @@ export const enArticles: EnArticle[] = [
     slug: 'grief-rituals-india',
     category: 'Rituals and Colors of the World',
     title: 'India: Where the Soul Walks Barefoot — Rituals of Farewell',
-    metaTitle: 'Grief Rituals in India: Sacred Colours & Farewell | ColorMe',
+    metaTitle: 'Grief Rituals in India: Sacred Colors & Farewell | ColorMe',
     description:
-      'Explore India’s spiritual approach to death — Hindu rituals, sacred colours, cremation by the Ganges, and the belief in the soul’s continuing journey.',
+      'Explore India’s spiritual approach to death — Hindu rituals, sacred colors, cremation by the Ganges, and the belief in the soul’s continuing journey.',
     keywords: [
       'grief rituals india',
       'hindu death rituals',
       'indian mourning traditions',
       'death in hinduism',
-      'sacred colours india',
+      'sacred colors india',
       'ganges cremation',
     ],
     image: '/ofrendas-india.jpeg',
@@ -4599,9 +4599,9 @@ export const enArticles: EnArticle[] = [
     content: [
       {
         type: 'p',
-        text: 'India is often called the spiritual heart of the world, and nowhere is that clearer than in how it meets death. Here, death is not an ending but a passage — one stop in the soul’s long journey through many lives.',
+        text: 'India is often called the spiritual heart of the world, and nowhere is that clearer than in how it meets death. Here, death isn’t an ending but a passage — one stop in the soul’s long journey through many lives.',
       },
-      { type: 'h2', text: 'Death as transition, not termination' },
+      { type: 'h2', text: 'Death as a passage, not an ending' },
       {
         type: 'p',
         text: 'In Hindu belief, the soul (atman) is eternal and moves through cycles of birth, death, and rebirth (samsara) until it reaches liberation (moksha). Death is mourned, but also understood as a natural doorway rather than a final wall.',
@@ -4616,10 +4616,10 @@ export const enArticles: EnArticle[] = [
           'Prayers and offerings to help the soul on its onward journey.',
         ],
       },
-      { type: 'h2', text: 'The language of sacred colours' },
+      { type: 'h2', text: 'The language of sacred colors' },
       {
         type: 'p',
-        text: 'Colour carries deep meaning in India. White is traditionally worn in mourning, symbolising purity and the soul’s release. Saffron represents the sacred and the search for the divine, while other colours weave through rituals as prayers made visible.',
+        text: 'Color carries deep meaning in India. White is traditionally worn in mourning, symbolizing purity and the soul’s release. Saffron represents the sacred and the search for the divine, while other colors weave through rituals as prayers made visible.',
       },
       {
         type: 'quote',
@@ -4637,12 +4637,12 @@ export const enArticles: EnArticle[] = [
         a: 'Death is seen as a transition, not an ending. The eternal soul moves through cycles of birth, death, and rebirth until it reaches liberation (moksha).',
       },
       {
-        q: 'What colour represents mourning in India?',
-        a: 'White is traditionally worn in mourning, symbolising purity and the soul’s release. Saffron represents the sacred and spiritual search.',
+        q: 'What color represents mourning in India?',
+        a: 'White is traditionally worn in mourning, symbolizing purity and the soul’s release. Saffron represents the sacred and spiritual search.',
       },
       {
         q: 'Why is cremation important in Indian tradition?',
-        a: 'Cremation is believed to free the soul from the body so it can continue its journey. It is often performed by sacred rivers such as the Ganges.',
+        a: 'Cremation is believed to free the soul from the body so it can continue its journey. It’s often performed by sacred rivers such as the Ganges.',
       },
     ],
     related: ['day-of-the-dead-mexico', 'mehndi-sacred-art-india'],
@@ -4655,14 +4655,14 @@ export const enArticles: EnArticle[] = [
     title: 'Bali: Where Death Is Celebrated — The Ngaben Ritual',
     metaTitle: 'Bali’s Ngaben: Where Death Is Celebrated | ColorMe',
     description:
-      'In Bali, death is not wept but released. Discover the Ngaben cremation ceremony and the colours of the soul in one of the world’s most vivid farewell traditions.',
+      'In Bali, death isn’t mourned with tears; it’s released with celebration. Discover the Ngaben cremation ceremony and the colors of the soul in one of the world’s most vivid farewell traditions.',
     keywords: [
       'ngaben bali',
       'balinese death ritual',
       'bali cremation ceremony',
       'grief rituals bali',
       'balinese hinduism death',
-      'colours of the soul bali',
+      'colors of the soul bali',
     ],
     image: '/melukat-bali.jpeg',
     imageAlt: 'Bali — where death is celebrated, the Ngaben ritual',
@@ -4671,7 +4671,7 @@ export const enArticles: EnArticle[] = [
     content: [
       {
         type: 'p',
-        text: 'On the island of Bali, death is met not with quiet sorrow but with colour, music, and celebration. The Balinese teach something radical: death is not to be wept over, but released — a joyful liberation of the soul.',
+        text: 'On the island of Bali, death is met not with quiet sorrow but with color, music, and celebration. The Balinese teach something radical: death isn’t to be wept over, but released — a joyful liberation of the soul.',
       },
       { type: 'h2', text: 'The Ngaben ceremony' },
       {
@@ -4682,9 +4682,9 @@ export const enArticles: EnArticle[] = [
       {
         type: 'ul',
         items: [
-          'Grief is expressed, but excessive weeping is discouraged — it is believed to hold the soul back.',
+          'Grief is expressed, but excessive weeping is discouraged — it’s believed to hold the soul back.',
           'The ceremony returns the body to the elements and frees the spirit.',
-          'Community gathers with music, offerings, and colour.',
+          'Community gathers with music, offerings, and color.',
           'Death is seen as a natural, necessary step in the soul’s journey.',
         ],
       },
@@ -4701,11 +4701,11 @@ export const enArticles: EnArticle[] = [
     faq: [
       {
         q: 'What is Ngaben?',
-        a: 'Ngaben is the Balinese cremation ceremony that frees the soul from the body so it can continue toward reincarnation or union with the divine. It is a colourful, communal celebration.',
+        a: 'Ngaben is the Balinese cremation ceremony that frees the soul from the body so it can continue toward reincarnation or union with the divine. It’s a colorful, communal celebration.',
       },
       {
         q: 'Why do the Balinese celebrate death?',
-        a: 'Balinese Hinduism sees death as a natural step in the soul’s journey. Excessive weeping is believed to hold the soul back, so death is honoured with celebration and release.',
+        a: 'Balinese Hinduism sees death as a natural step in the soul’s journey. Excessive weeping is believed to hold the soul back, so death is honored with celebration and release.',
       },
       {
         q: 'What can we learn from Balinese death rituals?',
@@ -4719,10 +4719,10 @@ export const enArticles: EnArticle[] = [
   {
     slug: 'grief-rituals-malaysia',
     category: 'Rituals and Colors of the World',
-    title: 'Malaysia: The Crossroads of Three Souls',
+    title: 'Malaysia: Three Faiths, One Way of Grieving Together',
     metaTitle: 'Grief Rituals in Malaysia: Three Traditions | ColorMe',
     description:
-      'Malaysia blends Malay, Chinese, and Indian traditions. Explore how three spiritual cultures honour death and grief side by side, and the wisdom of mourning in community.',
+      'Malaysia blends Malay, Chinese, and Indian traditions. Explore how three spiritual cultures honor death and grief side by side, and the wisdom of mourning in community.',
     keywords: [
       'grief rituals malaysia',
       'malaysian death traditions',
@@ -4732,27 +4732,27 @@ export const enArticles: EnArticle[] = [
       'community grief',
     ],
     image: '/malasia.jpeg',
-    imageAlt: 'Malaysia — the crossroads of three souls',
+    imageAlt: 'Malaysia — three faiths grieving together',
     datePublished: '2026-07-31',
     readingTime: '5 min read',
     content: [
       {
         type: 'p',
-        text: 'Few places hold as many ways of meeting death as Malaysia, where Malay, Chinese, and Indian cultures live side by side. Here, three great spiritual traditions honour the dead in their own ways — and all share one truth: grief is carried in community.',
+        text: 'Few places hold as many ways of meeting death as Malaysia, where Malay, Chinese, and Indian cultures live side by side. Here, three great spiritual traditions honor the dead in their own ways — and all share one truth: grief is carried in community.',
       },
       { type: 'h2', text: 'Three traditions, one country' },
       {
         type: 'ul',
         items: [
           'Malay Muslim rites: swift burial, prayer, and simplicity, trusting the soul to God.',
-          'Chinese traditions: honouring ancestors with offerings, incense, and remembrance rituals.',
+          'Chinese traditions: honoring ancestors with offerings, incense, and remembrance rituals.',
           'Indian Hindu rites: cremation and prayers to free the soul for its onward journey.',
         ],
       },
       { type: 'h2', text: 'Grief held by the community' },
       {
         type: 'p',
-        text: 'Across all three cultures, mourning is never done alone. Neighbours, extended family, and the wider community gather to cook, pray, sit, and share the weight of loss. No one is left to grieve in isolation.',
+        text: 'Across all three cultures, mourning is never done alone. Neighbors, extended family, and the wider community gather to cook, pray, sit, and share the weight of loss. No one is left to grieve in isolation.',
       },
       {
         type: 'quote',
@@ -4761,12 +4761,12 @@ export const enArticles: EnArticle[] = [
       { type: 'h2', text: 'The wisdom of shared mourning' },
       {
         type: 'p',
-        text: 'In many modern societies, the bereaved are quickly left alone after the funeral. Malaysia’s traditions remind us how much healing lives in community — in being surrounded, fed, and accompanied through the hardest days.',
+        text: 'In many modern societies, the bereaved are quickly left alone after the funeral. Malaysia’s traditions remind us how much healing lives in community — in being surrounded, fed, and cared for through the hardest days.',
       },
     ],
     faq: [
       {
-        q: 'How is death honoured in Malaysia?',
+        q: 'How is death honored in Malaysia?',
         a: 'Malaysia blends Malay Muslim, Chinese, and Indian Hindu traditions, each with its own rites — from swift Muslim burial to ancestral offerings to Hindu cremation — all held within community.',
       },
       {
@@ -4775,7 +4775,7 @@ export const enArticles: EnArticle[] = [
       },
       {
         q: 'What can we learn from communal mourning?',
-        a: 'That healing is supported by being surrounded and accompanied. Community care through the hardest days eases the isolation grief often brings.',
+        a: 'That healing is supported by being surrounded and cared for. Community care through the hardest days eases the isolation grief often brings.',
       },
     ],
     related: ['grief-rituals-india', 'farewell-rituals'],
@@ -4809,7 +4809,7 @@ export const enArticles: EnArticle[] = [
       { type: 'h2', text: 'Impermanence at the heart of it' },
       {
         type: 'p',
-        text: 'Buddhism teaches that everything is impermanent (anicca), including life itself. Accepting this truth does not erase grief, but it softens the shock of death and helps mourners find peace in the natural order of things.',
+        text: 'Buddhism teaches that everything is impermanent (anicca), including life itself. Accepting this truth doesn’t erase grief, but it softens the shock of death and helps mourners find peace in the natural order of things.',
       },
       { type: 'h2', text: 'Thai funeral customs' },
       {
@@ -4817,13 +4817,13 @@ export const enArticles: EnArticle[] = [
         items: [
           'Multi-day ceremonies with monks chanting to guide the deceased.',
           'Merit-making — good deeds and offerings dedicated to the departed.',
-          'Cremation, releasing the body and honouring impermanence.',
-          'White worn as the colour of mourning and purity.',
+          'Cremation, releasing the body and honoring impermanence.',
+          'White worn as the color of mourning and purity.',
         ],
       },
       {
         type: 'quote',
-        text: 'To let go with gratitude is not to stop loving. It is to thank what was, and release what must move on.',
+        text: 'To let go with gratitude isn’t to stop loving. It’s to thank what was, and release what must move on.',
       },
       { type: 'h2', text: 'Gratitude alongside grief' },
       {
@@ -4838,11 +4838,11 @@ export const enArticles: EnArticle[] = [
       },
       {
         q: 'What are Thai funeral customs?',
-        a: 'They often include multi-day ceremonies with chanting monks, merit-making dedicated to the deceased, cremation, and white worn as the colour of mourning.',
+        a: 'They often include multi-day ceremonies with chanting monks, merit-making dedicated to the deceased, cremation, and white worn as the color of mourning.',
       },
       {
         q: 'What does “letting go with gratitude” mean?',
-        a: 'It means honouring and thanking what a person or experience gave you while releasing them — holding gratitude and grief together rather than only loss.',
+        a: 'It means honoring and thanking what a person or experience gave you while releasing them — holding gratitude and grief together rather than only loss.',
       },
     ],
     related: ['grief-rituals-vietnam', 'farewell-rituals'],
@@ -4855,13 +4855,13 @@ export const enArticles: EnArticle[] = [
     title: 'Vietnam: Where Ancestors Never Truly Leave',
     metaTitle: 'Grief Rituals in Vietnam: Ancestor Worship | ColorMe',
     description:
-      'In Vietnam, death does not break the bond — it deepens it. Discover ancestor worship, the family altar, and the wisdom of keeping loved ones present after death.',
+      'In Vietnam, death doesn’t break the bond — it deepens it. Discover ancestor worship, the family altar, and the wisdom of keeping loved ones present after death.',
     keywords: [
       'grief rituals vietnam',
       'vietnamese ancestor worship',
       'family altar vietnam',
       'death traditions vietnam',
-      'honouring ancestors',
+      'honoring ancestors',
       'vietnamese mourning',
     ],
     image: '/vietnam-olores.jpeg',
@@ -4871,12 +4871,12 @@ export const enArticles: EnArticle[] = [
     content: [
       {
         type: 'p',
-        text: 'In Vietnam, death does not sever the bond between the living and the dead — it transforms it. Through ancestor worship, loved ones remain a present, honoured part of the family long after they have died.',
+        text: 'In Vietnam, death doesn’t sever the bond between the living and the dead — it transforms it. Through ancestor worship, loved ones remain a present, honored part of the family long after they have died.',
       },
       { type: 'h2', text: 'The family altar' },
       {
         type: 'p',
-        text: 'Most Vietnamese homes keep an ancestor altar, often in a place of honour. Here, families offer incense, food, and flowers, share news, and mark death anniversaries. The departed are not gone — they are consulted, remembered, and cared for.',
+        text: 'Most Vietnamese homes keep an ancestor altar, often in a place of honor. Here, families offer incense, food, and flowers, share news, and mark death anniversaries. The departed aren’t gone — they are consulted, remembered, and cared for.',
       },
       { type: 'h2', text: 'A continuing relationship' },
       {
@@ -4895,13 +4895,13 @@ export const enArticles: EnArticle[] = [
       { type: 'h2', text: 'The comfort of continued bonds' },
       {
         type: 'p',
-        text: 'Modern grief psychology increasingly recognises what Vietnam has always known: maintaining a continuing bond with those who have died — through ritual and remembrance — can be deeply healing, not a failure to “move on.”',
+        text: 'Modern grief psychology increasingly recognizes what Vietnam has always known: maintaining a continuing bond with those who have died — through ritual and remembrance — can be deeply healing, not a failure to “move on.”',
       },
     ],
     faq: [
       {
         q: 'What is ancestor worship in Vietnam?',
-        a: 'It is the practice of honouring deceased family members through a home altar with incense, food, and offerings, keeping them present and cared for as part of the family.',
+        a: 'It’s the practice of honoring deceased family members through a home altar with incense, food, and offerings, keeping them present and cared for as part of the family.',
       },
       {
         q: 'Why do Vietnamese families keep an ancestor altar?',
@@ -4919,7 +4919,7 @@ export const enArticles: EnArticle[] = [
   {
     slug: 'grief-rituals-greece',
     category: 'Rituals and Colors of the World',
-    title: 'Greece: The Birthplace of Philosophy Before Death',
+    title: 'Greece: Where Philosophy Learned to Face Death',
     metaTitle: 'Grief Rituals in Greece: Philosophy & Farewell | ColorMe',
     description:
       'From ancient philosophers to Orthodox tradition, Greece has long contemplated death. Explore Greek mourning customs and the wisdom of facing mortality with meaning.',
@@ -4932,7 +4932,7 @@ export const enArticles: EnArticle[] = [
       'philosophy of death',
     ],
     image: '/grecia-athenas.jpeg',
-    imageAlt: 'Greece — the birthplace of philosophy before death',
+    imageAlt: 'Greece — where philosophy learned to face death',
     datePublished: '2026-07-31',
     readingTime: '5 min read',
     content: [
@@ -4943,26 +4943,26 @@ export const enArticles: EnArticle[] = [
       { type: 'h2', text: 'Ancient wisdom on mortality' },
       {
         type: 'p',
-        text: 'Greek thinkers taught that contemplating death is not morbid but freeing. To remember that life is finite is to value it more, to live with intention, and to loosen the grip of fear. This is one of philosophy’s oldest gifts.',
+        text: 'Greek thinkers taught that contemplating death isn’t morbid but freeing. To remember that life is finite is to value it more, to live with intention, and to loosen the grip of fear. This is one of philosophy’s oldest gifts.',
       },
       { type: 'h2', text: 'Orthodox mourning traditions' },
       {
         type: 'ul',
         items: [
           'Memorial services held at set intervals after a death, keeping the bond alive.',
-          'Kollyva — sweetened wheat shared in remembrance, symbolising eternal life.',
+          'Kollyva — sweetened wheat shared in remembrance, symbolizing eternal life.',
           'Black worn during an extended mourning period.',
-          'Community gathering to support and accompany the bereaved.',
+          'The community gathering to comfort and support the bereaved.',
         ],
       },
       {
         type: 'quote',
-        text: 'To reflect on death is not to darken life, but to remember how precious it is.',
+        text: 'To reflect on death isn’t to darken life, but to remember how precious it is.',
       },
       { type: 'h2', text: 'Meaning in the face of loss' },
       {
         type: 'p',
-        text: 'Greece’s enduring lesson is that meeting mortality with reflection — rather than avoidance — can bring depth and peace. Facing death honestly is not despair; it can be the beginning of living more fully.',
+        text: 'Greece’s enduring lesson is that meeting mortality with reflection — rather than avoidance — can bring depth and peace. Facing death honestly isn’t despair; it can be the beginning of living more fully.',
       },
     ],
     faq: [
@@ -4989,7 +4989,7 @@ export const enArticles: EnArticle[] = [
     title: 'Cuba: Where Death Dances to the Drum',
     metaTitle: 'Grief Rituals in Cuba: Santería & Farewell | ColorMe',
     description:
-      'In Cuba, grief and celebration intertwine. Explore Cuban mourning traditions, the influence of Santería, and how music and faith honour those who have died.',
+      'In Cuba, grief and celebration intertwine. Explore Cuban mourning traditions, the influence of Santería, and how music and faith honor those who have died.',
     keywords: [
       'grief rituals cuba',
       'cuban death traditions',
@@ -5005,12 +5005,12 @@ export const enArticles: EnArticle[] = [
     content: [
       {
         type: 'p',
-        text: 'In Cuba, even grief carries the rhythm of the drum. A blend of Catholic and African traditions has created a culture where death is honoured with faith, music, and a fierce celebration of the life that was lived.',
+        text: 'In Cuba, even grief carries the rhythm of the drum. A blend of Catholic and African traditions has created a culture where death is honored with faith, music, and a fierce celebration of the life that was lived.',
       },
       { type: 'h2', text: 'A blend of two worlds' },
       {
         type: 'p',
-        text: 'Cuban spirituality weaves together Catholicism and Santería, an Afro-Cuban religion brought by enslaved Africans. This fusion shapes how many Cubans understand death — as a passage watched over by saints and spirits (orishas), and a moment for both mourning and honouring.',
+        text: 'Cuban spirituality weaves together Catholicism and Santería, an Afro-Cuban religion brought by enslaved Africans. This fusion shapes how many Cubans understand death — as a passage watched over by saints and spirits (orishas), and a moment for both mourning and honoring.',
       },
       { type: 'h2', text: 'Rituals of farewell' },
       {
@@ -5018,28 +5018,28 @@ export const enArticles: EnArticle[] = [
         items: [
           'Wakes (velorios) where family and friends gather through the night.',
           'Prayer, music, and storytelling that celebrate the person’s life.',
-          'Santería rites honouring the orishas and guiding the spirit.',
+          'Santería rites honoring the orishas and guiding the spirit.',
           'Strong community presence, so no one grieves alone.',
         ],
       },
       {
         type: 'quote',
-        text: 'In Cuba, honouring the dead means celebrating that they lived — with faith, memory, and music.',
+        text: 'In Cuba, honoring the dead means celebrating that they lived — with faith, memory, and music.',
       },
       { type: 'h2', text: 'Celebrating a life' },
       {
         type: 'p',
-        text: 'Cuban tradition holds grief and joy together, insisting that mourning a person and celebrating their life are not opposites. Music, faith, and community turn the hardest days into a shared act of remembrance.',
+        text: 'Cuban tradition holds grief and joy together, insisting that mourning a person and celebrating their life aren’t opposites. Music, faith, and community turn the hardest days into a shared act of remembrance.',
       },
     ],
     faq: [
       {
-        q: 'How is death honoured in Cuba?',
-        a: 'Cuban traditions blend Catholicism and Santería, honouring the dead through wakes, prayer, music, storytelling, and community — mourning while celebrating the life that was lived.',
+        q: 'How is death honored in Cuba?',
+        a: 'Cuban traditions blend Catholicism and Santería, honoring the dead through wakes, prayer, music, storytelling, and community — mourning while celebrating the life that was lived.',
       },
       {
         q: 'What role does Santería play in Cuban death rituals?',
-        a: 'Santería, an Afro-Cuban religion, sees death as a passage watched over by orishas (saints and spirits). Its rites help honour and guide the departed spirit.',
+        a: 'Santería, an Afro-Cuban religion, sees death as a passage watched over by orishas (saints and spirits). Its rites help honor and guide the departed spirit.',
       },
       {
         q: 'Why is music part of Cuban mourning?',
@@ -5056,7 +5056,7 @@ export const enArticles: EnArticle[] = [
     title: 'Turkey: Where East and West Pray Together',
     metaTitle: 'Grief Rituals in Turkey: Traditions of Farewell | ColorMe',
     description:
-      'At the crossroads of East and West, Turkey honours death with Islamic tradition and Sufi wisdom. Explore Turkish mourning customs and the whirling dervishes’ view of death.',
+      'At the crossroads of East and West, Turkey honors death with Islamic tradition and Sufi wisdom. Explore Turkish mourning customs and the whirling dervishes’ view of death.',
     keywords: [
       'grief rituals turkey',
       'turkish death traditions',
@@ -5081,13 +5081,13 @@ export const enArticles: EnArticle[] = [
           'Swift burial, usually within a day, following Islamic custom.',
           'Ritual washing and shrouding of the body with care and dignity.',
           'Communal funeral prayer (Salat al-Janazah).',
-          'Neighbours and family gathering to feed and support the bereaved.',
+          'Neighbors and family gathering to feed and support the bereaved.',
         ],
       },
       { type: 'h2', text: 'The Sufi view: death as reunion' },
       {
         type: 'p',
-        text: 'The great Sufi poet Rumi called the day of his death his “wedding day” — the soul’s reunion with the divine. The whirling dervishes turn in a moving meditation that symbolises this letting go of the ego and union with something greater. In this view, death is not an end but a homecoming.',
+        text: 'The great Sufi poet Rumi called the day of his death his “wedding day” — the soul’s reunion with the divine. The whirling dervishes turn in a moving meditation that symbolizes this letting go of the ego and union with something greater. In this view, death isn’t an end but a homecoming.',
       },
       {
         type: 'quote',
@@ -5102,11 +5102,11 @@ export const enArticles: EnArticle[] = [
     faq: [
       {
         q: 'What are Turkish funeral traditions?',
-        a: 'Rooted in Islam, they include swift burial, ritual washing and shrouding of the body, communal funeral prayer, and neighbours gathering to support the bereaved.',
+        a: 'Rooted in Islam, they include swift burial, ritual washing and shrouding of the body, communal funeral prayer, and neighbors gathering to support the bereaved.',
       },
       {
         q: 'How do Sufis view death?',
-        a: 'Sufism sees death as the soul’s reunion with the divine. Rumi called his death day his “wedding day,” and the whirling dervishes symbolise this union and letting go.',
+        a: 'Sufism sees death as the soul’s reunion with the divine. Rumi called his death day his “wedding day,” and the whirling dervishes symbolize this union and letting go.',
       },
       {
         q: 'Can seeing death as reunion help with grief?',
@@ -5123,7 +5123,7 @@ export const enArticles: EnArticle[] = [
     title: 'Italy: Where Beauty Is a Form of Prayer',
     metaTitle: 'Grief Rituals in Italy: Beauty & Remembrance | ColorMe',
     description:
-      'In Italy, grief is woven with beauty, faith, and family. Explore Italian mourning traditions and how art, ritual, and community honour those who have died.',
+      'In Italy, grief is woven with beauty, faith, and family. Explore Italian mourning traditions and how art, ritual, and community honor those who have died.',
     keywords: [
       'grief rituals italy',
       'italian death traditions',
@@ -5139,7 +5139,7 @@ export const enArticles: EnArticle[] = [
     content: [
       {
         type: 'p',
-        text: 'In Italy, beauty and devotion are inseparable — and this is true even in grief. From candlelit churches to family gatherings around the table, Italians honour their dead with a tenderness that turns remembrance into a kind of prayer.',
+        text: 'In Italy, beauty and devotion are inseparable — and this is true even in grief. From candlelit churches to family gatherings around the table, Italians honor their dead with a tenderness that turns remembrance into a kind of prayer.',
       },
       { type: 'h2', text: 'Faith, family, and food' },
       {
@@ -5279,7 +5279,7 @@ export const enArticles: EnArticle[] = [
       {
         type: 'ul',
         items: [
-          'Water symbolises the washing away of emotional and spiritual burdens.',
+          'Water symbolizes the washing away of emotional and spiritual burdens.',
           'Prayer and intention turn the act into a conscious release.',
           'The ceremony offers a sense of renewal and a fresh start.',
           'Nature and ritual combine to soothe the nervous system.',
@@ -5287,7 +5287,7 @@ export const enArticles: EnArticle[] = [
       },
       {
         type: 'quote',
-        text: 'Some grief cannot be reasoned away. It can only be released — and water has always known how to carry things away.',
+        text: 'Some grief can’t be reasoned away. It can only be released — and water has always known how to carry things away.',
       },
       { type: 'h2', text: 'The wisdom of ritual release' },
       {

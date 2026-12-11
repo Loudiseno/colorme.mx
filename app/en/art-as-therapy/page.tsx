@@ -6,9 +6,9 @@ import { ArrowLeft, Check, Calendar } from 'lucide-react'
 import { siteConfig, generateServiceSchema, generateBreadcrumbSchema } from '@/lib/seo'
 
 export const metadata: Metadata = {
-  title: 'Art as Therapy | Emotional Support Through Creating',
+  title: 'Art as Therapy | Healing Through Creativity',
   description:
-    'Emotional support through art to explore and process emotions. Individual and group sessions, online.',
+    'Use art to explore and work through your emotions, with gentle, professional support. Individual and group sessions, online.',
   keywords: [
     'art as therapy',
     'art therapy online',
@@ -24,57 +24,57 @@ export const metadata: Metadata = {
     canonical: '/en/art-as-therapy',
   },
   openGraph: {
-    title: 'Art as Therapy | Exploration Through Art',
+    title: 'Art as Therapy | Healing Through Creativity',
     description:
-      'Explore and process emotions through art. Individual and group sessions.',
+      'Explore and work through your emotions using art. Individual and group sessions.',
     url: `${siteConfig.url}/en/art-as-therapy`,
   },
 }
 
 const benefits = [
   'Express emotions that are hard to put into words.',
-  'Process trauma and painful experiences in a non-invasive way.',
+  'Work through trauma and painful experiences gently, without being pushed.',
   'Explore your inner world in a safe space.',
-  'Deepen self-knowledge and introspection.',
-  'Build tools for self-care and emotional regulation.',
-  'Transform pain into healing and personal growth.',
-  'Reduced stress and anxiety (lowers cortisol levels).',
-  'Improved concentration and memory.',
+  'Get to know yourself better.',
+  'Build tools for self-care and managing your emotions.',
+  'Turn pain into healing and personal growth.',
+  'Lower stress and anxiety (it reduces cortisol levels).',
+  'Better focus and memory.',
   'A stronger mind-body connection.',
-  'Greater self-esteem and personal confidence.',
-  'Mental flexibility and openness to new perspectives.',
+  'More self-esteem and confidence.',
+  'A more flexible mind, open to new perspectives.',
 ]
 
 const helpsWith = [
   {
     icon: '/icono-colorme-corazon.webp',
     title: 'Grief',
-    description: 'Accepting the loss, giving new meaning to the absence and expressing the emotions that arise, in a safe space.'
+    description: 'Coming to terms with your loss, finding meaning in the absence and expressing whatever comes up, in a safe space.'
   },
   {
     icon: '/icono-colorme-estrella.webp',
-    title: 'Self-knowledge',
-    description: 'Exploring emotions, patterns and beliefs to understand what you feel and go deeper into your own experience.'
+    title: 'Self-discovery',
+    description: 'Exploring your emotions, patterns and beliefs to understand what you feel and see your own experience more clearly.'
   },
   {
     icon: '/icono-colorme-arcoiris.webp',
     title: 'Change and transitions',
-    description: 'Accompanying the processes that transform your life and exploring new perspectives on what you are going through.'
+    description: 'Support through the changes that reshape your life, and new ways of looking at what you are going through.'
   },
   {
     icon: '/icono-colorme-nube-de-lluvia.webp',
     title: 'Illness and diagnosis',
-    description: 'Accompanying the impact of a diagnosis, the course of the illness and the life that is rebuilt from that experience.'
+    description: 'Support through the shock of a diagnosis, the course of the illness, and rebuilding your life afterward.'
   },
   {
     icon: '/icono-colorme-rayo.webp',
     title: 'Anxiety and stress',
-    description: 'Expressing and releasing built-up tension to make room for calm and wellbeing.'
+    description: 'Expressing and releasing built-up tension to make room for calm and well-being.'
   },
   {
     icon: '/icono-colorme-esfera.webp',
     title: 'Self-esteem',
-    description: 'Recognizing your worth, strengthening your confidence and working from a kind view of who you are and your story.'
+    description: 'Recognizing your worth, building your confidence and learning to look at yourself and your story with kindness.'
   },
 ]
 
@@ -120,13 +120,13 @@ export default function ArtAsTherapyPage() {
               </p>
               <div className="space-y-4 text-lg text-black/70 leading-relaxed">
                 <p>
-                  Emotional support that uses the creative process to explore, express and transform what words cannot reach.
+                  A form of emotional support that uses the creative process to explore, express and transform what words can't reach.
                 </p>
                 <p>
-                  Through color, texture and movement, we create a safe space to release tension, process emotions and connect with your inner world.
+                  Through color, texture and movement, we create a safe space where you can release tension, work through your emotions and connect with your inner world.
                 </p>
                 <p>
-                  No artistic experience is required and there is no aesthetic goal; the value lies in the freedom to create and in what emerges from the process.
+                  You don't need any artistic experience, and the goal isn't to make something beautiful. What matters is the freedom to create and what comes up along the way.
                 </p>
               </div>
               <div className="mt-6">
@@ -136,7 +136,7 @@ export default function ArtAsTherapyPage() {
                   rel="noopener noreferrer"
                   className="bg-[#B2F7EF] text-black px-6 py-2.5 rounded-full text-sm font-medium hover:bg-[#B2F7EF]/80 transition-all inline-block"
                 >
-                  I want to know more
+                  Tell me more
                 </a>
               </div>
             </div>
@@ -158,7 +158,7 @@ export default function ArtAsTherapyPage() {
       <section className="py-8 md:py-10 bg-white">
         <div className="max-w-3xl mx-auto px-6 text-center">
           <blockquote className="text-lg md:text-xl text-black/70 italic leading-relaxed font-light">
-            «Explorar lo que sentimos, desde lo que creamos.»
+            “Exploring what we feel through what we create.”
           </blockquote>
         </div>
       </section>
@@ -168,7 +168,7 @@ export default function ArtAsTherapyPage() {
         <div className="max-w-6xl mx-auto px-6">
           <div className="text-center mb-10">
             <h2 className="text-3xl md:text-4xl text-black mb-4">
-              When can art as therapy help you?
+              How can art as therapy help you?
             </h2>
           </div>
           <div className="grid grid-cols-2 md:grid-cols-3 gap-8">
@@ -191,7 +191,7 @@ export default function ArtAsTherapyPage() {
             ))}
           </div>
           <p className="max-w-3xl mx-auto mt-8 text-sm text-black/50 leading-relaxed text-center">
-            This support is not a medical treatment or a clinical intervention, does not provide diagnoses and does not replace psychological or psychiatric care.
+            This is not medical treatment or a clinical intervention. It does not provide diagnoses and is not a substitute for psychological or psychiatric care.
           </p>
         </div>
       </section>
@@ -221,7 +221,7 @@ export default function ArtAsTherapyPage() {
           <div className="text-center mb-10">
             <div className="inline-block bg-[#B2F7EF] px-8 py-3 rounded-xl mb-6 relative">
               <div className="absolute inset-0 bg-[#B2F7EF] opacity-40 rounded-xl blur-sm"></div>
-              <h2 className="text-3xl md:text-4xl text-black relative z-10">Testimonios</h2>
+              <h2 className="text-3xl md:text-4xl text-black relative z-10">Testimonials</h2>
             </div>
           </div>
           <div className="grid grid-cols-3 gap-6">
@@ -229,7 +229,7 @@ export default function ArtAsTherapyPage() {
               <div className="rounded-2xl overflow-hidden mb-3">
                 <Image
                   src="/anagaby-final.jpeg"
-                  alt="Testimonio de Ana Gaby"
+                  alt="Testimonial from Ana Gaby"
                   width={400}
                   height={300}
                   className="w-full h-auto"
@@ -241,7 +241,7 @@ export default function ArtAsTherapyPage() {
               <div className="rounded-2xl overflow-hidden mb-3">
                 <Image
                   src="/celeste-final.jpeg"
-                  alt="Testimonio de Celeste"
+                  alt="Testimonial from Celeste"
                   width={400}
                   height={300}
                   className="w-full h-auto"
@@ -253,7 +253,7 @@ export default function ArtAsTherapyPage() {
               <div className="rounded-2xl overflow-hidden mb-3">
                 <Image
                   src="/mari-final.jpeg"
-                  alt="Testimonio de Mari"
+                  alt="Testimonial from Mari"
                   width={400}
                   height={300}
                   className="w-full h-auto"
@@ -269,25 +269,25 @@ export default function ArtAsTherapyPage() {
       <section className="py-8 md:py-10 bg-[#B2F7EF]/5">
         <div className="max-w-4xl mx-auto px-6">
           <h2 className="text-3xl md:text-4xl text-black mb-8">
-            What happens during a session?
+            How does it work?
           </h2>
           <div className="space-y-6">
             <div className="bg-white rounded-2xl p-6 border border-[#B2F7EF]">
-              <h3 className="text-xl text-black mb-2">1. Llamada inicial</h3>
+              <h3 className="text-xl text-black mb-2">1. Free introductory call</h3>
               <p className="text-black/70">
-                A free 30-minute online conversation to meet, listen to you, understand where you are, and explore whether art as therapy is the right support for you.
+                A free 30-minute online chat to get to know each other, hear what's going on for you, and see whether art as therapy is the right fit.
               </p>
             </div>
             <div className="bg-white rounded-2xl p-6 border border-[#B2F7EF]">
-              <h3 className="text-xl text-black mb-2">2. A personalized support plan</h3>
+              <h3 className="text-xl text-black mb-2">2. A plan tailored to you</h3>
               <p className="text-black/70">
-                We design a support plan based on where you are in life, your personal goals and specific needs.
+                Together we put together a plan based on where you are in life, your goals and your specific needs.
               </p>
             </div>
             <div className="bg-white rounded-2xl p-6 border border-[#B2F7EF]">
-              <h3 className="text-xl text-black mb-2">3. Ongoing sessions</h3>
+              <h3 className="text-xl text-black mb-2">3. Regular sessions</h3>
               <p className="text-black/70">
-                50-minute spaces created for you, where through art-based practices you can express, explore and work through your process at your own pace.
+                50-minute sessions designed just for you, where art-based practices help you express, explore and work through what you're going through, at your own pace.
               </p>
             </div>
           </div>
@@ -303,7 +303,7 @@ export default function ArtAsTherapyPage() {
           </h2>
           <p className="text-black/70 mb-8">
             Book your free first session and discover how art can
-            ayudarte en tu proceso.
+            help you along the way.
           </p>
           <a
             href={siteConfig.calendly}

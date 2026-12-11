@@ -97,7 +97,7 @@ export default function Header() {
         <button
           onClick={() => setIsOpen(!isOpen)}
           className="md:hidden text-black p-2 hover:text-black/70 transition-colors"
-          aria-label={isOpen ? 'Cerrar menú' : 'Abrir menú'}
+          aria-label={isEn ? (isOpen ? 'Close menu' : 'Open menu') : (isOpen ? 'Cerrar menú' : 'Abrir menú')}
         >
           {isOpen ? <X size={24} /> : <Menu size={24} />}
         </button>

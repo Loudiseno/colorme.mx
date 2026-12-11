@@ -7,35 +7,35 @@ import DiarioCarousel from '@/components/DiarioCarousel'
 
 export const metadata: Metadata = {
   title: 'Shop — Grief Journal & the book Indeleble',
-  description: 'Resources to support your process: the guided grief journal "The Art of Dwelling in Your Grief", the book Indeleble on Kindle and PDF, and packages with individual sessions.',
+  description: 'Resources to support you through grief: the guided grief journal "The Art of Living With Your Grief", the book Indeleble on Kindle and PDF, and packages with individual sessions.',
   alternates: { canonical: '/en/shop' },
 }
 
 const PACKAGE_PRICE = 900
 const PACKAGE_BOOK_JOURNAL_PAYHIP = 'https://payhip.com/b/br6z2'
 const whatsappPackage = `${siteConfig.whatsapp}?text=${encodeURIComponent(
-  'Hi Lou, I\'d like to book the package: "The Art of Dwelling in Your Grief" journal + 1 individual session ($900). Could you share the details?'
+  'Hi Lou, I\'d like to book the package: "The Art of Living With Your Grief" journal + 1 individual session ($900 MXN). Could you send me the details?'
 )}`
 
 const journalIncludes = [
-  'More than 50 step-by-step exercises, no drawing skills needed.',
-  'Guided reflections to write and explore what you feel.',
+  '50+ step-by-step exercises, no drawing skills needed.',
+  'Guided writing prompts to explore what you feel.',
   'A 30-day emotional check-in and small daily rituals.',
-  'Breathing and grounding practices for the hardest days.',
-  'Your own personal crisis kit and a calendar of difficult dates.',
+  'Breathing and grounding exercises for the hardest days.',
+  'Your own crisis kit and a calendar for difficult dates.',
 ]
 
 const journalGallery = [
-  { src: '/diario-antes-de-comenzar.webp', alt: 'The Art of Dwelling in Your Grief — before you begin' },
-  { src: '/diario-frase.webp', alt: 'The Art of Dwelling in Your Grief — quote' },
-  { src: '/diario-lo-que-encontraras.webp', alt: 'The Art of Dwelling in Your Grief — what you will find' },
-  { src: '/el-arte-de-habitar-tablet.webp', alt: 'The Art of Dwelling in Your Grief on a tablet' },
+  { src: '/diario-antes-de-comenzar.webp', alt: 'The Art of Living With Your Grief — before you begin' },
+  { src: '/diario-frase.webp', alt: 'The Art of Living With Your Grief — quote page' },
+  { src: '/diario-lo-que-encontraras.webp', alt: 'The Art of Living With Your Grief — what you will find' },
+  { src: '/el-arte-de-habitar-tablet.webp', alt: 'The Art of Living With Your Grief on a tablet' },
 ]
 
 export default function EnShopPage() {
   return (
     <>
-      <PageHero title="Shop" subtitle="Resources created from grief counseling and art as therapy to support your process — at your own pace, wherever you are." />
+      <PageHero title="Shop" subtitle="Resources rooted in grief counseling and art as therapy to support you at your own pace, wherever you are." />
 
       {/* Journal */}
       <section className="py-6 md:py-8 bg-[#B2F7EF]/5" id="journal">
@@ -44,7 +44,7 @@ export default function EnShopPage() {
             {/* Images (white) */}
             <div className="bg-white p-6 md:p-8 flex flex-col justify-center gap-6">
               <div className="max-w-[300px] w-full mx-auto rounded-2xl overflow-hidden shadow-lg">
-                <Image src="/el-arte-de-habitar-tu-duelo-portada.webp" alt="The Art of Dwelling in Your Grief — guided journal" width={900} height={1165} className="w-full h-auto" />
+                <Image src="/el-arte-de-habitar-tu-duelo-portada.webp" alt="The Art of Living With Your Grief — guided journal" width={900} height={1165} className="w-full h-auto" />
               </div>
               <DiarioCarousel images={journalGallery} />
             </div>
@@ -52,22 +52,22 @@ export default function EnShopPage() {
             {/* Text (cyan) */}
             <div className="bg-[#B2F7EF]/20 p-8 md:p-12 flex items-center">
               <div>
-                <h2 className="text-3xl md:text-4xl text-black mb-1"><strong>The Art of Dwelling in Your Grief</strong></h2>
-                <p className="text-sm text-black/60 mb-5">A guided journal for grief and transformation · in Spanish</p>
+                <h2 className="text-3xl md:text-4xl text-black mb-1"><strong>The Art of Living With Your Grief</strong></h2>
+                <p className="text-sm text-black/60 mb-5">A guided journal for grief and transformation · Spanish edition</p>
 
                 <div className="space-y-3 text-sm text-black/80 leading-snug">
-                  <p className="font-semibold text-black">Grief isn&apos;t overcome. It&apos;s inhabited.</p>
+                  <p className="font-semibold text-black">You don&apos;t get over grief. You learn to live with it.</p>
                   <p>
-                    They told you to be strong. That time heals everything. That you should be
-                    better by now. But no one gave you a space to live what you carry inside.
-                    This journal wants to be that place.
+                    They told you to be strong. That time heals all wounds. That you should be
+                    feeling better by now. But no one gave you a place to feel what you&apos;re
+                    carrying. This journal is meant to be that place.
                   </p>
                   <p>
-                    Created by Lou Pérez, a certified grief counselor whose training integrates
+                    Created by Lou Pérez, a certified grief counselor whose training draws on
                     art-based techniques and other approaches learned in Mexico, Bali, Thailand,
-                    Malaysia, India and United Kingdom, this journal guides you through four moments: recognizing
-                    what you lost, making room for your emotions, reorganizing your life, and
-                    integrating what you&apos;ve lived as part of your story.
+                    Malaysia, India and the United Kingdom, this journal guides you through four stages: acknowledging
+                    what you lost, making room for your emotions, rebuilding your daily life, and
+                    weaving what you&apos;ve been through into your story.
                   </p>
                   <p className="font-semibold text-black">Inside you&apos;ll find:</p>
                   <ul className="space-y-1.5">
@@ -79,12 +79,12 @@ export default function EnShopPage() {
                     ))}
                   </ul>
                   <p>
-                    Created to support many kinds of loss: a loved one, a relationship, your
+                    It&apos;s designed for all kinds of loss: a loved one, a relationship, your
                     health, a pet, a country, the life you imagined...
                   </p>
                   <p>
-                    There&apos;s no single right way to move through grief. Each process is unique.
-                    But you don&apos;t have to do it alone.
+                    There&apos;s no right way to grieve. Everyone&apos;s path is different.
+                    But you don&apos;t have to walk it alone.
                   </p>
                 </div>
 
@@ -93,8 +93,8 @@ export default function EnShopPage() {
                 </a>
 
                 <p className="text-xs text-black/40 mt-6 leading-snug">
-                  ⚠️ This is a supportive resource and does not replace professional medical care.
-                  <br />© Lou Pérez · ColorMe. Personal use. No redistribution or resale.
+                  ⚠️ This journal is a support tool and is not a substitute for professional medical care.
+                  <br />© Lou Pérez · ColorMe. For personal use only. Do not share or resell.
                 </p>
               </div>
             </div>
@@ -105,40 +105,40 @@ export default function EnShopPage() {
       {/* Packages */}
       <section className="py-8 md:py-10 bg-white" id="packages">
         <div className="max-w-5xl mx-auto px-6">
-          <h2 className="text-3xl md:text-4xl text-black mb-10 text-center">Packages</h2>
+          <h2 className="text-3xl md:text-4xl text-black mb-10 text-center">Bundles</h2>
           <div className="grid md:grid-cols-2 gap-8 items-stretch">
 
             {/* Package 1 */}
             <div className="rounded-3xl border-2 border-[#B2F7EF] bg-[#B2F7EF]/10 p-8 md:p-10 flex flex-col text-center">
               <div className="inline-flex self-center items-center gap-2 bg-[#B2F7EF] text-black px-4 py-1.5 rounded-full text-xs font-medium tracking-wide mb-6">
-                <Sparkles size={14} /> PACKAGE 1
+                <Sparkles size={14} /> BUNDLE 1
               </div>
               <div className="rounded-2xl overflow-hidden mb-6 shadow-md">
                 <Image src="/bundle-indeleble-diario.webp" alt="Bundle: Indeleble + the grief journal" width={1000} height={563} className="w-full h-auto" />
               </div>
-              <h3 className="text-2xl md:text-3xl text-black mb-2 leading-snug">Indeleble + The Art of Dwelling in Your Grief</h3>
-              <p className="text-base text-black font-bold mb-4">Survive and inhabit.</p>
+              <h3 className="text-2xl md:text-3xl text-black mb-2 leading-snug">Indeleble + The Art of Living With Your Grief</h3>
+              <p className="text-base text-black font-bold mb-4">Surviving and living with loss.</p>
               <p className="text-black/70 leading-snug mb-8 flex-1">
-                A true story of a cancer diagnosis illustrated in watercolor, plus a journal of
-                exercises and tools to support any kind of grief.
+                A true story of facing cancer, illustrated in watercolor, plus a journal full of
+                exercises and tools for any kind of grief.
               </p>
               <a href={PACKAGE_BOOK_JOURNAL_PAYHIP} target="_blank" rel="noopener noreferrer" className="bg-[#B2F7EF] text-black px-8 py-3 rounded-full text-base font-medium hover:bg-[#B2F7EF]/80 transition-all inline-block shadow-md self-center">
-                I want the package
+                Get the bundle
               </a>
             </div>
 
             {/* Package 2 */}
             <div className="rounded-3xl border-2 border-[#B2F7EF] bg-[#B2F7EF]/10 p-8 md:p-10 flex flex-col text-center">
               <div className="inline-flex self-center items-center gap-2 bg-[#B2F7EF] text-black px-4 py-1.5 rounded-full text-xs font-medium tracking-wide mb-6">
-                <Sparkles size={14} /> PACKAGE 2
+                <Sparkles size={14} /> BUNDLE 2
               </div>
               <div className="max-w-[150px] mx-auto rounded-2xl overflow-hidden mb-6 shadow-md">
-                <Image src="/el-arte-de-habitar-mockup.webp" alt="The Art of Dwelling in Your Grief" width={900} height={1273} className="w-full h-auto" />
+                <Image src="/el-arte-de-habitar-mockup.webp" alt="The Art of Living With Your Grief" width={900} height={1273} className="w-full h-auto" />
               </div>
-              <h3 className="text-2xl md:text-3xl text-black mb-2 leading-snug">The Art of Dwelling in Your Grief + 1 individual session</h3>
+              <h3 className="text-2xl md:text-3xl text-black mb-2 leading-snug">The Art of Living With Your Grief + 1 individual session</h3>
               <p className="text-base text-black font-bold mb-4">${PACKAGE_PRICE} MXN</p>
               <p className="text-black/70 leading-snug mb-8 flex-1">
-                The journal accompanies you every day, plus one individual online session:
+                The journal to support you day to day, plus one online session:
                 50 minutes of one-on-one grief support.
               </p>
               <a href={whatsappPackage} target="_blank" rel="noopener noreferrer" className="bg-[#B2F7EF] text-black px-8 py-3 rounded-full text-base font-medium hover:bg-[#B2F7EF]/80 transition-all inline-block shadow-md self-center">
@@ -163,13 +163,13 @@ export default function EnShopPage() {
               <div>
                 <h2 className="text-4xl md:text-5xl text-black mb-2"><strong>Indeleble</strong></h2>
                 <p className="text-base text-black font-bold mb-6 leading-snug">
-                  A true story of resilience through cancer, with watercolor illustrations
+                  A true story of resilience through cancer, illustrated in watercolor
                 </p>
                 <div className="space-y-4 leading-snug mb-6 text-black/70">
                   <p>
                     You think you&apos;re invincible, until a diagnosis changes everything. An honest
-                    memoir about life, personal transformation and the beauty that endures in the
-                    chaos after a diagnosis.
+                    memoir about life, personal transformation and the beauty that survives the
+                    chaos that follows.
                   </p>
                   <p className="text-black font-semibold">
                     Available on Kindle and as a downloadable PDF, in English and Spanish.
@@ -197,8 +197,8 @@ export default function EnShopPage() {
         <div className="max-w-3xl mx-auto px-6 text-center">
           <h2 className="text-3xl md:text-4xl text-black mb-4">Not sure where to start?</h2>
           <p className="text-black/70 mb-8 leading-relaxed">
-            Book a free first session and together we&apos;ll find the resource or support that fits
-            your moment.
+            Book a free first session and together we&apos;ll find the resource or kind of support that&apos;s
+            right for you right now.
           </p>
           <a href={siteConfig.calendly} target="_blank" rel="noopener noreferrer" className="bg-[#B2F7EF] text-black px-8 py-3 rounded-full text-base font-medium hover:bg-[#B2F7EF]/80 transition-all inline-block">
             Book your free first session

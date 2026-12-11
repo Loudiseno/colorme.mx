@@ -12,9 +12,9 @@ export default function ImageCopyright({ en = false }: { en?: boolean }) {
           <span className="text-black/50">D.R. &copy; {year} Lourdes P&eacute;rez.</span>{' '}
           {en ? (
             <>
-              All images on this site are protected by copyright. Their reproduction, whether total
-              or partial, any editing, and any personal or commercial use &mdash; in digital,
-              printed, or any other medium &mdash; is prohibited without written permission.{' '}
+              All images on this site are protected by copyright. They may not be reproduced in whole
+              or in part, edited, or used for personal or commercial purposes in print, digital
+              or any other media without written permission.{' '}
               <a
                 href={`mailto:${siteConfig.email}`}
                 className="underline underline-offset-2 hover:text-black/70 transition-colors"

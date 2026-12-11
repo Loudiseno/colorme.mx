@@ -14,14 +14,14 @@ import { exposicionesEn } from '@/lib/exposiciones'
 export const metadata: Metadata = {
   title: 'Artwork | Photography, Painting & Mixed Media',
   description:
-    "Lou's artistic work: photography, intervened photography, painting, and mixed media. Artist statement, galleries, exhibitions, and awards.",
+    "Lou's art: photography, altered photography, painting and mixed media. Artist statement, galleries, exhibitions and awards.",
   alternates: { canonical: '/en/obra' },
   openGraph: {
     type: 'website',
     locale: 'en_US',
     title: 'Artwork | ColorMe',
     description:
-      "Photography, intervened photography, painting, and mixed media — Lou's artistic work.",
+      "Photography, altered photography, painting and mixed media by Lou.",
     url: '/en/obra',
   },
   robots: { index: true, follow: true },
@@ -62,9 +62,9 @@ const groupExhibitions = [
   { title: 'Homenaje a José Luis Ruissó', place: 'Restaurante Paris 16, Mexico City', date: '2017' },
   {
     title: 'Déjame ayudARTE',
-    place: 'Works for a cause, COPARMEX foundation, Mexico City',
+    place: 'Charity art sale, COPARMEX Foundation, Mexico City',
     date: '2017',
-    note: 'Rebuilding homes in Mexico after the earthquake',
+    note: 'Raising funds to rebuild homes after the earthquake in Mexico',
   },
   { title: 'Se la echó al plato', place: 'FloraLounge, Mexico City', date: '2018' },
   {
@@ -79,9 +79,9 @@ const groupExhibitions = [
       imageAlt:
         'The Girl Who Stopped Believing in Fairy Tales: mixed-media self-portrait on the pages of a fairy tale book, with a butterfly over the eyes',
       statement: [
-        'The Girl Who Stopped Believing in Fairy Tales · 40 × 50 cm · Mixed media: watercolour, metallic acrylics and gold leaf details on a book.',
-        'Self-portrait created on the pages of an old fairy tale book which, like fairy tales, I once believed would have a happy ending.',
-        'The butterfly over my eyes represents transformation: how loss can darken everything around us and change the way we see ourselves and the world, while at the same time giving us wings to fly somewhere new and discover a different way of experiencing life.',
+        'The Girl Who Stopped Believing in Fairy Tales · 40 × 50 cm · Mixed media: watercolor, metallic acrylics and gold leaf on a book.',
+        'A self-portrait painted on the pages of an old fairy tale book. Like the stories inside it, I once believed my life would have a happy ending.',
+        'The butterfly over my eyes represents transformation: how loss can cast a shadow over everything and change the way we see ourselves and the world, while also giving us wings to fly somewhere new and discover a different way of living.',
       ],
     },
   },
@@ -90,7 +90,7 @@ const groupExhibitions = [
 const awards = [
   {
     title: 'Captura el espíritu de la celebración',
-    place: 'First place, landscape & architecture photography · Olympus and Palacio de Hierro, Mexico City',
+    place: 'First place, landscape & architecture photography · Olympus and El Palacio de Hierro, Mexico City',
     date: '2010',
   },
 ]
@@ -108,19 +108,19 @@ export default function ObraEnPage() {
             </div>
             <div className="space-y-4 text-black/75 leading-relaxed">
               <p>
-                Perceiving the world is where my work begins: pausing on what moves me, changes
-                me, and stays with me. Through art I explore and reframe those experiences in order
-                to share how I see.
+                My work begins with noticing the world: pausing on what moves me, changes
+                me and stays with me. Through art, I explore those experiences, reinterpret them
+                and share the way I see things.
               </p>
               <p>
-                I am drawn to nature, places, people, cultures, and the beauty of the everyday:
-                those instants that often go unnoticed, or that we take for granted without
-                registering everything they hold.
+                I'm drawn to nature, places, people, cultures and the beauty of everyday life:
+                fleeting moments that often go unnoticed, or that we take for granted without
+                realizing everything they hold.
               </p>
               <p>
-                I work mainly with photography, painting, and mixed media. I use watercolour, oil,
-                and acrylic, along with everyday materials and objects I find on my travels. Colour,
-                texture, and emotion are the language of each piece.
+                I work mainly with photography, painting and mixed media, using watercolor, oil
+                and acrylic along with everyday materials and objects I find on my travels. Color,
+                texture and emotion are the language of every piece.
               </p>
             </div>
           </div>
@@ -149,13 +149,13 @@ export default function ObraEnPage() {
           </div>
           <div className="max-w-3xl space-y-4 text-black/75 leading-relaxed mb-6">
             <p>
-              Photography is my way of stopping time. I am inspired by the everyday, travel,
-              people, architecture, landscapes, and those real, unstaged moments. I seek to hold
-              onto instants that exist only once and, when seen again, awaken new emotions and
-              memories.
+              Photography is my way of stopping time. I'm inspired by everyday life, travel,
+              people, architecture, landscapes and real, unstaged moments. I try to hold on
+              to moments that happen only once and that, when you look at them again, stir up new
+              emotions and memories.
             </p>
             <p>
-              I have shot social, architectural, culinary, and product photography for a range of
+              I've done event, architecture, food and product photography for a range of
               clients, including:
             </p>
           </div>
@@ -199,12 +199,12 @@ export default function ObraEnPage() {
             <span className="w-10 h-10 rounded-xl bg-[#B2F7EF] flex items-center justify-center text-black">
               <ImageIcon size={20} strokeWidth={1.5} />
             </span>
-            <h2 className="text-3xl md:text-4xl text-black">Intervened Photography</h2>
+            <h2 className="text-3xl md:text-4xl text-black">Altered Photography</h2>
           </div>
           <p className="max-w-3xl text-black/75 leading-relaxed mb-6">
-            A photograph can be reproduced endlessly, but once I intervene it, it stops being a
-            repeatable image and becomes a one-of-a-kind piece. I like to play with colour and
-            adapt the moment to my own experience and way of perceiving it.
+            A photograph can be printed over and over, but once I work on it by hand, it's no longer a
+            reproducible image; it becomes a one-of-a-kind piece. I like to play with color and
+            reshape the moment to reflect my own experience and the way I perceived it.
           </p>
           <ObraPreview images={localizePieces(intervenida, true)} href="/en/obra/galeria/intervenida" moreLabel="See more" />
         </div>
@@ -221,16 +221,16 @@ export default function ObraEnPage() {
           </div>
           <div className="max-w-3xl space-y-4 text-black/75 leading-relaxed mb-6">
             <p>
-              Through painting I explore, feel, and express my way of seeing the world. I work with
-              watercolour, oil, and acrylic, experimenting with colour, shape, texture, and the
-              possibilities each material offers. I enjoy the freedom of the creative process,
-              working with layers, materials, and contrasts, and letting each piece find its own
+              Painting lets me explore, feel and express the way I see the world. I work with
+              watercolor, oil and acrylic, experimenting with color, shape, texture and
+              everything each material has to offer. I love the freedom of the creative process:
+              building up layers, mixing materials, playing with contrast, and letting each piece find its own
               way.
             </p>
             <p>
-              I also incorporate everyday elements and objects found during my travels, especially
-              local newspapers, which hold the memory of a place and a specific moment. Once woven
-              into the work, they take on new meaning and become part of a new story.
+              I also bring in everyday items and objects I find on my travels, especially
+              local newspapers, which capture the memory of a specific place and time. Once they're woven
+              into a piece, they take on new meaning and become part of a new story.
             </p>
           </div>
           <ObraPreview images={localizePieces(pintura, true)} href="/en/obra/galeria/pintura" moreLabel="See more" />
@@ -241,12 +241,11 @@ export default function ObraEnPage() {
       <section className="py-8 md:py-10 bg-canvas">
         <div className="max-w-6xl mx-auto px-6">
           <div className="max-w-2xl mb-14 md:mb-20">
-            <p className="text-xs text-[#0D9488] uppercase tracking-[0.2em] mb-4">Trajectory</p>
+            <p className="text-xs text-[#0D9488] uppercase tracking-[0.2em] mb-4">Track record</p>
             <h2 className="text-4xl md:text-6xl text-black mb-6 leading-[1.05]">Exhibitions</h2>
             <p className="text-black/60 leading-relaxed">
-              I have taken part in solo and group exhibitions that shape my ongoing search for
-              connection and reflection, mainly through photography, painting, and their
-              interventions.
+              I've taken part in solo and group exhibitions that reflect my ongoing search for
+              connection and reflection, mainly through photography, painting and mixed media.
             </p>
           </div>
 
@@ -260,7 +259,7 @@ export default function ObraEnPage() {
           {/* Group */}
           <div>
             <h3 className="text-2xl md:text-3xl text-black mb-2">Group</h3>
-            <p className="text-black/40 text-sm mb-6">Collective shows</p>
+            <p className="text-black/40 text-sm mb-6">Group exhibitions</p>
             <ExhibitionList items={groupExhibitions} closeLabel="Close" />
           </div>
         </div>

@@ -5,7 +5,57 @@ import { Send, CheckCircle, AlertCircle } from 'lucide-react'
 
 type FormStatus = 'idle' | 'submitting' | 'success' | 'error'
 
-export default function ContactForm() {
+const copy = {
+  es: {
+    sent: '¡Mensaje enviado!',
+    reply: 'Te responderé lo antes posible.',
+    another: 'Enviar otro mensaje',
+    error: 'Hubo un error. Por favor intenta de nuevo.',
+    firstName: 'Nombre *',
+    lastName: 'Apellidos',
+    email: 'Correo electrónico *',
+    supportQ: '¿Qué tipo de acompañamiento buscas? *',
+    support: { 'Arte como terapia': 'Arte como terapia', 'Tanatología': 'Tanatología', 'Ambas': 'Ambas' } as Record<string, string>,
+    sessionQ: '¿Qué tipo de sesión te gustaría? *',
+    select: 'Selecciona una opción',
+    individual: 'Individual',
+    group: 'Grupal',
+    workshop: 'Taller',
+    modeQ: '¿Cómo preferirías realizar tu sesión?',
+    inPerson: 'Presencial*',
+    inPersonNote: '*Las sesiones presenciales se agendan según disponibilidad y localización.',
+    availability: '¿Qué días y horarios tienes disponibles?',
+    message: 'Mensaje (opcional)',
+    sending: 'Enviando...',
+    send: 'Enviar mensaje',
+  },
+  en: {
+    sent: 'Message sent!',
+    reply: 'I’ll get back to you as soon as I can.',
+    another: 'Send another message',
+    error: 'Something went wrong. Please try again.',
+    firstName: 'First name *',
+    lastName: 'Last name',
+    email: 'Email *',
+    supportQ: 'What kind of support are you looking for? *',
+    support: { 'Arte como terapia': 'Art as therapy', 'Tanatología': 'Grief counseling', 'Ambas': 'Both' } as Record<string, string>,
+    sessionQ: 'What type of session would you like? *',
+    select: 'Choose an option',
+    individual: 'Individual',
+    group: 'Group',
+    workshop: 'Workshop',
+    modeQ: 'How would you prefer to meet?',
+    inPerson: 'In person*',
+    inPersonNote: '*In-person sessions depend on availability and location.',
+    availability: 'Which days and times work for you?',
+    message: 'Message (optional)',
+    sending: 'Sending...',
+    send: 'Send message',
+  },
+}
+
+export default function ContactForm({ lang = 'es' }: { lang?: 'es' | 'en' }) {
+  const t = copy[lang]
   const [status, setStatus] = useState<FormStatus>('idle')
   const [formData, setFormData] = useState({
     nombre: '',
@@ -55,13 +105,13 @@ export default function ContactForm() {
         <div className="w-16 h-16 rounded-full bg-teal-glow/30 flex items-center justify-center mx-auto mb-4">
           <CheckCircle className="text-teal" size={32} />
         </div>
-        <h3 className="font-display text-2xl text-ink mb-2">¡Mensaje enviado!</h3>
-        <p className="text-charcoal/70">Te responderé lo antes posible.</p>
+        <h3 className="font-display text-2xl text-ink mb-2">{t.sent}</h3>
+        <p className="text-charcoal/70">{t.reply}</p>
         <button
           onClick={() => setStatus('idle')}
           className="mt-6 text-teal hover:text-teal-dark transition-colors font-medium"
         >
-          Enviar otro mensaje
+          {t.another}
         </button>
       </div>
     )
@@ -72,7 +122,7 @@ export default function ContactForm() {
       {status === 'error' && (
         <div className="flex items-center gap-3 p-4 bg-coral/10 border border-coral/20 rounded-xl text-coral">
           <AlertCircle size={20} />
-          <span>Hubo un error. Por favor intenta de nuevo.</span>
+          <span>{t.error}</span>
         </div>
       )}
 
@@ -93,7 +143,7 @@ export default function ContactForm() {
                        peer-focus:-top-2 peer-focus:left-3 peer-focus:text-xs peer-focus:text-teal peer-focus:bg-canvas peer-focus:px-1
                        peer-[:not(:placeholder-shown)]:-top-2 peer-[:not(:placeholder-shown)]:left-3 peer-[:not(:placeholder-shown)]:text-xs peer-[:not(:placeholder-shown)]:bg-canvas peer-[:not(:placeholder-shown)]:px-1"
           >
-            Nombre *
+            {t.firstName}
           </label>
         </div>
         <div className="relative">
@@ -111,7 +161,7 @@ export default function ContactForm() {
                        peer-focus:-top-2 peer-focus:left-3 peer-focus:text-xs peer-focus:text-teal peer-focus:bg-canvas peer-focus:px-1
                        peer-[:not(:placeholder-shown)]:-top-2 peer-[:not(:placeholder-shown)]:left-3 peer-[:not(:placeholder-shown)]:text-xs peer-[:not(:placeholder-shown)]:bg-canvas peer-[:not(:placeholder-shown)]:px-1"
           >
-            Apellidos
+            {t.lastName}
           </label>
         </div>
       </div>
@@ -132,13 +182,13 @@ export default function ContactForm() {
                      peer-focus:-top-2 peer-focus:left-3 peer-focus:text-xs peer-focus:text-teal peer-focus:bg-canvas peer-focus:px-1
                      peer-[:not(:placeholder-shown)]:-top-2 peer-[:not(:placeholder-shown)]:left-3 peer-[:not(:placeholder-shown)]:text-xs peer-[:not(:placeholder-shown)]:bg-canvas peer-[:not(:placeholder-shown)]:px-1"
         >
-          Correo electrónico *
+          {t.email}
         </label>
       </div>
 
       <div>
         <label className="block text-sm font-bold text-charcoal mb-3">
-          ¿Qué tipo de acompañamiento buscas? *
+          {t.supportQ}
         </label>
         <div className="flex flex-wrap gap-3">
           {['Arte como terapia', 'Tanatología', 'Ambas'].map((option) => (
@@ -159,7 +209,7 @@ export default function ContactForm() {
                 className="sr-only"
                 required
               />
-              <span className="text-sm font-medium">{option}</span>
+              <span className="text-sm font-medium">{t.support[option]}</span>
             </label>
           ))}
         </div>
@@ -167,7 +217,7 @@ export default function ContactForm() {
 
       <div>
         <label htmlFor="tipoSesion" className="block text-sm font-bold text-charcoal mb-3">
-          ¿Qué tipo de sesión te gustaría? *
+          {t.sessionQ}
         </label>
         <select
           id="tipoSesion"
@@ -176,16 +226,16 @@ export default function ContactForm() {
           onChange={(e) => setFormData({ ...formData, tipoSesion: e.target.value })}
           className="form-input-full appearance-none cursor-pointer"
         >
-          <option value="">Selecciona una opción</option>
-          <option value="individual">Individual</option>
-          <option value="grupal">Grupal</option>
-          <option value="taller">Taller</option>
+          <option value="">{t.select}</option>
+          <option value="individual">{t.individual}</option>
+          <option value="grupal">{t.group}</option>
+          <option value="taller">{t.workshop}</option>
         </select>
       </div>
 
       <div>
         <label className="block text-sm font-bold text-charcoal mb-3">
-          ¿Cómo preferirías realizar tu sesión?
+          {t.modeQ}
         </label>
         <div className="flex flex-wrap gap-3">
           {['Online', 'Presencial*'].map((option) => (
@@ -205,12 +255,12 @@ export default function ContactForm() {
                 onChange={(e) => setFormData({ ...formData, modalidad: e.target.value })}
                 className="sr-only"
               />
-              <span className="text-sm font-medium">{option}</span>
+              <span className="text-sm font-medium">{option === 'Presencial*' ? t.inPerson : option}</span>
             </label>
           ))}
         </div>
         <p className="text-xs text-slate mt-2">
-          *Las sesiones presenciales se agendan según disponibilidad y localización.
+          {t.inPersonNote}
         </p>
       </div>
 
@@ -229,7 +279,7 @@ export default function ContactForm() {
                      peer-focus:-top-2 peer-focus:left-3 peer-focus:text-xs peer-focus:text-teal peer-focus:bg-canvas peer-focus:px-1
                      peer-[:not(:placeholder-shown)]:-top-2 peer-[:not(:placeholder-shown)]:left-3 peer-[:not(:placeholder-shown)]:text-xs peer-[:not(:placeholder-shown)]:bg-canvas peer-[:not(:placeholder-shown)]:px-1"
         >
-          ¿Qué días y horarios tienes disponibles?
+          {t.availability}
         </label>
       </div>
 
@@ -248,7 +298,7 @@ export default function ContactForm() {
                      peer-focus:-top-2 peer-focus:left-3 peer-focus:text-xs peer-focus:text-teal peer-focus:bg-canvas peer-focus:px-1
                      peer-[:not(:placeholder-shown)]:-top-2 peer-[:not(:placeholder-shown)]:left-3 peer-[:not(:placeholder-shown)]:text-xs peer-[:not(:placeholder-shown)]:bg-canvas peer-[:not(:placeholder-shown)]:px-1"
         >
-          Mensaje (opcional)
+          {t.message}
         </label>
       </div>
 
@@ -257,7 +307,7 @@ export default function ContactForm() {
         disabled={status === 'submitting'}
         className="btn-primary inline-block w-full md:w-auto disabled:opacity-50 disabled:cursor-not-allowed text-center"
       >
-        {status === 'submitting' ? 'Enviando...' : 'Enviar mensaje'}
+        {status === 'submitting' ? t.sending : t.send}
       </button>
     </form>
   )

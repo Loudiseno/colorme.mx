@@ -6,11 +6,11 @@ export default function ObraCTA({ en = false }: { en?: boolean }) {
     <section className="py-8 md:py-10 bg-white">
       <div className="max-w-3xl mx-auto px-6 text-center">
         <h2 className="text-2xl md:text-3xl text-black mb-3">
-          {en ? 'Collaborations or acquiring a piece?' : '¿Colaboraciones o adquirir obra?'}
+          {en ? 'Interested in a collaboration or a piece?' : '¿Colaboraciones o adquirir obra?'}
         </h2>
         <p className="text-black/70 mb-6">
           {en
-            ? 'For exhibitions, commissions, press, or to acquire a piece, write to me.'
+            ? 'For exhibitions, commissions, press inquiries or purchasing a piece, get in touch.'
             : 'Para exposiciones, comisiones, prensa o adquirir una pieza, escríbeme.'}
         </p>
         <div className="flex flex-wrap justify-center gap-3">

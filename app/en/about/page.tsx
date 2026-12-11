@@ -23,7 +23,7 @@ export default function EnAboutPage() {
                 <strong>Grief counselor and art-as-therapy facilitator, designer, artist and cancer survivor.</strong>
               </p>
               <p className="text-lg text-black/70 leading-relaxed">
-                Creativity has always been my way of connecting with the world. My own losses led me to accompany others through change and transformation — through listening, through art, or a blend of both. My training integrates techniques from Mexico, Bali, Thailand, Malaysia, India and United Kingdom.
+                Creativity has always been my way of connecting with the world. My own losses led me to support others through change and transformation, whether by listening, through art, or a mix of both. My training draws on techniques from Mexico, Bali, Thailand, Malaysia, India and the United Kingdom.
               </p>
             </div>
             <div className="order-1 md:order-2">
@@ -46,13 +46,13 @@ export default function EnAboutPage() {
           <h2 className="text-3xl text-black mb-6 uppercase tracking-wide">My story</h2>
           <div className="prose prose-lg max-w-none text-black/70">
             <p>
-              Some years ago my life changed when I received a cancer diagnosis. I found myself facing a deep uncertainty.
+              A few years ago, a cancer diagnosis turned my life upside down. Suddenly I was facing a deep, frightening uncertainty.
             </p>
             <p>
-              During treatment I discovered that art — always part of my life as a designer and artist — became a refuge and a language for what I could not put into words, a way to move through my emotions and reconnect with myself.
+              During treatment, art, which had always been part of my life as a designer and artist, became a refuge. It gave me a language for what I couldn't put into words, a way to work through my emotions and find my way back to myself.
             </p>
             <p>
-              As I began to recover, I knew I wanted to devote myself to accompanying others through their processes, through listening and through art. I am the author of Indeleble (available on Amazon in English and Spanish), a book that tells the story of my cancer journey and the personal transformation that came from it.
+              As I recovered, I knew I wanted to dedicate myself to walking alongside others through their own journeys, by listening and through art. I'm also the author of <em>Indeleble</em> (available on Amazon in English and Spanish), a book about my experience with cancer and how it transformed me.
             </p>
           </div>
         </section>
@@ -63,39 +63,39 @@ export default function EnAboutPage() {
           <div className="prose prose-lg max-w-none text-black/70">
             <h3 className="text-black">Grief counseling</h3>
             <p>
-              I certified as a grief counselor at Universidad Iberoamericana. This allows me to accompany people through loss, grief and the confrontation with death from a professional, deeply human approach.
+              I trained as a grief counselor (thanatology) at Universidad Iberoamericana in Mexico City. This allows me to support people through loss, grief and coming face to face with death, with an approach that is both professional and deeply human.
             </p>
 
             <h3 className="text-black">Art as therapy</h3>
             <p>
-              I have trained through a range of international courses and approaches: a course as an art-as-therapy facilitator, a specialization in Expressive Arts for Working with Children, and studies in Bali where I deepened practices such as Steiner's Mythical Creatures, wet-on-wet, the expressive line and the abstract family portrait, in a setting that honors ancestral traditions of wellbeing.
+              My training in this field spans several countries and approaches: an art-as-therapy facilitator course, a specialization in Expressive Arts for working with children, and studies in Bali, where I went deeper into practices such as Steiner's Mythical Creatures, wet-on-wet painting, expressive line work and the abstract family portrait, in a setting rooted in ancestral traditions of well-being.
             </p>
 
             <h3 className="text-black">Reiki</h3>
             <p>
-              I certified in Rishikesh, India — the world capital of yoga and meditation. This energy-healing practice lets me offer more integrated support.
+              I was certified in Rishikesh, India, the world capital of yoga and meditation. This energy-healing practice allows me to offer more holistic support.
             </p>
 
             <h3 className="text-black">Graphic design, painting and photography</h3>
             <p>
-              I hold a degree in Graphic Design from Universidad Iberoamericana and later completed a diploma in Photographic Painting at CAC (School of Contemporary Art). I have shown work in solo and group exhibitions of art, photography and intervened photography.
+              I have a degree in Graphic Design from Universidad Iberoamericana and later earned a diploma in Photographic Painting from CAC (Centro de Arte Contemporáneo). My work has been shown in solo and group exhibitions of art, photography and mixed-media photography.
             </p>
 
             <h3 className="text-black">Other studies and practices</h3>
             <p>
-              Over the years I have explored and studied different practices and approaches in different parts of the world, bringing those experiences into my personal and professional path:
+              Over the years I've studied different practices and approaches around the world, and brought what I learned into both my personal and professional life:
             </p>
             <ul>
-              <li><strong>India</strong> — Traditional techniques and their connection to spirituality. Mandala making.</li>
+              <li><strong>India</strong> — Traditional techniques and their connection to spirituality; mandala making.</li>
               <li><strong>Thailand</strong> — Meditative art and contemplative practices.</li>
-              <li><strong>Malaysia</strong> — A fusion of Asian artistic traditions such as batik.</li>
-              <li><strong>Bali</strong> — Balinese artistic traditions and their connection to emotion, along with breathwork (conscious breathing techniques for emotional regulation and releasing tension).</li>
+              <li><strong>Malaysia</strong> — A blend of Asian artistic traditions, such as batik.</li>
+              <li><strong>Bali</strong> — Balinese artistic traditions and their connection to emotion, plus breathwork (conscious breathing techniques to regulate emotions and release tension).</li>
               <li><strong>United Kingdom</strong> — The Science of Trauma &amp; the Body.</li>
               <li>
                 <strong>Mexico</strong>
                 <ul>
                   <li>Palliative care (Universidad Anáhuac).</li>
-                  <li>Facing emotional burnout through compassion (Elisabeth Kübler-Ross Foundation).</li>
+                  <li>Facing compassion fatigue and burnout (Elisabeth Kübler-Ross Foundation).</li>
                 </ul>
               </li>
             </ul>
@@ -104,26 +104,26 @@ export default function EnAboutPage() {
 
         {/* Talks & outreach */}
         <section className="mb-16">
-          <h2 className="text-3xl text-black mb-6 uppercase tracking-wide">Collaborations and appearances</h2>
+          <h2 className="text-3xl text-black mb-6 uppercase tracking-wide">Talks, workshops and media</h2>
           <div className="prose prose-lg max-w-none text-black/70">
             <p>
-              I take part and collaborate in a range of spaces through talks, workshops, masterclasses, podcasts and conversations around art, emotions, grief, the human experience and other subjects that invite us to connect, reflect and create.
+              I regularly give talks, workshops and masterclasses, and join podcasts and conversations about art, emotions, grief, the human experience and other topics that invite us to connect, reflect and create.
             </p>
             <p>
               Talks and workshops:
             </p>
             <ul>
-              <li><strong>FUCAM</strong>, 2026 — &laquo;Pintar Octubre&raquo; (Painting October)<br />Group art-as-therapy session for patients and their families, for Breast Cancer Awareness Month.</li>
-              <li><strong>FUNAET A.C.</strong>, 2025 — &laquo;Cerrando ciclos, abriendo caminos&raquo; (Closing cycles, opening paths)<br />Grief counseling talk and group art-as-therapy session for patients and their families.</li>
-              <li><strong>Oncoayuda A.C.</strong>, 2021 — Testimonial and cancer awareness talk.</li>
-              <li><strong>Toca Fest Week, Grupo Surman</strong>, 2021 — Testimonial and cancer awareness talk.</li>
-              <li><strong>UFC Gym México</strong>, 2019 — Testimonial and cancer awareness talk.</li>
+              <li><strong>FUCAM</strong>, 2026 — &laquo;Pintar Octubre&raquo; (Painting October)<br />Group art-as-therapy session for patients and their families during Breast Cancer Awareness Month.</li>
+              <li><strong>FUNAET A.C.</strong>, 2025 — &laquo;Cerrando ciclos, abriendo caminos&raquo; (Closing chapters, opening new paths)<br />Grief counseling talk and group art-as-therapy session for patients and their families.</li>
+              <li><strong>Oncoayuda A.C.</strong>, 2021 — Personal story and cancer awareness talk.</li>
+              <li><strong>Toca Fest Week, Grupo Surman</strong>, 2021 — Personal story and cancer awareness talk.</li>
+              <li><strong>UFC Gym México</strong>, 2019 — Personal story and cancer awareness talk.</li>
             </ul>
             <p>
               Masterclass:
             </p>
             <ul>
-              <li>&laquo;El arte de habitar tu duelo&raquo; (The art of inhabiting your grief), 2025&ndash;2026 — A space to understand and reflect on grief, alongside an art-as-therapy experience.</li>
+              <li>&laquo;El arte de habitar tu duelo&raquo; (The Art of Living With Your Grief), 2025&ndash;2026 — A space to understand and reflect on grief, combined with a hands-on art-as-therapy experience.</li>
             </ul>
             <p>
               Podcast episodes:
@@ -140,10 +140,10 @@ export default function EnAboutPage() {
           <h2 className="text-3xl text-black mb-6 uppercase tracking-wide">Professional background</h2>
           <div className="prose prose-lg max-w-none text-black/70">
             <p>
-              Before devoting myself to grief counseling and art as therapy, I had a successful career in the creative and business world, working as a graphic designer, professional photographer, brand director and branding and communications specialist.
+              Before dedicating myself to grief counseling and art as therapy, I built a successful career in the creative and business worlds as a graphic designer, professional photographer, brand director, and branding and communications specialist.
             </p>
             <p>
-              I have collaborated with corporations such as Grupo Carso, media agencies and startups like Rappi and E1, as well as internationally recognized brands and agencies: Saks Fifth Avenue, WPP, Havas, IPG, Publicis, Kellogg's, Jose Cuervo, Unilever, Nestlé, Heineken, PepsiCo, Adidas, Oscar de la Renta, Lanvin, Cushnie et Ochs and Fashion's Night Out, among others.
+              I've worked with corporations such as Grupo Carso, media agencies, startups like Rappi and E1, and internationally recognized brands and agencies including Saks Fifth Avenue, WPP, Havas, IPG, Publicis, Kellogg's, Jose Cuervo, Unilever, Nestlé, Heineken, PepsiCo, Adidas, Oscar de la Renta, Lanvin, Cushnie et Ochs and Fashion's Night Out, among others.
             </p>
           </div>
         </section>
@@ -155,17 +155,17 @@ export default function EnAboutPage() {
               <div>
                 <h2 className="text-3xl text-black mb-2"><strong>Indeleble</strong></h2>
                 <p className="text-base text-black font-bold mb-6">
-                  A true story of resilience and survival through cancer
+                  A true story of resilience and surviving cancer
                 </p>
                 <div className="space-y-4 leading-relaxed mb-8">
                   <p className="text-black/70">
-                    You think you are invincible, until a diagnosis changes everything. When cancer arrives without warning, dreams stop and uncertainty takes over.
+                    You think you're invincible, until a diagnosis changes everything. When cancer shows up without warning, your dreams are put on hold and uncertainty takes over.
                   </p>
                   <p className="text-black/70">
-                    But in the middle of the fear something else appears: the strength to face the unthinkable, and the capacity to heal — not only the body, but the soul.
+                    But in the midst of the fear, something else emerges: the strength to face the unthinkable, and the ability to heal, not just the body but the soul.
                   </p>
                   <p className="text-black/70">
-                    An honest story about life, personal transformation, and the beauty that persists in the chaos.
+                    An honest story about life, personal transformation, and the beauty that survives even in chaos.
                   </p>
                 </div>
                 <div className="flex flex-wrap gap-3">
@@ -205,13 +205,13 @@ export default function EnAboutPage() {
         {/* CTA Section */}
         <section className="text-center p-8 bg-white rounded-2xl border border-[#B2F7EF]">
           <h2 className="text-3xl text-black mb-4">
-            Would you like me to walk with you?
+            Would you like some support?
           </h2>
           <p className="text-black/70 mb-8 max-w-xl mx-auto">
-            If you are moving through grief, loss or transformation, I am here to walk with you. The first session is free.
+            If you're going through grief, loss or a big life change, I'm here to walk alongside you. The first session is free.
           </p>
           <Link
-            href="/#contacto"
+            href="/en#contact"
             className="bg-[#B2F7EF] text-black px-6 py-2.5 rounded-full text-sm font-medium hover:bg-[#B2F7EF]/80 transition-all inline-block"
           >
             Book your free first session
