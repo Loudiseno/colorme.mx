@@ -4,6 +4,7 @@ import Image from 'next/image'
 import Link from 'next/link'
 import { Calendar } from 'lucide-react'
 import { siteConfig } from '@/lib/seo'
+import RecognitionThumb from '@/components/RecognitionThumb'
 
 export default function EnAboutPage() {
   return (
@@ -113,8 +114,28 @@ export default function EnAboutPage() {
               Talks and workshops:
             </p>
             <ul>
-              <li><strong>Fundación Rebeca de Alba</strong>, 2026 — &laquo;La huella de mi 2026&raquo; (The Mark My 2026 Left)<br />Group art-as-therapy session for patients, families and caregivers to reflect on what the year brought and choose what to carry with them into the new one.</li>
-              <li><strong>FUCAM</strong>, 2026 — &laquo;Pintar Octubre&raquo; (Painting October)<br />Group art-as-therapy session for patients and their families during Breast Cancer Awareness Month.</li>
+              <li><strong>Fundación Rebeca de Alba</strong>, 2026 — &laquo;La huella de mi 2026&raquo; (The Mark My 2026 Left)<br />Group art-as-therapy session for patients, families and caregivers to reflect on what the year brought and choose what to carry with them into the new one.
+                <RecognitionThumb
+                  src="/Reconocimiento_lahuellademi2026_RebecadeAlba.png"
+                  alt="Certificate of recognition from Fundación de Alba to Lou Pérez Irigoyen for the session La huella de mi 2026, part of its Capacity Building Program"
+                  caption="Recognition from Fundación Rebeca de Alba for the session «La huella de mi 2026», 2026."
+                  width={2000}
+                  height={1414}
+                  openLabel="View Fundación Rebeca de Alba recognition full size"
+                  closeLabel="Close"
+                />
+              </li>
+              <li><strong>FUCAM</strong>, 2026 — &laquo;Pintar Octubre&raquo; (Painting October)<br />Group art-as-therapy session for patients and their families during Breast Cancer Awareness Month.
+                <RecognitionThumb
+                  src="/reconocimiento_taller_Fucam.png"
+                  alt="Certificate of recognition from FUCAM A.C. (Breast Cancer Foundation, Mexico) to Lou Pérez Irigoyen, founder of COLORME, for leading an online art therapy workshop for patients"
+                  caption="Recognition from FUCAM A.C. for its online art therapy workshop for patients, 2026."
+                  width={1820}
+                  height={1394}
+                  openLabel="View FUCAM recognition full size"
+                  closeLabel="Close"
+                />
+              </li>
               <li><strong>FUNAET A.C.</strong>, 2025 — &laquo;Cerrando ciclos, abriendo caminos&raquo; (Closing chapters, opening new paths)<br />Grief counseling talk and group art-as-therapy session for patients and their families.</li>
               <li><strong>Oncoayuda A.C.</strong>, 2021 — Personal story and cancer awareness talk.</li>
               <li><strong>Toca Fest Week, Grupo Surman</strong>, 2021 — Personal story and cancer awareness talk.</li>
@@ -130,6 +151,7 @@ export default function EnAboutPage() {
               Podcast episodes:
             </p>
             <ul>
+              <li>&laquo;Duelos en Navidad y Año Nuevo&raquo; (Grief at Christmas and New Year&apos;s), 2026 — with El Buzón de Mamá.</li>
               <li>&laquo;La pérdida de un hijo&raquo; (Losing a Child), 2026.</li>
               <li>&laquo;Duelos invisibles&raquo; (Invisible Grief), 2026 — with El Buzón de Mamá.</li>
             </ul>

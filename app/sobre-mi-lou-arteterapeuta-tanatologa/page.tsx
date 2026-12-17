@@ -4,6 +4,7 @@ import Image from 'next/image'
 import Link from 'next/link'
 import { Calendar } from 'lucide-react'
 import { siteConfig } from '@/lib/seo'
+import RecognitionThumb from '@/components/RecognitionThumb'
 
 export default function SobreMi() {
   return (
@@ -113,8 +114,28 @@ export default function SobreMi() {
               Pláticas y talleres:
             </p>
             <ul>
-              <li><strong>Fundación Rebeca de Alba</strong>, 2026 — «La huella de mi 2026»<br />Sesión grupal de arte como terapia para pacientes, familiares y cuidadores, para reconocer lo vivido durante el año y elegir lo que deseamos llevar con nosotros al nuevo ciclo.</li>
-              <li><strong>FUCAM</strong>, 2026 — «Pintar Octubre»<br />Sesión grupal de arte como terapia para pacientes y familiares, con motivo del mes de sensibilización sobre el cáncer de mama.</li>
+              <li><strong>Fundación Rebeca de Alba</strong>, 2026 — «La huella de mi 2026»<br />Sesión grupal de arte como terapia para pacientes, familiares y cuidadores, para reconocer lo vivido durante el año y elegir lo que deseamos llevar con nosotros al nuevo ciclo.
+                <RecognitionThumb
+                  src="/Reconocimiento_lahuellademi2026_RebecadeAlba.png"
+                  alt="Reconocimiento de Fundación de Alba a Lou Pérez Irigoyen por la sesión «La huella de mi 2026», dentro del Programa de Desarrollo de Capacidades"
+                  caption="Reconocimiento de Fundación Rebeca de Alba por la sesión «La huella de mi 2026», 2026."
+                  width={2000}
+                  height={1414}
+                  openLabel="Ver reconocimiento de Fundación Rebeca de Alba en grande"
+                  closeLabel="Cerrar"
+                />
+              </li>
+              <li><strong>FUCAM</strong>, 2026 — «Pintar Octubre»<br />Sesión grupal de arte como terapia para pacientes y familiares, con motivo del mes de sensibilización sobre el cáncer de mama.
+                <RecognitionThumb
+                  src="/reconocimiento_taller_Fucam.png"
+                  alt="Reconocimiento de FUCAM A.C. (Fundación de Cáncer de Mama) a Lou Pérez Irigoyen, fundadora de COLORME, por impartir el taller en línea de arteterapia para pacientes"
+                  caption="Reconocimiento de FUCAM A.C. por el taller en línea de Arte Terapia para pacientes, 2026."
+                  width={1820}
+                  height={1394}
+                  openLabel="Ver reconocimiento de FUCAM en grande"
+                  closeLabel="Cerrar"
+                />
+              </li>
               <li><strong>FUNAET A.C.</strong>, 2025 — «Cerrando ciclos, abriendo caminos»<br />Plática de tanatología y sesión grupal de arte como terapia para pacientes y familiares.</li>
               <li><strong>Oncoayuda A.C.</strong>, 2021 — Plática testimonial y de concientización sobre el cáncer.</li>
               <li><strong>Toca Fest Week de Grupo Surman</strong>, 2021 — Plática testimonial y de concientización sobre el cáncer.</li>
@@ -130,6 +151,7 @@ export default function SobreMi() {
               Episodios de podcast:
             </p>
             <ul>
+              <li>«Duelos en Navidad y Año Nuevo», 2026 — con El Buzón de Mamá.</li>
               <li>«La pérdida de un hijo», 2026.</li>
               <li>«Duelos invisibles», 2026 — con El Buzón de Mamá.</li>
             </ul>
