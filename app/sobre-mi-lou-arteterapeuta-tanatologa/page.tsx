@@ -124,6 +124,17 @@ export default function SobreMi() {
                   openLabel="Ver reconocimiento de Fundación Rebeca de Alba en grande"
                   closeLabel="Cerrar"
                 />
+                <div className="not-prose ml-0 sm:ml-6 max-w-xl mb-4">
+                  <p className="text-sm font-semibold text-black/70 mb-2">Testimonios</p>
+                  <blockquote className="italic text-black/70 leading-relaxed mb-2">
+                    &ldquo;El tema que más me gustó fue esta última de «La huella de mi 2026». Me hizo sentir más motivada y me ayudó en cómo quiero sentirme el próximo año.&rdquo;
+                    <span className="block not-italic text-sm text-black/50 mt-1">— Paciente oncológica</span>
+                  </blockquote>
+                  <blockquote className="italic text-black/70 leading-relaxed mb-2">
+                    &ldquo;Todas las sesiones dejaron algo lindo en mí, pero la del viernes, «La huella de mi 2026», me conmovió mucho. Lloré y lloré en la sesión.&rdquo;
+                    <span className="block not-italic text-sm text-black/50 mt-1">— Paciente oncológica</span>
+                  </blockquote>
+                </div>
               </li>
               <li><strong>FUCAM</strong>, 2026 — «Pintar Octubre»<br />Sesión grupal de arte como terapia para pacientes y familiares, con motivo del mes de sensibilización sobre el cáncer de mama.
                 <RecognitionThumb

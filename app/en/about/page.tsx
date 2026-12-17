@@ -124,6 +124,17 @@ export default function EnAboutPage() {
                   openLabel="View Fundación Rebeca de Alba recognition full size"
                   closeLabel="Close"
                 />
+                <div className="not-prose ml-0 sm:ml-6 max-w-xl mb-4">
+                  <p className="text-sm font-semibold text-black/70 mb-2">Testimonials</p>
+                  <blockquote className="italic text-black/70 leading-relaxed mb-2">
+                    &ldquo;My favorite topic was this last one, &lsquo;La huella de mi 2026.&rsquo; It made me feel more motivated and helped me think about how I want to feel next year.&rdquo;
+                    <span className="block not-italic text-sm text-black/50 mt-1">— Cancer patient</span>
+                  </blockquote>
+                  <blockquote className="italic text-black/70 leading-relaxed mb-2">
+                    &ldquo;Every session left something beautiful in me, but Friday’s, &lsquo;La huella de mi 2026,&rsquo; moved me deeply. I cried and cried during the session.&rdquo;
+                    <span className="block not-italic text-sm text-black/50 mt-1">— Cancer patient</span>
+                  </blockquote>
+                </div>
               </li>
               <li><strong>FUCAM</strong>, 2026 — &laquo;Pintar Octubre&raquo; (Painting October)<br />Group art-as-therapy session for patients and their families during Breast Cancer Awareness Month.
                 <RecognitionThumb
