@@ -274,14 +274,14 @@ export const enArticles: EnArticle[] = [
     content: [
       {
         type: 'p',
-        text: 'Art as therapy is a form of psychotherapy that uses the creative process — drawing, painting, collage, clay, color — to explore emotions, reduce stress, and work through difficult experiences. The goal isn’t to make beautiful art. The goal is to make contact with what you feel.',
+        text: 'Art as therapy is a form of psychotherapy that uses the creative process — drawing, painting, collage, clay, color — to explore emotions, reduce stress, and work through difficult experiences. The goal is not to make beautiful art. The goal is to make contact with what you feel.',
       },
-      { type: 'h2', text: 'You don’t need to be an artist' },
+      { type: 'h2', text: 'You do not need to be an artist' },
       {
         type: 'p',
-        text: 'This is the first thing everyone worries about, so let’s settle it: art as therapy has nothing to do with talent. Stick figures, scribbles, and messy color are perfect. In fact, the “worse” the drawing, the freer it often is. You aren’t being judged on technique — the image is simply a bridge to your inner world.',
+        text: 'This is the first thing everyone worries about, so let us settle it: art as therapy has nothing to do with talent. Stick figures, scribbles, and messy color are perfect. In fact, the “worse” the drawing, the freer it often is. You are not being judged on technique — the image is simply a bridge to your inner world.',
       },
-      { type: 'h2', text: 'Why it works when words aren’t enough' },
+      { type: 'h2', text: 'Why it works when words are not enough' },
       {
         type: 'p',
         text: 'Much of what we feel lives below language — in the body, in images, in sensation. Trauma and grief especially can be hard to put into words. Making art bypasses the part of the brain that edits and explains, letting buried feelings surface safely, at your own pace.',
@@ -299,7 +299,7 @@ export const enArticles: EnArticle[] = [
         type: 'ul',
         items: [
           'A short check-in to notice how you are arriving and what you would like to explore.',
-          'A creative invitation — for example, “draw where you feel the tension in your body,” or “use color to show today’s mood.” There’s no wrong response.',
+          'A creative invitation — for example, “draw where you feel the tension in your body,” or “use color to show today’s mood.” There is no wrong response.',
           'A reflection, where you and the therapist look at the image together and gently unpack what came up. You always stay in control of how much you share.',
         ],
       },
@@ -317,17 +317,17 @@ export const enArticles: EnArticle[] = [
       { type: 'h2', text: 'Who is art as therapy for?' },
       {
         type: 'p',
-        text: 'Art as therapy helps children, adults, and older adults facing grief, anxiety, chronic illness, trauma, life transitions, or simply the wish to understand themselves better. It’s especially valuable for people who find traditional talk therapy difficult or who feel “stuck” putting their experience into words.',
+        text: 'Art as therapy helps children, adults, and older adults facing grief, anxiety, chronic illness, trauma, life transitions, or simply the wish to understand themselves better. It is especially valuable for people who find traditional talk therapy difficult or who feel “stuck” putting their experience into words.',
       },
       { type: 'h2', text: 'Art as therapy vs. an art class' },
       {
         type: 'p',
-        text: 'An art class teaches you to make art. Art as therapy uses art to help you heal, guided by a trained therapist who holds the emotional process safely. The focus is never the final product — it’s you, and what the creative process reveals and releases.',
+        text: 'An art class teaches you to make art. Art as therapy uses art to help you heal, guided by a trained therapist who holds the emotional process safely. The focus is never the final product — it is you, and what the creative process reveals and releases.',
       },
       { type: 'h2', text: 'Getting started' },
       {
         type: 'p',
-        text: 'You don’t need supplies, skill, or a plan. You only need willingness to show up and make a mark. If you are curious, a free introductory session is a gentle way to see how it feels.',
+        text: 'You do not need supplies, skill, or a plan. You only need willingness to show up and make a mark. If you are curious, a first orientation session is a gentle way to see how it feels.',
       },
     ],
     faq: [
@@ -337,7 +337,7 @@ export const enArticles: EnArticle[] = [
       },
       {
         q: 'What can art as therapy help with?',
-        a: 'It supports grief, anxiety, trauma, stress, chronic illness, life transitions, and self-understanding. It’s especially helpful when feelings are hard to put into words.',
+        a: 'It supports grief, anxiety, trauma, stress, chronic illness, life transitions, and self-understanding. It is especially helpful when feelings are hard to put into words.',
       },
       {
         q: 'Is art as therapy real therapy?',
@@ -370,7 +370,7 @@ export const enArticles: EnArticle[] = [
     content: [
       {
         type: 'p',
-        text: 'Anxiety keeps the mind sprinting into a future that hasn’t happened yet. Art as therapy does something quietly powerful: it brings you back to your hands, your breath, and this present moment. You can’t worry about tomorrow and stay fully absorbed in mixing a color at the same time.',
+        text: 'Anxiety keeps the mind sprinting into a future that has not happened yet. Art as therapy does something quietly powerful: it brings you back to your hands, your breath, and this present moment. You cannot worry about tomorrow and stay fully absorbed in mixing a color at the same time.',
       },
       { type: 'h2', text: 'Why creativity calms anxiety' },
       {
@@ -379,7 +379,7 @@ export const enArticles: EnArticle[] = [
       },
       {
         type: 'quote',
-        text: 'You can’t always think your way out of anxiety. Sometimes you have to make your way out.',
+        text: 'You cannot always think your way out of anxiety. Sometimes you have to make your way out.',
       },
       { type: 'h2', text: '4 simple art exercises to try today' },
       { type: 'h3', text: '1. Scribble release' },
@@ -390,12 +390,12 @@ export const enArticles: EnArticle[] = [
       { type: 'h3', text: '2. Color your feeling' },
       {
         type: 'p',
-        text: 'Ask yourself: if this anxiety had a color, what would it be? Fill a page with it, using pressure and movement that match the feeling. There’s nothing to “make” — you are simply giving the emotion a place to exist outside of you.',
+        text: 'Ask yourself: if this anxiety had a color, what would it be? Fill a page with it, using pressure and movement that match the feeling. There is nothing to “make” — you are simply giving the emotion a place to exist outside of you.',
       },
       { type: 'h3', text: '3. The worry container' },
       {
         type: 'p',
-        text: 'Draw a box, a jar, or a container of any kind. Inside it, write or draw the worries you’re carrying today. Closing the lid is a symbolic way of telling your mind: these are held here for now, I can set them down.',
+        text: 'Draw a box, a jar, or a container of any kind. Inside it, write or draw the worries you are carrying today. Closing the lid is a symbolic way of telling your mind: these are held here for now, I can set them down.',
       },
       { type: 'h3', text: '4. Mindful patterns' },
       {
@@ -405,18 +405,18 @@ export const enArticles: EnArticle[] = [
       { type: 'h2', text: 'What to expect' },
       {
         type: 'p',
-        text: 'You may not feel instant bliss — and that is okay. The aim isn’t to erase anxiety but to lower its volume and remind your body that it is safe right now. Practiced regularly, even for ten minutes, these tools build a reliable way to come back to yourself.',
+        text: 'You may not feel instant bliss — and that is okay. The aim is not to erase anxiety but to lower its volume and remind your body that it is safe right now. Practiced regularly, even for ten minutes, these tools build a reliable way to come back to yourself.',
       },
       { type: 'h2', text: 'When to seek professional support' },
       {
         type: 'p',
-        text: 'Self-care exercises are wonderful, but they aren’t a replacement for help when anxiety is taking over your life. If anxiety is constant, interfering with sleep, work, or relationships, working with an art therapist gives you a safe space to explore the roots of it — not just manage the symptoms.',
+        text: 'Self-care exercises are wonderful, but they are not a replacement for help when anxiety is taking over your life. If anxiety is constant, interfering with sleep, work, or relationships, working with an art therapist gives you a safe space to explore the roots of it — not just manage the symptoms.',
       },
     ],
     faq: [
       {
         q: 'Can art as therapy really help with anxiety?',
-        a: 'Yes. Creative, rhythmic activity calms the nervous system, interrupts anxious thought loops, and helps externalize worry, making it feel more manageable.',
+        a: 'Yes. Creative, rhythmic activity calms the nervous system, interrupts anxious thought loops, and helps externalise worry, making it feel more manageable.',
       },
       {
         q: 'What art is good for anxiety?',
@@ -544,12 +544,12 @@ export const enArticles: EnArticle[] = [
     content: [
       {
         type: 'p',
-        text: 'A cancer diagnosis changes everything in an instant. Beyond the physical treatment, there is an emotional storm: fear, uncertainty, loss of control, and a shifting sense of who you are. Art as therapy offers a space to tend to that inner world — the part of healing that scans and medications can’t reach.',
+        text: 'A cancer diagnosis changes everything in an instant. Beyond the physical treatment, there is an emotional storm: fear, uncertainty, loss of control, and a shifting sense of who you are. Art as therapy offers a space to tend to that inner world — the part of healing that scans and medications cannot reach.',
       },
       { type: 'h2', text: 'The emotional weight of cancer' },
       {
         type: 'p',
-        text: 'Patients often feel they must “stay strong” for everyone around them, leaving little room for their own fear and grief. Those unspoken emotions don’t disappear — they build. Art as therapy gives them a safe, private outlet, without the pressure to find the right words or protect anyone else’s feelings.',
+        text: 'Patients often feel they must “stay strong” for everyone around them, leaving little room for their own fear and grief. Those unspoken emotions do not disappear — they build. Art as therapy gives them a safe, private outlet, without the pressure to find the right words or protect anyone else’s feelings.',
       },
       { type: 'h2', text: 'What art as therapy offers during treatment' },
       {
@@ -564,7 +564,7 @@ export const enArticles: EnArticle[] = [
       },
       {
         type: 'quote',
-        text: 'You aren’t your diagnosis. Creativity reminds you that the person inside is still whole, still here, still you.',
+        text: 'You are not your diagnosis. Creativity reminds you that the person inside is still whole, still here, still you.',
       },
       { type: 'h2', text: 'Simple creative practices to try' },
       {
@@ -589,13 +589,13 @@ export const enArticles: EnArticle[] = [
       { type: 'h2', text: 'Finding support' },
       {
         type: 'p',
-        text: 'You don’t have to hold all of it alone. Whether through a structured art as therapy process or small daily creative rituals, tending to your emotional health is part of your healing — not a luxury, and not a distraction from it.',
+        text: 'You do not have to hold all of it alone. Whether through a structured art as therapy process or small daily creative rituals, tending to your emotional health is part of your healing — not a luxury, and not a distraction from it.',
       },
     ],
     faq: [
       {
         q: 'How does art as therapy help cancer patients?',
-        a: 'It reduces anxiety and stress, restores a sense of control, and gives patients a safe way to process fear and grief without needing words — supporting emotional well-being alongside medical treatment.',
+        a: 'It reduces anxiety and stress, restores a sense of control, and gives patients a safe way to process fear and grief without needing words — supporting emotional wellbeing alongside medical treatment.',
       },
       {
         q: 'Do you need art skills to benefit?',
@@ -874,7 +874,7 @@ export const enArticles: EnArticle[] = [
     content: [
       {
         type: 'p',
-        text: 'You don’t need a studio, expensive materials, or any artistic skill to benefit from art as therapy at home. A pen and paper are enough. These eight exercises help you process emotions, calm your mind, and reconnect with yourself. There’s no wrong way to do them.',
+        text: 'You do not need a studio, expensive materials, or any artistic skill to benefit from art as therapy at home. A pen and paper are enough. These eight exercises help you process emotions, calm your mind, and reconnect with yourself. There is no wrong way to do them.',
       },
       { type: 'h2', text: 'Before you begin' },
       {
@@ -902,7 +902,7 @@ export const enArticles: EnArticle[] = [
         type: 'p',
         text: 'Draw a jar or box and place your worries inside it. Closing the lid tells your mind you can set them down for now.',
       },
-      { type: 'h3', text: '5. A letter you won’t send' },
+      { type: 'h3', text: '5. A letter you will not send' },
       {
         type: 'p',
         text: 'Write or draw a message to someone — living or gone — saying what you never got to say. This is powerful for grief and unfinished goodbyes.',
@@ -910,7 +910,7 @@ export const enArticles: EnArticle[] = [
       { type: 'h3', text: '6. Mandala for focus' },
       {
         type: 'p',
-        text: 'Draw a circle and fill it with repeating patterns from the center outward. The rhythm quiets a racing mind, like a moving meditation.',
+        text: 'Draw a circle and fill it with repeating patterns from the centre outward. The rhythm quiets a racing mind, like a moving meditation.',
       },
       { type: 'h3', text: '7. Gratitude page' },
       {
@@ -920,16 +920,16 @@ export const enArticles: EnArticle[] = [
       { type: 'h3', text: '8. Then and now' },
       {
         type: 'p',
-        text: 'Divide a page in two: how you felt before a hard event, and how you feel now. It helps you see movement and honor how far you have come.',
+        text: 'Divide a page in two: how you felt before a hard event, and how you feel now. It helps you see movement and honour how far you have come.',
       },
       {
         type: 'quote',
-        text: 'The page can’t judge you. That’s exactly why it can hold what words can’t.',
+        text: 'The page cannot judge you. That is exactly why it can hold what words cannot.',
       },
       { type: 'h2', text: 'When to go deeper' },
       {
         type: 'p',
-        text: 'These exercises are wonderful self-care, but they aren’t a substitute for support when you are struggling. If painful feelings surface and feel too big to hold alone, working with an art therapist gives you a safe space to explore them.',
+        text: 'These exercises are wonderful self-care, but they are not a substitute for support when you are struggling. If painful feelings surface and feel too big to hold alone, working with an art therapist gives you a safe space to explore them.',
       },
     ],
     faq: [
@@ -939,7 +939,7 @@ export const enArticles: EnArticle[] = [
       },
       {
         q: 'Do art as therapy exercises really work?',
-        a: 'Yes. Simple creative activities help regulate the nervous system, externalize difficult emotions, and build self-awareness, even done on your own.',
+        a: 'Yes. Simple creative activities help regulate the nervous system, externalise difficult emotions, and build self-awareness, even done on your own.',
       },
       {
         q: 'Can I do art as therapy exercises if I can’t draw?',
@@ -956,7 +956,7 @@ export const enArticles: EnArticle[] = [
     title: 'Art as Therapy for Children: Helping Kids Express Big Feelings',
     metaTitle: 'Art as Therapy for Children: Helping Kids Express Feelings | ColorMe',
     description:
-      'Children often can’t put big feelings into words — but they can draw them. Learn how art as therapy helps kids process emotions, grief, and anxiety, and how to support them.',
+      'Children often cannot put big feelings into words — but they can draw them. Learn how art as therapy helps kids process emotions, grief, and anxiety, and how to support them.',
     keywords: [
       'art as therapy for children',
       'art as therapy for kids',
@@ -972,7 +972,7 @@ export const enArticles: EnArticle[] = [
     content: [
       {
         type: 'p',
-        text: 'Children feel just as deeply as adults, but they rarely have the words to explain it. A four-year-old can’t say “I feel anxious and abandoned.” But they can draw a tiny figure alone in a big, dark space. For kids, art is a natural language — and art as therapy meets them exactly where they are.',
+        text: 'Children feel just as deeply as adults, but they rarely have the words to explain it. A four-year-old cannot say “I feel anxious and abandoned.” But they can draw a tiny figure alone in a big, dark space. For kids, art is a natural language — and art as therapy meets them exactly where they are.',
       },
       { type: 'h2', text: 'Why art works so well for children' },
       {
@@ -984,7 +984,7 @@ export const enArticles: EnArticle[] = [
         type: 'ul',
         items: [
           'Grief and loss, including the death of a loved one or a pet.',
-          'Anxiety, fears, and worries they can’t explain.',
+          'Anxiety, fears, and worries they cannot explain.',
           'Big life changes: divorce, a new sibling, moving, or starting school.',
           'Trauma or difficult experiences that are hard to talk about.',
           'Building confidence, emotional vocabulary, and self-regulation.',
@@ -997,7 +997,7 @@ export const enArticles: EnArticle[] = [
       { type: 'h2', text: 'How a session works' },
       {
         type: 'p',
-        text: 'In child art as therapy, a trained therapist creates a safe, playful space with simple materials. The child is invited to draw, paint, or build freely. The therapist gently notices themes and feelings in the work, following the child’s lead rather than directing them. There’s never pressure to explain or perform.',
+        text: 'In child art as therapy, a trained therapist creates a safe, playful space with simple materials. The child is invited to draw, paint, or build freely. The therapist gently notices themes and feelings in the work, following the child’s lead rather than directing them. There is never pressure to explain or perform.',
       },
       { type: 'h2', text: 'Simple ways parents can support at home' },
       {
@@ -1005,14 +1005,14 @@ export const enArticles: EnArticle[] = [
         items: [
           'Offer art materials and time, without correcting or judging the result.',
           'Ask open, curious questions: “Tell me about your drawing,” instead of “What is that?”',
-          'Let them lead — don’t force meaning or interpret their art for them.',
+          'Let them lead — do not force meaning or interpret their art for them.',
           'Notice and name feelings gently: “It looks like this part feels stormy.”',
         ],
       },
       { type: 'h2', text: 'When to seek professional support' },
       {
         type: 'p',
-        text: 'If a child is struggling with grief, anxiety, big behavioral changes, or a difficult experience, a professional art therapist can help them process it safely. Early support gives children tools that last a lifetime.',
+        text: 'If a child is struggling with grief, anxiety, big behavioural changes, or a difficult experience, a professional art therapist can help them process it safely. Early support gives children tools that last a lifetime.',
       },
     ],
     faq: [
@@ -1022,7 +1022,7 @@ export const enArticles: EnArticle[] = [
       },
       {
         q: 'How does art as therapy help a grieving child?',
-        a: 'It lets children express grief they can’t put into words, gives them a safe outlet for confusing feelings, and offers a sense of control and relief during a frightening time.',
+        a: 'It lets children express grief they cannot put into words, gives them a safe outlet for confusing feelings, and offers a sense of control and relief during a frightening time.',
       },
       {
         q: 'What can parents do at home?',
@@ -1220,22 +1220,22 @@ export const enArticles: EnArticle[] = [
       'processing trauma',
     ],
     image: '/arte-y-trauma.webp',
-    imageAlt: 'Art as therapy for trauma — healing what words can’t reach',
+    imageAlt: 'Art as therapy for trauma — healing what words cannot reach',
     datePublished: '2026-07-30',
     readingTime: '6 min read',
     content: [
       {
         type: 'p',
-        text: 'Trauma isn’t stored the way ordinary memories are. It lives in the body, in sensations and images, often in a place words can’t easily reach. This is why talking alone sometimes isn’t enough — and why art as therapy can be so powerful for healing trauma.',
+        text: 'Trauma is not stored the way ordinary memories are. It lives in the body, in sensations and images, often in a place words cannot easily reach. This is why talking alone sometimes is not enough — and why art as therapy can be so powerful for healing trauma.',
       },
       { type: 'h2', text: 'Why trauma resists words' },
       {
         type: 'p',
-        text: 'During overwhelming experiences, the brain’s language centers can go offline while sensory and emotional memory keeps recording. Later, the trauma may surface as flashbacks, tension, or dread rather than a clear story. Art offers a different route in — through image, color, and the body — allowing what is wordless to be expressed safely.',
+        text: 'During overwhelming experiences, the brain’s language centres can go offline while sensory and emotional memory keeps recording. Later, the trauma may surface as flashbacks, tension, or dread rather than a clear story. Art offers a different route in — through image, color, and the body — allowing what is wordless to be expressed safely.',
       },
       {
         type: 'quote',
-        text: 'You don’t have to relive a trauma to heal it. Sometimes you only have to give it a shape.',
+        text: 'You do not have to relive a trauma to heal it. Sometimes you only have to give it a shape.',
       },
       { type: 'h2', text: 'How art as therapy helps' },
       {
@@ -1251,7 +1251,7 @@ export const enArticles: EnArticle[] = [
       { type: 'h2', text: 'Safety comes first' },
       {
         type: 'p',
-        text: 'Trauma work should never be rushed. A trained art therapist moves at your pace, building safety and grounding before approaching anything painful. You’re always in control of how much you explore and share. The goal isn’t to reopen wounds, but to help them heal.',
+        text: 'Trauma work should never be rushed. A trained art therapist moves at your pace, building safety and grounding before approaching anything painful. You are always in control of how much you explore and share. The goal is not to reopen wounds, but to help them heal.',
       },
       { type: 'h2', text: 'A note on doing this alone' },
       {
@@ -1270,7 +1270,7 @@ export const enArticles: EnArticle[] = [
       },
       {
         q: 'Is art as therapy safe for trauma?',
-        a: 'When guided by a trained therapist who prioritizes grounding and pacing, yes. Trauma-informed art as therapy is designed to help wounds heal, not reopen them.',
+        a: 'When guided by a trained therapist who prioritises grounding and pacing, yes. Trauma-informed art as therapy is designed to help wounds heal, not reopen them.',
       },
     ],
     related: ['what-is-art-therapy', 'art-therapy-for-anxiety'],
@@ -1372,12 +1372,12 @@ export const enArticles: EnArticle[] = [
     content: [
       {
         type: 'p',
-        text: 'A mandala is a circular design radiating from a center point. For thousands of years, across many cultures, mandalas have been used for meditation, prayer, and healing. In art as therapy, they are a simple, powerful tool for calming the mind and returning to yourself.',
+        text: 'A mandala is a circular design radiating from a centre point. For thousands of years, across many cultures, mandalas have been used for meditation, prayer, and healing. In art as therapy, they are a simple, powerful tool for calming the mind and returning to yourself.',
       },
       { type: 'h2', text: 'What mandalas represent' },
       {
         type: 'p',
-        text: 'The word “mandala” means “circle” in Sanskrit. The circle symbolizes wholeness, unity, and the cycles of life. Working from the center outward can feel like an act of gathering yourself — of finding a still point in the middle of everything.',
+        text: 'The word “mandala” means “circle” in Sanskrit. The circle symbolises wholeness, unity, and the cycles of life. Working from the centre outward can feel like an act of gathering yourself — of finding a still point in the middle of everything.',
       },
       { type: 'h2', text: 'Why they calm the mind' },
       {
@@ -1397,22 +1397,22 @@ export const enArticles: EnArticle[] = [
       {
         type: 'ul',
         items: [
-          'Draw a dot in the center of your page and a light circle around it.',
+          'Draw a dot in the centre of your page and a light circle around it.',
           'Add simple shapes radiating outward — petals, dots, waves — repeating them around the circle.',
-          'Work slowly, letting each ring build on the last. There’s no “right” design.',
+          'Work slowly, letting each ring build on the last. There is no “right” design.',
           'Add color intuitively, choosing whatever feels calming or true today.',
         ],
       },
       { type: 'h2', text: 'Using mandalas in daily life' },
       {
         type: 'p',
-        text: 'You don’t need to be an artist. Even coloring a pre-drawn mandala for ten minutes can lower stress and steady a racing mind. Keep a small mandala practice for hard days — it’s a portable way to come back to calm.',
+        text: 'You do not need to be an artist. Even coloring a pre-drawn mandala for ten minutes can lower stress and steady a racing mind. Keep a small mandala practice for hard days — it is a portable way to come back to calm.',
       },
     ],
     faq: [
       {
         q: 'What is the meaning of a mandala?',
-        a: 'A mandala is a circular design symbolizing wholeness, unity, and the cycles of life. Across many cultures it has been used for meditation, prayer, and healing.',
+        a: 'A mandala is a circular design symbolising wholeness, unity, and the cycles of life. Across many cultures it has been used for meditation, prayer, and healing.',
       },
       {
         q: 'How do mandalas help with anxiety?',
@@ -1677,14 +1677,14 @@ export const enArticles: EnArticle[] = [
     content: [
       {
         type: 'p',
-        text: 'Grief needs somewhere to go. When it stays locked inside, it can feel like it is swallowing you. A journal — one where you can both write and draw — offers a private, judgment-free place to pour it out, at your own pace, on your own terms.',
+        text: 'Grief needs somewhere to go. When it stays locked inside, it can feel like it is swallowing you. A journal — one where you can both write and draw — offers a private, judgement-free place to pour it out, at your own pace, on your own terms.',
       },
       { type: 'h2', text: 'Why journaling helps you grieve' },
       {
         type: 'ul',
         items: [
           'It gives shapeless, overwhelming feelings a form you can see and hold.',
-          'It lets you say the things you can’t say out loud to anyone.',
+          'It lets you say the things you cannot say out loud to anyone.',
           'It keeps your bond with the person alive through memory and words.',
           'It becomes a record of your healing — proof of how far you have come.',
         ],
@@ -1707,22 +1707,22 @@ export const enArticles: EnArticle[] = [
       { type: 'h2', text: 'Combine words and art' },
       {
         type: 'p',
-        text: 'You don’t have to choose between writing and drawing. Some feelings come out in words; others only in color, line, or image. Let your journal hold both. A page can be half letter, half scribble — whatever your grief needs that day.',
+        text: 'You do not have to choose between writing and drawing. Some feelings come out in words; others only in color, line, or image. Let your journal hold both. A page can be half letter, half scribble — whatever your grief needs that day.',
       },
       { type: 'h2', text: 'A gentle reminder' },
       {
         type: 'p',
-        text: 'There’s no right way and no schedule. Skip days. Write one line. Fill ten pages. Journaling isn’t homework — it’s a companion. And if the feelings that surface feel too heavy to hold alone, that is a sign to reach out for support, not to stop.',
+        text: 'There is no right way and no schedule. Skip days. Write one line. Fill ten pages. Journaling is not homework — it is a companion. And if the feelings that surface feel too heavy to hold alone, that is a sign to reach out for support, not to stop.',
       },
     ],
     faq: [
       {
         q: 'Does journaling really help with grief?',
-        a: 'Yes. Expressive writing and drawing help externalize overwhelming emotions, preserve memories, and track healing over time, giving grief a safe place to be felt and released.',
+        a: 'Yes. Expressive writing and drawing help externalise overwhelming emotions, preserve memories, and track healing over time, giving grief a safe place to be felt and released.',
       },
       {
         q: 'What should I write in a grief journal?',
-        a: 'Anything honest — how your grief feels today, a letter to the person you lost, memories you cherish, things you miss, or what you need right now. There’s no wrong entry.',
+        a: 'Anything honest — how your grief feels today, a letter to the person you lost, memories you cherish, things you miss, or what you need right now. There is no wrong entry.',
       },
       {
         q: 'How often should I journal while grieving?',
@@ -1755,17 +1755,17 @@ export const enArticles: EnArticle[] = [
     content: [
       {
         type: 'p',
-        text: 'Talk therapy has helped millions of people — but words aren’t the only path to healing. For some, especially when emotions live below language, art as therapy reaches places that talking can’t. So how do you know which is right for you? Often, the answer isn’t either/or.',
+        text: 'Talk therapy has helped millions of people — but words are not the only path to healing. For some, especially when emotions live below language, art as therapy reaches places that talking cannot. So how do you know which is right for you? Often, the answer is not either/or.',
       },
       { type: 'h2', text: 'How talk therapy works' },
       {
         type: 'p',
-        text: 'Talk therapy uses conversation to explore thoughts, feelings, and patterns. It’s powerful for gaining insight, understanding relationships, and working things through verbally. It works best when you can access and articulate what you feel.',
+        text: 'Talk therapy uses conversation to explore thoughts, feelings, and patterns. It is powerful for gaining insight, understanding relationships, and working things through verbally. It works best when you can access and articulate what you feel.',
       },
       { type: 'h2', text: 'How art as therapy works' },
       {
         type: 'p',
-        text: 'Art as therapy uses the creative process — drawing, color, image — guided by a trained therapist. It’s especially helpful when feelings are hard to name, when talking feels blocked, or when trauma and grief live in the body more than in words. You don’t need any artistic skill.',
+        text: 'Art as therapy uses the creative process — drawing, color, image — guided by a trained therapist. It is especially helpful when feelings are hard to name, when talking feels blocked, or when trauma and grief live in the body more than in words. You do not need any artistic skill.',
       },
       {
         type: 'quote',
@@ -1777,11 +1777,11 @@ export const enArticles: EnArticle[] = [
         items: [
           'You find it hard to put your feelings into words.',
           'You feel “stuck” or shut down in traditional talk therapy.',
-          'You’re processing trauma or grief that resists language.',
-          'You’re a child, or you simply think in images more than sentences.',
+          'You are processing trauma or grief that resists language.',
+          'You are a child, or you simply think in images more than sentences.',
         ],
       },
-      { type: 'h2', text: 'You don’t have to choose' },
+      { type: 'h2', text: 'You do not have to choose' },
       {
         type: 'p',
         text: 'Art as therapy is a form of psychotherapy, not a lesser alternative to it. Many people benefit from combining approaches — talking where words help, and creating where they fall short. The best therapy is the one that meets you where you are.',
@@ -1790,7 +1790,7 @@ export const enArticles: EnArticle[] = [
     faq: [
       {
         q: 'Is art as therapy as effective as talk therapy?',
-        a: 'Yes. Art as therapy is an established form of psychotherapy. For people who struggle to verbalize feelings, or who are processing trauma and grief, it can reach places talking alone can’t.',
+        a: 'Yes. Art as therapy is an established form of psychotherapy. For people who struggle to verbalise feelings, or who are processing trauma and grief, it can reach places talking alone cannot.',
       },
       {
         q: 'What is the main difference between art as therapy and talk therapy?',
@@ -4238,7 +4238,7 @@ export const enArticles: EnArticle[] = [
     title: 'How Art Heals: What Happens in Your Brain When You Create',
     metaTitle: 'How Art Heals the Brain When You Create | ColorMe',
     description:
-      'The neuroscience behind why making art reduces stress and boosts well-being. What happens in your brain when you create — and why you don’t need to be an artist.',
+      'The neuroscience behind why making art reduces stress and boosts wellbeing. What happens in your brain when you create — and why you don’t need to be an artist.',
     keywords: [
       'how art heals the brain',
       'art and the brain',
@@ -4272,17 +4272,17 @@ export const enArticles: EnArticle[] = [
           'Reduces stress and calms the nervous system.',
           'Releases dopamine and boosts mood.',
           'Engages both logical and emotional parts of the brain.',
-          'Helps process emotions that words can’t reach.',
+          'Helps process emotions that words cannot reach.',
         ],
       },
       {
         type: 'quote',
-        text: 'You don’t create art to be good at it. You create because of what it does to you while you make it.',
+        text: 'You do not create art to be good at it. You create because of what it does to you while you make it.',
       },
       { type: 'h2', text: 'Why this matters for healing' },
       {
         type: 'p',
-        text: 'Because art engages the emotional, sensory brain, it can access and process feelings that talking alone can’t — which is exactly why art as therapy is so powerful for grief, anxiety, and trauma. And you need no skill to receive the benefits.',
+        text: 'Because art engages the emotional, sensory brain, it can access and process feelings that talking alone cannot — which is exactly why art as therapy is so powerful for grief, anxiety, and trauma. And you need no skill to receive the benefits.',
       },
     ],
     faq: [
@@ -4296,7 +4296,7 @@ export const enArticles: EnArticle[] = [
       },
       {
         q: 'Why does art help with emotions?',
-        a: 'Art engages the emotional, sensory brain, allowing it to access and process feelings that words alone can’t reach — which is why it helps with grief, anxiety, and trauma.',
+        a: 'Art engages the emotional, sensory brain, allowing it to access and process feelings that words alone cannot reach — which is why it helps with grief, anxiety, and trauma.',
       },
     ],
     related: ['what-is-art-therapy', 'art-therapy-exercises'],
@@ -4325,17 +4325,17 @@ export const enArticles: EnArticle[] = [
     content: [
       {
         type: 'p',
-        text: 'Psychology and art as therapy both support mental and emotional health, and they can work beautifully together — but they aren’t the same. Understanding the difference can help you choose what fits your needs.',
+        text: 'Psychology and art as therapy both support mental and emotional health, and they can work beautifully together — but they are not the same. Understanding the difference can help you choose what fits your needs.',
       },
       { type: 'h2', text: 'How psychology works' },
       {
         type: 'p',
-        text: 'Traditional psychology and psychotherapy work mainly through conversation — exploring thoughts, behaviors, and patterns to gain insight and change. It’s verbal, analytical, and highly effective when you can access and articulate your feelings.',
+        text: 'Traditional psychology and psychotherapy work mainly through conversation — exploring thoughts, behaviours, and patterns to gain insight and change. It is verbal, analytical, and highly effective when you can access and articulate your feelings.',
       },
       { type: 'h2', text: 'How art as therapy works' },
       {
         type: 'p',
-        text: 'Art as therapy uses the creative process — image, color, and material — guided by a trained therapist. It reaches feelings that live below language, making it especially helpful when words are hard to find, or when talking feels blocked.',
+        text: 'Art as therapy uses the creative process — image, colour, and material — guided by a trained therapist. It reaches feelings that live below language, making it especially helpful when words are hard to find, or when talking feels blocked.',
       },
       {
         type: 'quote',
@@ -4392,12 +4392,12 @@ export const enArticles: EnArticle[] = [
     content: [
       {
         type: 'p',
-        text: 'For many autistic children and adults, words aren’t the easiest way to communicate feelings. Art as therapy offers another door — a sensory, visual language that can express what speech can’t, at a pace and in a way that feels safe.',
+        text: 'For many autistic children and adults, words are not the easiest way to communicate feelings. Art as therapy offers another door — a sensory, visual language that can express what speech cannot, at a pace and in a way that feels safe.',
       },
       { type: 'h2', text: 'Communication beyond words' },
       {
         type: 'p',
-        text: 'Art as therapy doesn’t require verbal explanation. Through color, shape, and material, an autistic person can express emotions, experiences, and inner worlds — giving both them and those around them a new way to connect.',
+        text: 'Art as therapy does not require verbal explanation. Through colour, shape, and material, an autistic person can express emotions, experiences, and inner worlds — giving both them and those around them a new way to connect.',
       },
       { type: 'h2', text: 'How art as therapy can support autism' },
       {
@@ -4427,11 +4427,11 @@ export const enArticles: EnArticle[] = [
       },
       {
         q: 'Do you need to be verbal to benefit from art as therapy?',
-        a: 'No. Art as therapy works through image, color, and material rather than speech, making it especially valuable for those who find words difficult.',
+        a: 'No. Art as therapy works through image, colour, and material rather than speech, making it especially valuable for those who find words difficult.',
       },
       {
         q: 'Is art as therapy adapted to each autistic person?',
-        a: 'Yes. It’s tailored to individual sensory preferences, strengths, and needs, with the goal of understanding and expression rather than “fixing.”',
+        a: 'Yes. It is tailored to individual sensory preferences, strengths, and needs, with the goal of understanding and expression rather than “fixing.”',
       },
     ],
     related: ['art-therapy-for-children', 'what-is-art-therapy'],
@@ -4444,7 +4444,7 @@ export const enArticles: EnArticle[] = [
     title: 'Art as Therapy vs. Art Class: What’s the Difference?',
     metaTitle: 'Art as Therapy vs. Art Class: The Difference | ColorMe',
     description:
-      'Making art to learn isn’t the same as making art to heal. The key differences between an art class and art as therapy, and how to know which one you need.',
+      'Making art to learn is not the same as making art to heal. The key differences between an art class and art as therapy, and how to know which one you need.',
     keywords: [
       'art as therapy vs art class',
       'difference art as therapy art class',
@@ -4470,11 +4470,11 @@ export const enArticles: EnArticle[] = [
       { type: 'h2', text: 'Art as therapy: the process' },
       {
         type: 'p',
-        text: 'Art as therapy uses creating as a path to emotional healing, guided by a trained therapist. The focus is never the final product but what the process reveals and releases. There’s no skill to master and no judgment — only what the art helps you feel and understand.',
+        text: 'Art as therapy uses creating as a path to emotional healing, guided by a trained therapist. The focus is never the final product but what the process reveals and releases. There is no skill to master and no judgement — only what the art helps you feel and understand.',
       },
       {
         type: 'quote',
-        text: 'In an art class, the art is the goal. In art as therapy, you’re the goal.',
+        text: 'In an art class, the art is the goal. In art as therapy, you are the goal.',
       },
       { type: 'h2', text: 'Which one do you need?' },
       {
@@ -4482,7 +4482,7 @@ export const enArticles: EnArticle[] = [
         items: [
           'Choose an art class to build skills and enjoy making art.',
           'Choose art as therapy to process emotions, grief, or stress.',
-          'You don’t need any artistic ability for art as therapy.',
+          'You do not need any artistic ability for art as therapy.',
           'Both are valuable — they simply serve different purposes.',
         ],
       },
