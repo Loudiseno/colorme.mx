@@ -113,6 +113,7 @@ export default function EnAboutPage() {
               Talks and workshops:
             </p>
             <ul>
+              <li><strong>Fundación Rebeca de Alba</strong>, 2026 — &laquo;La huella de mi 2026&raquo; (The Mark My 2026 Left)<br />Group art-as-therapy session for patients, families and caregivers to reflect on what the year brought and choose what to carry with them into the new one.</li>
               <li><strong>FUCAM</strong>, 2026 — &laquo;Pintar Octubre&raquo; (Painting October)<br />Group art-as-therapy session for patients and their families during Breast Cancer Awareness Month.</li>
               <li><strong>FUNAET A.C.</strong>, 2025 — &laquo;Cerrando ciclos, abriendo caminos&raquo; (Closing chapters, opening new paths)<br />Grief counseling talk and group art-as-therapy session for patients and their families.</li>
               <li><strong>Oncoayuda A.C.</strong>, 2021 — Personal story and cancer awareness talk.</li>
