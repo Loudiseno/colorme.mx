@@ -13,6 +13,7 @@ interface Article {
 }
 
 const tanatologiaArticles: Article[] = [
+  { href: '/blog/duelo-en-navidad-y-ano-nuevo', image: '/duelo-celebraciones.webp', alt: 'Duelo en Navidad, Año Nuevo y Reyes', title: 'Duelo en tiempos de celebración', description: 'Cuando las fiestas no se sienten igual.' },
   { href: '/blog/duelo-perdida', image: '/el-duelo.webp', alt: '¿Qué es el duelo?', title: '¿Qué es el duelo?', description: 'El proceso de pérdida, los duelos invisibles y cómo atravesarlos.' },
   { href: '/blog/cuanto-dura-el-duelo', image: '/cuanto-dura-un-duelo.webp', alt: '¿Cuánto dura el duelo?', title: '¿Cuánto dura el duelo?', description: 'No hay tiempos fijos, cada proceso es único.' },
   { href: '/blog/duelo-complicado', image: '/duelo-complicado.webp', alt: 'Duelo complicado', title: 'Duelo complicado', description: 'Cuando el duelo se estanca y necesita atención especial.' },

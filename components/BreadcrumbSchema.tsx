@@ -7,6 +7,7 @@ import { siteConfig } from '@/lib/seo'
 const slugToTitle: Record<string, string> = {
   'duelo-perdida': 'Qué es el duelo',
   'cuanto-dura-el-duelo': '¿Cuánto dura el duelo?',
+  'duelo-en-navidad-y-ano-nuevo': 'Duelo en Navidad, Año Nuevo y Reyes',
   'duelo-complicado': 'Duelo complicado',
   'duelo-anticipado': 'Duelo anticipado',
   'duelo-perinatal': 'Duelo perinatal',

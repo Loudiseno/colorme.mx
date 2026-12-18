@@ -8,6 +8,13 @@ import BlogCarousel from '@/components/BlogCarousel'
 
 const tanatologiaArticles = [
   {
+    href: '/blog/duelo-en-navidad-y-ano-nuevo',
+    image: '/duelo-celebraciones.webp',
+    title: 'Duelo en tiempos de celebración: Navidad, Año Nuevo y Reyes',
+    description: 'Por qué estas fiestas se sienten distinto cuando algo cambió y qué puedes hacer para vivirlas a tu ritmo.',
+    alt: 'Duelo en Navidad, Año Nuevo y Reyes',
+  },
+  {
     href: '/blog/primeros-dias-despues-muerte',
     image: '/primeros-dias-despues-muerte.jpeg',
     title: 'Los primeros días después de la muerte de un ser querido',

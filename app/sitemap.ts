@@ -31,6 +31,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     'hablar-de-la-muerte',
     'menopausia-y-duelo',
     'navidad-en-duelo',
+    'duelo-en-navidad-y-ano-nuevo',
     'que-decir-duelo',
     'rituales-despedida',
     'que-es-la-arteterapia-beneficios',
@@ -193,6 +194,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     'que-es-la-arteterapia-beneficios', 'ejercicios-arteterapia', 'siete-etapas-del-duelo',
     'duelo-perdida-trabajo', 'duelo-por-ser-mama', 'duelo-por-tu-cuerpo',
     'hablar-de-la-muerte', 'explicar-muerte-nino', 'menopausia-y-duelo',
+    'duelo-en-navidad-y-ano-nuevo',
   ])
 
   // Blog article routes
