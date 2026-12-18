@@ -118,7 +118,7 @@ export default function EnAboutPage() {
                 <RecognitionThumb
                   src="/Reconocimiento_lahuellademi2026_RebecadeAlba.png"
                   alt="Certificate of recognition from Fundación de Alba to Lou Pérez Irigoyen for the session La huella de mi 2026, part of its Capacity Building Program"
-                  caption="Recognition from Fundación Rebeca de Alba for the session «La huella de mi 2026», 2026."
+                  caption="Recognition from Fundación Rebeca de Alba for taking part in its Capacity Building Program through the session «La huella de mi 2026», 2026."
                   width={2000}
                   height={1414}
                   openLabel="View Fundación Rebeca de Alba recognition full size"

@@ -118,7 +118,7 @@ export default function SobreMi() {
                 <RecognitionThumb
                   src="/Reconocimiento_lahuellademi2026_RebecadeAlba.png"
                   alt="Reconocimiento de Fundación de Alba a Lou Pérez Irigoyen por la sesión «La huella de mi 2026», dentro del Programa de Desarrollo de Capacidades"
-                  caption="Reconocimiento de Fundación Rebeca de Alba por la sesión «La huella de mi 2026», 2026."
+                  caption="Reconocimiento de Fundación Rebeca de Alba por su participación en el Programa de Desarrollo de Capacidades, a través de la sesión «La huella de mi 2026», 2026."
                   width={2000}
                   height={1414}
                   openLabel="Ver reconocimiento de Fundación Rebeca de Alba en grande"
