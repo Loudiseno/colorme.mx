@@ -27,7 +27,6 @@ const slugToTitle: Record<string, string> = {
   'explicar-muerte-nino': 'Cómo explicar la muerte a un niño',
   'hablar-de-la-muerte': 'Hablar de la muerte',
   'menopausia-y-duelo': 'Menopausia y duelo',
-  'navidad-en-duelo': 'Navidad en duelo',
   'que-decir-duelo': 'Qué decir a alguien en duelo',
   'rituales-despedida': 'Rituales de despedida',
   'como-acompanar-cancer-terminal': 'Cómo acompañar en cáncer terminal',

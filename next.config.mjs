@@ -48,6 +48,12 @@ const nextConfig = {
         destination: '/blog/como-superar-la-perdida-de-un-ser-querido',
         permanent: true,
       },
+      // «Navidad en duelo» reemplazado por el artículo nuevo de las fiestas
+      {
+        source: '/blog/navidad-en-duelo',
+        destination: '/blog/duelo-en-navidad-y-ano-nuevo',
+        permanent: true,
+      },
     ]
   },
 }

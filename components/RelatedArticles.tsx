@@ -36,7 +36,6 @@ const tanatologiaArticles: Article[] = [
   { href: '/blog/explicar-muerte-nino', image: '/explicar-muerte-nino.webp', alt: 'Explicar la muerte a un niño', title: 'Explicar la muerte a un niño', description: 'Cómo hablar con los niños sobre la muerte.' },
   { href: '/blog/hablar-de-la-muerte', image: '/hablar-de-la-muerte.webp', alt: 'Hablar de la muerte', title: '¿Por qué nos incomoda hablar de la muerte?', description: 'Rompiendo el tabú de hablar sobre la muerte.' },
   { href: '/blog/menopausia-y-duelo', image: '/menopausia-yduelo.jpeg', alt: 'Menopausia y duelo', title: 'Menopausia y duelo', description: 'Los duelos invisibles de la menopausia.' },
-  { href: '/blog/navidad-en-duelo', image: '/navidad-en-duelo.jpeg', alt: 'Navidad en duelo', title: 'Navidad en duelo', description: 'Cómo atravesar las fiestas cuando alguien falta.' },
   { href: '/blog/que-decir-duelo', image: '/como-acompanar-duelo.webp', alt: 'Qué decir en el duelo', title: '¿Qué decir a alguien en duelo?', description: 'Cómo acompañar sin herir con las palabras.' },
   { href: '/blog/rituales-despedida', image: '/rituales-despedida.webp', alt: 'Rituales de despedida', title: 'Rituales de despedida', description: 'La importancia de crear rituales para decir adiós.' },
   { href: '/blog/duelo-amistad-perdida', image: '/duelo-amistad-perdida.jpeg', alt: 'Duelo por pérdida de amistad', title: 'Duelo por pérdida de amistad', description: 'Cuando una amistad se rompe, el dolor es igual de real.' },

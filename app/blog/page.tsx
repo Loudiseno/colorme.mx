@@ -190,13 +190,6 @@ const tanatologiaArticles = [
     alt: 'Menopausia y duelo',
   },
   {
-    href: '/blog/navidad-en-duelo',
-    image: '/navidad-en-duelo.jpeg',
-    title: 'Navidad en duelo',
-    description: 'Cómo atravesar las fiestas cuando alguien falta.',
-    alt: 'Navidad en duelo',
-  },
-  {
     href: '/blog/que-decir-duelo',
     image: '/como-acompanar-duelo.webp',
     title: 'Qué decir (y qué NO decir) a alguien en duelo',

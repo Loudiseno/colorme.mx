@@ -30,7 +30,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     'explicar-muerte-nino',
     'hablar-de-la-muerte',
     'menopausia-y-duelo',
-    'navidad-en-duelo',
     'duelo-en-navidad-y-ano-nuevo',
     'que-decir-duelo',
     'rituales-despedida',
