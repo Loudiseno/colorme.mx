@@ -114,33 +114,30 @@ export default function EnAboutPage() {
               Talks and workshops:
             </p>
             <ul>
-              <li><strong>Fundación Rebeca de Alba</strong>, 2026 — &laquo;La huella de mi 2026&raquo; (The Mark My 2026 Left)<br />Group art-as-therapy session for patients, families and caregivers to reflect on what the year brought and choose what to carry with them into the new one.
+              <li><strong>Fundación Rebeca de Alba</strong>, 2026 — &laquo;La huella de mi 2026&raquo; (The Mark My 2026 Left)<br />Group art-as-therapy session for patients, families and caregivers, part of the foundation&apos;s Capacity Building Program, to reflect on what the year brought and choose what to carry with them into the new one.
                 <RecognitionThumb
                   src="/Reconocimiento_lahuellademi2026_RebecadeAlba.png"
                   alt="Certificate of recognition from Fundación de Alba to Lou Pérez Irigoyen for the session La huella de mi 2026, part of its Capacity Building Program"
-                  caption="Recognition from Fundación Rebeca de Alba for taking part in its Capacity Building Program through the session «La huella de mi 2026», 2026."
                   width={2000}
                   height={1414}
                   openLabel="View Fundación Rebeca de Alba recognition full size"
                   closeLabel="Close"
-                />
-                <div className="not-prose ml-0 sm:ml-6 max-w-xl mb-4">
-                  <p className="text-sm font-semibold text-black/70 mb-2">Testimonials</p>
-                  <blockquote className="italic text-black/70 leading-relaxed mb-2">
+                >
+                  <p className="text-xs font-semibold text-black/50 uppercase tracking-wider mb-2">Testimonials</p>
+                  <blockquote className="italic text-xs text-black/50 leading-relaxed mb-3">
                     &ldquo;My favorite topic was this last one, &lsquo;La huella de mi 2026.&rsquo; It made me feel more motivated and helped me think about how I want to feel next year.&rdquo;
-                    <span className="block not-italic text-sm text-black/50 mt-1">— Cancer patient</span>
+                    <span className="block not-italic mt-0.5">— Cancer patient</span>
                   </blockquote>
-                  <blockquote className="italic text-black/70 leading-relaxed mb-2">
-                    &ldquo;Every session left something beautiful in me, but Friday’s, &lsquo;La huella de mi 2026,&rsquo; moved me deeply. I cried and cried during the session.&rdquo;
-                    <span className="block not-italic text-sm text-black/50 mt-1">— Cancer patient</span>
+                  <blockquote className="italic text-xs text-black/50 leading-relaxed mb-3">
+                    &ldquo;Every session left something beautiful in me, but Friday&rsquo;s, &lsquo;La huella de mi 2026,&rsquo; moved me deeply. I cried and cried during the session.&rdquo;
+                    <span className="block not-italic mt-0.5">— Cancer patient</span>
                   </blockquote>
-                </div>
+                </RecognitionThumb>
               </li>
-              <li><strong>FUCAM</strong>, 2026 — &laquo;Pintar Octubre&raquo; (Painting October)<br />Group art-as-therapy session for patients and their families during Breast Cancer Awareness Month.
+              <li><strong>FUCAM</strong>, 2026 — &laquo;Pintar Octubre&raquo; (Painting October)<br />Online group art-as-therapy session for patients and their families during Breast Cancer Awareness Month.
                 <RecognitionThumb
                   src="/reconocimiento_taller_Fucam.png"
                   alt="Certificate of recognition from FUCAM A.C. (Breast Cancer Foundation, Mexico) to Lou Pérez Irigoyen, founder of COLORME, for leading an online art therapy workshop for patients"
-                  caption="Recognition from FUCAM A.C. for its online art therapy workshop for patients, 2026."
                   width={1820}
                   height={1394}
                   openLabel="View FUCAM recognition full size"

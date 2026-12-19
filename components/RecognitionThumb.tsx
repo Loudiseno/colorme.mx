@@ -1,20 +1,22 @@
 'use client'
 
-import { useEffect, useState } from 'react'
+import { useEffect, useState, type ReactNode } from 'react'
 import Image from 'next/image'
 import { X } from 'lucide-react'
 
 type Props = {
   src: string
   alt: string
-  caption: string
+  caption?: string
+  /** Contenido opcional en una columna junto a la imagen (p. ej., testimonios) */
+  children?: ReactNode
   width: number
   height: number
   openLabel: string
   closeLabel: string
 }
 
-export default function RecognitionThumb({ src, alt, caption, width, height, openLabel, closeLabel }: Props) {
+export default function RecognitionThumb({ src, alt, caption, width, height, openLabel, closeLabel, children }: Props) {
   const [open, setOpen] = useState(false)
 
   useEffect(() => {
@@ -32,7 +34,8 @@ export default function RecognitionThumb({ src, alt, caption, width, height, ope
   }, [open])
 
   return (
-    <figure className="not-prose my-4 ml-0 sm:ml-6 max-w-[340px]">
+    <div className="not-prose my-4 ml-0 sm:ml-6 flex flex-col sm:flex-row gap-4 sm:gap-6 items-start">
+    <figure className="w-full max-w-[300px] shrink-0">
       <button
         type="button"
         onClick={() => setOpen(true)}
@@ -44,11 +47,11 @@ export default function RecognitionThumb({ src, alt, caption, width, height, ope
           alt={alt}
           width={width}
           height={height}
-          sizes="340px"
+          sizes="300px"
           className="w-full h-auto"
         />
       </button>
-      <figcaption className="mt-2 text-sm text-black/60 leading-snug">{caption}</figcaption>
+      {caption && <figcaption className="mt-2 text-sm text-black/60 leading-snug">{caption}</figcaption>}
 
       {open && (
         <div
@@ -79,5 +82,7 @@ export default function RecognitionThumb({ src, alt, caption, width, height, ope
         </div>
       )}
     </figure>
+    {children && <div className="flex-1 min-w-0 max-w-sm">{children}</div>}
+    </div>
   )
 }
