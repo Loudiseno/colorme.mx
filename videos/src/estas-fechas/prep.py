@@ -1,17 +1,6 @@
 from PIL import Image,ImageFilter,ImageDraw
 import numpy as np
 P='/home/user/colorme.mx/public/'
-for n,f in [('girl','columpio'),('heart','corazon'),('man','adolecente-hombre')]:
-    a=Image.open(P+f+'.webp').convert('RGBA')
-    if n=='man':
-        k=a.width/690;d=ImageDraw.Draw(a)
-        for r in [(30,370,190,520),(0,330,38,385),(186,500,232,548),(503,168,672,332),(425,280,480,332),(628,115,690,170)]:
-            d.rectangle([v*k for v in r],fill=(0,0,0,0))
-    x=np.asarray(a).astype(float);al=x[...,3]/255;g=np.clip(x[...,1]/245,0,1)
-    ink=al*(1-g);col=al*g
-    o=np.zeros(x.shape,'uint8');o[...,3]=ink*255;Image.fromarray(o).resize((1000,int(1000*a.height/a.width))).save(n+'_ink.png')
-    c=Image.fromarray((col*255).astype('uint8')).filter(ImageFilter.MedianFilter(7)).filter(ImageFilter.MaxFilter(7))
-    o[...,:3]=(0x9c,0xee,0xea);o[...,3]=np.asarray(c);Image.fromarray(o).resize((1000,int(1000*a.height/a.width))).save(n+'_col.png')
 l=Image.open(P+'logo-colorme-negro.png');l.crop(l.getbbox()).save('logo.png')
 # grain tiles
 rng=np.random.default_rng(4);N=1024
