@@ -6,7 +6,7 @@ const d=await p.evaluate(()=>{const k=1,t=0;for(const c of[I,C,M,TX]){c.setTrans
  out.globalAlpha=1;out.filter='none';out.fillStyle='#fff';out.fillRect(0,0,W,H);BD=[];
  at(540,1076,1.03,0,()=>{both(c=>c.translate(-540,-1050));SEQ[0](0)});
  TX.font='500 72px Lora';TX.fillStyle=K;TX.textAlign='left';
- [['¿Quién ','falta',' este año'],['en tu mesa?','','']].forEach((l,i)=>{const w=TX.measureText(l.join('')).width,x=(W-w)/2,y=405+i*96;TX.fillText(l.join(''),x,y);
+ [['¿Conoces el síndrome','',''],['de la ','silla vacía','?']].forEach((l,i)=>{const w=TX.measureText(l.join('')).width,x=(W-w)/2,y=405+i*96;TX.fillText(l.join(''),x,y);
   if(l[1]){at(0,0,1,0,()=>{const a=TX.measureText(l[0]).width,ww=TX.measureText(l[1]).width;C.strokeStyle=CY2;C.lineWidth=11;C.lineCap='round';C.beginPath();for(let j=0;j<=60;j++)C.lineTo(x+a-4+(ww+8)*j/60,y+24+5*Math.sin(j/60*ww/16));C.stroke()})}});
  grain(C,'gcol',k);grain(I,'gink',k);out.filter='url(#b1)';out.drawImage(C.canvas,0,0);out.drawImage(I.canvas,0,0);out.filter='none';out.drawImage(TX.canvas,0,0);
  out.drawImage(img.logo,(W-170)/2,1605,170,170*img.logo.height/img.logo.width);return document.getElementById('c').toDataURL('image/png')});
